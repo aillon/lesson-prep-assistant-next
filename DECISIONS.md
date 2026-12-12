@@ -127,6 +127,12 @@ Why: the service, gate and adapters are plain TypeScript, tested with Vitest wit
 **D52. Health check calls `connection()`.**
 Why: with Cache Components on, a `GET` handler that reads no request data is prerendered at build time, so the health check would report the build's state forever. `connection()` makes it run per request.
 
+**D53. Setup choices from slice 0.**
+- `@types/node` moved from `^20` to `^24`. Why: Vitest 5 requires 22 or 24+, and the install fails with 20.
+- Config keys keep the environment variable names (`config.LLM_TIMEOUT_MS`). Why: no mapping layer, and one search finds every use.
+- An empty variable counts as unset. Why: otherwise `RELEVANCE_SCORE_FLOOR=` would silently become 0.
+- The default `CLAUDE_MODEL` is `claude-haiku-5-5`. Why: it is the model the build plan names for slice 4.
+
 ## How AI tools were used
 
 Keep notes during the build: what Claude Code generated, what was changed or rejected, and why.
@@ -140,4 +146,5 @@ From the Python prototype:
 - Language: after slice 2 I switched to TypeScript (D19) because I could not yet explain the Python line by line.
 
 TypeScript rebuild:
+- Slice 0: Claude Code read the Next.js docs bundled in node_modules and caught that Vitest 5 needs @types/node 22+, before the install failed. It flagged the change instead of making it silently (D53). I also had it list its own judgment calls (config key names, empty variables, default model) and record them in D53 rather than leave them in chat.
 - (add notes per slice)

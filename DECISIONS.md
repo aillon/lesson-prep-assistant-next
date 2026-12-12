@@ -78,7 +78,30 @@ Traded: Python is the role's main language; that gap is real and I address it di
 
 ## Relevance gate (findings from the Python prototype)
 
-**D35. Gate floors: at least 1 matched query term and a minimum best score.** Carried over as a rule; the number must be re-measured. In Python, answerable questions scored 1.57 to 7.37 and off-topic questions with no shared words scored 0, so a 0.5 floor was a safety net. Our hand-written BM25 and a different stemmer give different scores (D49), so slice 1 re-measures before choosing the floor.
+**D35. Gate floors: at least 1 matched query term and a minimum best score of 0.5.** Carried over as a rule; re-measured in slice 1 with our BM25 and the Porter stemmer (D48, D49). The score floor does not separate the good questions from the bad among those that name no lesson; the term share (D40) does. "Where do I find the field trip permission form?" scores 5.96, higher than both answerable no-lesson questions (2.92 and 5.46), and is blocked because it matches only 1 of 5 terms. Any floor up to 2.92 gives the same 16 results, so 0.5 stays as a safety net against very weak matches. Traded: the floor does almost no work on this eval set, and a higher one would be fitted to two questions (D43).
+
+Measured in slice 1. The floor applies only to rows with no lesson filter.
+
+| Question | Expected | Lesson filter | Best score | Terms matched | Share | Gate |
+|---|---|---|---|---|---|---|
+| What are the learning targets for Lesson 5? | answered | 5 | 7.32 | 2/2 | 1.00 | pass |
+| What misconceptions should I watch for in Lesson 3? | not_found | 3 | none | 0/2 | 0.00 | block |
+| What practice problems does Lesson 4 have? | answered | 4 | 3.04 | 2/3 | 0.67 | pass |
+| Which lessons cover equivalent ratios? | answered | none | 2.92 | 2/3 | 0.67 | pass |
+| What do students do in the first activity of Lesson 2? | answered | 2 | 6.88 | 2/3 | 0.67 | pass |
+| What is the summary of Lesson 7? | answered | 7 | 2.13 | 1/1 | 1.00 | pass |
+| What are the answers to the practice problems in Lesson 4? | not_found | 4 | 3.04 | 2/3 | 0.67 | pass (D36) |
+| How do I teach photosynthesis? | not_found | none | none | 0/2 | 0.00 | block |
+| What are the learning targets for Lesson 25? | not_found | 25 | none | 0/2 | 0.00 | block |
+| How do I teach dividing fractions? | not_found | none | 5.59 | 2/3 | 0.67 | pass (D42) |
+| Where do I find the field trip permission form? | not_found | none | 5.96 | 1/5 | 0.20 | block |
+| Can you remind me what my students are supposed to be able to do after Lesson 5? | answered | 5 | 1.31 | 1/8 | 0.13 | pass |
+| the cookie activity in Lesson 3 | answered | 3 | 7.61 | 2/2 | 1.00 | pass |
+| double number line | answered | none | 5.46 | 3/3 | 1.00 | pass |
+| What vocabulary words come up in Lesson 9? | answered | 9 | 3.71 | 1/4 | 0.25 | pass |
+| What is Lesson 5 about? | answered | 5 | 0 | 0/0 | n/a | pass (D54) |
+
+"What vocabulary words come up in Lesson 9?" matches its lesson only on the word "up". It passes by luck (D44), so adding "up" to the stopwords would break the eval test.
 
 **D36. The answer-key question is left to the model.** Carried over. "What are the answers to the practice problems in Lesson 4?" retrieves the same passage as the answerable version; no score can tell them apart.
 
@@ -94,7 +117,7 @@ Traded: Python is the role's main language; that gap is real and I address it di
 
 **D42. Lesson-scope rule: a question that names a loaded lesson skips the term and score checks; a lesson that does not exist is `not_found`.** Carried over. Based on the question's structure, not its wording. In Python this gave 0 of 9 answerable questions rejected.
 
-**D43. Stop tuning the gate against 15 questions.** Carried over. More tuning overfits. The slice 1 eval test must reach the same result as Python (0 answerable rejected; the answer-key and "dividing fractions" questions pass the gate on purpose), and then we stop.
+**D43. Stop tuning the gate against the eval questions.** Carried over. More tuning overfits. The slice 1 eval test must reach the same result as Python (0 answerable rejected; the answer-key and "dividing fractions" questions pass the gate on purpose), and then we stop.
 
 **D44. Known limitation: keyword search does not match synonyms** ("vocabulary" vs "glossary"). Carried over. Fix: hybrid search.
 
@@ -133,6 +156,16 @@ Why: with Cache Components on, a `GET` handler that reads no request data is pre
 - An empty variable counts as unset. Why: otherwise `RELEVANCE_SCORE_FLOOR=` would silently become 0.
 - The default `CLAUDE_MODEL` is `claude-haiku-5-5`. Why: it is the model the build plan names for slice 4.
 
+**D54. A named lesson with nothing to search for returns that lesson's first 5 chunks in page order, with score 0.**
+Why: "What is Lesson 5 about?" has no terms left after stopwords, so keyword search returned nothing and a fair question came back `not_found`. Unlike the Python build, it now passes the gate. A question whose terms match nothing (misconceptions in Lesson 3) is still `not_found` (D37).
+Traded: page order is not a ranking, and only the first 5 sections reach the model, so the lesson summary may be left out.
+
+**D55. Choices made while porting search and the gate (slice 1).**
+- "activity N.M" sets the lesson filter but stays in the search text. Why: `Filters` has no activity field, so removing it would lose which activity was asked for.
+- `Retriever.search` returns the question's terms along with the passages. Why: the gate needs the total for the term share (D40), and the service layer does not import the normalizer.
+- `Retriever.search` returns a Promise although BM25 is synchronous. Why: an OpenSearch or pgvector adapter can then fit the same port.
+- BM25 term statistics come from the whole corpus, and filters apply afterwards. Why: a filter never changes a score.
+
 ## How AI tools were used
 
 Keep notes during the build: what Claude Code generated, what was changed or rejected, and why.
@@ -147,4 +180,5 @@ From the Python prototype:
 
 TypeScript rebuild:
 - Slice 0: Claude Code read the Next.js docs bundled in node_modules and caught that Vitest 5 needs @types/node 22+, before the install failed. It flagged the change instead of making it silently (D53). I also had it list its own judgment calls (config key names, empty variables, default model) and record them in D53 rather than leave them in chat.
+- Slice 1: Claude Code ported search and the gate from the Python repo (read only) and found that the ported rule would reject "What is Lesson 5 about?" as `not_found`. I changed the plan to return the lesson's chunks instead (D54). I had it show the score table before choosing the floor; the table showed that term share, not the score floor, does the separating (D35).
 - (add notes per slice)

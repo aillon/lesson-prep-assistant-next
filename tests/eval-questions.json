@@ -98,6 +98,13 @@
         9
       ],
       "expectedStatus": "answered"
+    },
+    {
+      "question": "What is Lesson 5 about?",
+      "expectedLessons": [
+        5
+      ],
+      "expectedStatus": "answered"
     }
   ]
 }

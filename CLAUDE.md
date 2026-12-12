@@ -91,8 +91,8 @@ tests/                     # Vitest tests, eval-questions.json, fixtures/
 
 - Response shape: `{ status, answer, sources[], attribution, latencyMs }` where status is `answered`, `not_found` or `degraded`.
 - Validation: reject empty questions and questions over `MAX_QUESTION_CHARS` (500) with HTTP 400 and a helpful message. Invalid JSON is also a 400.
-- Relevance gate, applied before any model call (see `DECISIONS.md` D35 to D43):
-  - The question names a lesson that exists: pass; the model's INSUFFICIENT marker decides.
+- Relevance gate, applied before any model call (see `DECISIONS.md` D35 to D43 and D54):
+  - The question names a lesson that exists: pass; the model's INSUFFICIENT marker decides. If nothing is left to search for after stopwords, return the lesson's first 5 chunks with score 0 (D54). If there are search terms and none match, `not_found`.
   - The question names a lesson that does not exist: `not_found`.
   - No lesson named: pass only if the best passage matches at least `RELEVANCE_MIN_TERMS` query terms, scores at least `RELEVANCE_SCORE_FLOOR`, and matches at least `RELEVANCE_MIN_TERM_SHARE` of the stemmed query terms.
   - On `not_found`, include the closest passages when any match; otherwise empty sources and a message naming the loaded grade and unit.
@@ -115,7 +115,7 @@ Parse them once with Zod in `config.ts`. With `LLM_PROVIDER=claude` and no key, 
 - Vitest. Tests live in `tests/` and use `MockLLM`, never the real API.
 - Test the service and adapters directly. Route handlers get a few tests that call the exported `POST` function with a `new Request(...)`.
 - Each failure mode in `ARCHITECTURE.md` section 4 has one test.
-- `tests/eval-questions.json` holds 15 teacher questions with expected lessons and status. One test checks search and the gate against them.
+- `tests/eval-questions.json` holds 16 teacher questions with expected lessons and status. One test checks search and the gate against them.
 
 ## Commands
 

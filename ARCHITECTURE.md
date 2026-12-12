@@ -10,7 +10,7 @@ TypeScript and Next.js rebuild of the Python prototype in `aillon/lesson-prep-as
 
 ### Example questions (also the evaluation set)
 
-Content is the public student pages only, because the teacher guide requires a login (D24). Questions that need teacher-only content are expected to return `not_found`. The full set of 15 questions is in `tests/eval-questions.json`.
+Content is the public student pages only, because the teacher guide requires a login (D24). Questions that need teacher-only content are expected to return `not_found`. The full set of 16 questions is in `tests/eval-questions.json`.
 
 1. What are the learning targets for Lesson 5?
 2. What misconceptions should I watch for in Lesson 3? (Expected `not_found`: teacher-only content.)
@@ -68,7 +68,7 @@ The search index is built in memory from the chunks when the server instance sta
 2. Check cache (key: normalized question + filters + content version) -> hit returns stored answer
 3. Parse and search: pull "Lesson N" or "Activity N.M" out of the question as a filter, map "warm-up" and "first activity" to Activity N.1 (D39), then take the top 5 passages
 4. Relevance gate (D42), no model call when it fails:
-   - Names a lesson that exists: pass, and let the model decide
+   - Names a lesson that exists: pass, and let the model decide. With no search terms left after stopwords, the passages are the lesson's first 5 chunks (D54); with terms that match nothing, `not_found`
    - Names a lesson that does not exist: `not_found`
    - Names no lesson: the best passage must match at least 1 query term, reach the score floor, and match at least half of the stemmed query terms
    - The gate leans toward passing (D41); the model's INSUFFICIENT marker is the second layer

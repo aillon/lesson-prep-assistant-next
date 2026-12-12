@@ -166,6 +166,16 @@ Traded: page order is not a ranking, and only the first 5 sections reach the mod
 - `Retriever.search` returns a Promise although BM25 is synchronous. Why: an OpenSearch or pgvector adapter can then fit the same port.
 - BM25 term statistics come from the whole corpus, and filters apply afterwards. Why: a filter never changes a score.
 
+**D56. Choices made while building the question flow (slice 2).**
+- A filter in the request body overrides a lesson named in the question. Why: it is the more explicit of the two.
+- The cache key has three parts: the normalized question, the merged filters (from the question and the request body) and `CONTENT_VERSION`. Normalized means lowercased with whitespace collapsed, not the search normalizer, which drops words and would merge different questions.
+- `answered` and `not_found` are cached. A `degraded` result (slice 3) must not be, or an outage would outlast itself.
+- `sources` lists every passage sent to the model, so `[n]` in the answer is the nth source. Slice 3 checks the citations.
+- The container builds on first use. Why: bad chunk data or config then gives a 503 instead of a crash on import. Failing at startup for a missing key is left to slice 4.
+- The prompt is filled with a replacer function. Why: a replacement string treats `$` specially, which would corrupt LaTeX math.
+- The service is tested directly and the route has only a few tests, so no module mocking is needed.
+Traded: the in-memory cache has no size limit; entries leave only when read after expiry.
+
 ## How AI tools were used
 
 Keep notes during the build: what Claude Code generated, what was changed or rejected, and why.

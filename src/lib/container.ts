@@ -1,4 +1,5 @@
 import { Bm25Retriever } from "@/lib/adapters/bm25-retriever";
+import { ClaudeLlm } from "@/lib/adapters/claude-llm";
 import { MemoryCache } from "@/lib/adapters/memory-cache";
 import { MockLlm } from "@/lib/adapters/mock-llm";
 import { loadConfig, type Config } from "@/lib/config";
@@ -44,7 +45,8 @@ function build(config: Config, chunks: Chunk[]): Container {
 
 function createLlm(config: Config): LLMClient {
   if (config.LLM_PROVIDER === "claude") {
-    throw new Error("LLM_PROVIDER=claude is built in slice 4. Use mock.");
+    // The config check guarantees the key is set for this provider.
+    return new ClaudeLlm(config.ANTHROPIC_API_KEY, config.CLAUDE_MODEL, config.LLM_TIMEOUT_MS);
   }
   return new MockLlm(config.MOCK_LLM_MODE);
 }

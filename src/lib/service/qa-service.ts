@@ -1,4 +1,9 @@
-import { CircuitOpenError, LlmTimeoutError, LlmUnavailableError } from "@/lib/domain/errors";
+import {
+  CircuitOpenError,
+  LlmRefusalError,
+  LlmTimeoutError,
+  LlmUnavailableError,
+} from "@/lib/domain/errors";
 import type { AskResult, AskStatus, Filters, Passage, Source } from "@/lib/domain/types";
 import type { Cache } from "@/lib/ports/cache";
 import type { LLMClient } from "@/lib/ports/llm-client";
@@ -35,6 +40,7 @@ export interface QaDependencies {
 export type DegradedReason =
   | "llm_timeout"
   | "llm_unavailable"
+  | "llm_refusal"
   | "circuit_open"
   | "invalid_citations";
 
@@ -190,7 +196,10 @@ function degradedReason(error: LlmTimeoutError | LlmUnavailableError): DegradedR
   if (error instanceof LlmTimeoutError) {
     return "llm_timeout";
   }
-  // Checked first: CircuitOpenError is also an LlmUnavailableError.
+  // Checked first: both of these are also an LlmUnavailableError.
+  if (error instanceof LlmRefusalError) {
+    return "llm_refusal";
+  }
   return error instanceof CircuitOpenError ? "circuit_open" : "llm_unavailable";
 }
 

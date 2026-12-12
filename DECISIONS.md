@@ -185,6 +185,20 @@ Traded: the in-memory cache has no size limit; entries leave only when read afte
 - Only `[n]` citations are recognized. `[1, 2]` is revisited in slice 4 if the real model writes it.
 - Requests rejected with 400 or 503 get no request log line; the route still prints 503 errors.
 
+**D58. Choices made while adding the real model (slice 4).**
+- The call asks for `effort: "low"`. Why: Claude Haiku 5.5 thinks by default, and the answer has to fit the 10 second budget. Traded: `CLAUDE_MODEL` must be a model that supports effort (Claude Haiku 4.5 does not).
+- `max_tokens` is 4096. Why: thinking counts toward it, so a tight cap could end the reply before any text.
+- `LlmUnavailableError` has a `retryable` flag, false for errors such as a bad key or a wrong model name. Why: D12 retries only connection errors, 5xx and 429.
+- SDK errors are mapped in one exported function, `toLlmError`, unit-tested with SDK error instances. Why: it is the only real logic in the adapter and can be tested without a network. An unknown error is rethrown, so a bug is not reported as an outage.
+- A refusal is `degraded` with `degradedReason: "llm_refusal"`, and is not retried. Why: in the logs it must not look like an outage or a bad citation. It does not count toward the circuit breaker either: the model is up, and a few refused questions must not switch it off for everyone.
+- `src/instrumentation.ts` loads the config when the server starts. Why: a missing key shows up at startup, not on the first question. Checked with `next dev` (Next 16.5.1): without a key the process prints the config error and exits.
+
+**Real-model run (slice 4, 2026-12-12, `claude-haiku-5-5`, one run).** All 16 eval questions returned the expected status.
+- 10 answered, in 0.8 to 2.6 seconds. None was `degraded`, and no `[1, 2]` style citation appeared, so D57's citation pattern stays.
+- The answer-key and "dividing fractions" questions came back `not_found` through `INSUFFICIENT` (D36, D42), so the gate was not retuned.
+- The other 4 `not_found` questions were stopped by the gate without a model call.
+- Weak answers: "Which lessons cover equivalent ratios?" names only Lessons 5, 11 and 12, because only 5 passages are sent. "What vocabulary words come up in Lesson 9?" lists terms from an activity, because search did not retrieve the lesson's glossary (D44).
+
 ## How AI tools were used
 
 Keep notes during the build: what Claude Code generated, what was changed or rejected, and why.
@@ -202,4 +216,5 @@ TypeScript rebuild:
 - Slice 1: Claude Code ported search and the gate from the Python repo (read only) and found that the ported rule would reject "What is Lesson 5 about?" as `not_found`. I changed the plan to return the lesson's chunks instead (D54). I had it show the score table before choosing the floor; the table showed that term share, not the score floor, does the separating (D35).
 - Slice 2: Claude Code used a replacer function so "$" in the LaTeX math would not corrupt the prompt, and I required the cache key to include the filters, with a test that two lesson filters call the model twice (D56).
 - Slice 3: Claude Code checked that Vitest's fake timers cannot advance `AbortSignal.timeout` before writing the timeout test, and stood in a `setTimeout` version in that one test instead of changing the production code. I added three rules to its plan: skipped calls never count against the breaker, teacher-facing degraded text, and rounded scores (D57).
+- Slice 4: I approved the plan with two additions: a unit-tested function for the SDK error mapping, and a separate `llm_refusal` log reason (D58). Claude Code noticed that the existing retry would also repeat a bad-key call, against D12, and added a `retryable` flag.
 - (add notes per slice)

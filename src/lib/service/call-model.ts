@@ -1,4 +1,4 @@
-import { CircuitOpenError, LlmUnavailableError } from "@/lib/domain/errors";
+import { CircuitOpenError, LlmRefusalError, LlmUnavailableError } from "@/lib/domain/errors";
 import type { LLMClient } from "@/lib/ports/llm-client";
 import type { CircuitBreaker } from "./circuit-breaker";
 
@@ -19,17 +19,20 @@ export async function callModel(
   try {
     return await generateWithRetry(llm, prompt, timeoutMs);
   } catch (error) {
-    breaker.recordFailure();
+    // A refusal means the model is up, so it does not count toward opening the breaker.
+    if (!(error instanceof LlmRefusalError)) {
+      breaker.recordFailure();
+    }
     throw error;
   }
 }
 
-/** Retries fast failures only. A timeout already cost the full wait. */
+/** Retries fast, temporary failures only. A timeout already cost the full wait. */
 async function generateWithRetry(llm: LLMClient, prompt: string, timeoutMs: number) {
   try {
     return await llm.generate(prompt, AbortSignal.timeout(timeoutMs));
   } catch (error) {
-    if (!(error instanceof LlmUnavailableError)) {
+    if (!(error instanceof LlmUnavailableError && error.retryable)) {
       throw error;
     }
     // Jitter: many requests that failed together do not all retry at the same moment.

@@ -2,6 +2,7 @@ import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { Bm25Retriever } from "@/lib/adapters/bm25-retriever";
 import { MemoryCache } from "@/lib/adapters/memory-cache";
 import { MockLlm } from "@/lib/adapters/mock-llm";
+import { LlmRefusalError, LlmUnavailableError } from "@/lib/domain/errors";
 import { loadChunks } from "@/lib/domain/load-chunks";
 import type { Cache } from "@/lib/ports/cache";
 import type { LLMClient } from "@/lib/ports/llm-client";
@@ -139,6 +140,33 @@ describe("QaService failures", () => {
     expect(result).toMatchObject({ status: "degraded", answer: DEGRADED });
     expect(result.sources.length).toBeGreaterThan(0);
     expect(generate).toHaveBeenCalledTimes(2);
+  });
+
+  it("does not retry a failure that would happen again", async () => {
+    const llm: LLMClient = {
+      model: "fake",
+      generate: async () => {
+        throw new LlmUnavailableError("Bad API key.", false);
+      },
+    };
+    const { service, generate } = setUp(llm);
+
+    expect((await service.ask(QUESTION)).status).toBe("degraded");
+    expect(generate).toHaveBeenCalledTimes(1);
+  });
+
+  it("logs a refusal as its own reason and does not count it as a failure", async () => {
+    const llm: LLMClient = {
+      model: "fake",
+      generate: async () => {
+        throw new LlmRefusalError("The model refused.");
+      },
+    };
+    const { service, breaker, log } = setUp(llm);
+    await service.ask(QUESTION);
+
+    expect(log.mock.calls[0][0].degradedReason).toBe("llm_refusal");
+    expect(breaker.failureCount).toBe(0);
   });
 
   it("stops calling the model after 5 failed questions, for 30 seconds", async () => {

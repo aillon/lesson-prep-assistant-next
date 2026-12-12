@@ -67,6 +67,7 @@ src/
     api/ask/route.ts       # POST /api/ask
     api/health/route.ts    # GET /api/health
     page.tsx               # optional front end (slice 5)
+  instrumentation.ts       # checks config when the server starts
   lib/
     config.ts              # Zod-validated environment settings
     container.ts           # wires adapters, getQaService()

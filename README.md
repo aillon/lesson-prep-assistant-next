@@ -25,6 +25,8 @@ cp .env.example .env.local
 npm run dev
 ```
 
+Then open [http://localhost:3000](http://localhost:3000) to ask in the browser, or use curl.
+
 In a second terminal:
 
 ```bash

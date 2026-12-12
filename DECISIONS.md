@@ -199,6 +199,8 @@ Traded: the in-memory cache has no size limit; entries leave only when read afte
 - The other 4 `not_found` questions were stopped by the gate without a model call.
 - Weak answers: "Which lessons cover equivalent ratios?" names only Lessons 5, 11 and 12, because only 5 passages are sent. "What vocabulary words come up in Lesson 9?" lists terms from an activity, because search did not retrieve the lesson's glossary (D44).
 
+**D59. The page is one client component that calls the public API (slice 5),** not a Server Action calling the service. Why: the page uses the same contract as curl, and route files stay the only entry point.
+
 ## How AI tools were used
 
 Keep notes during the build: what Claude Code generated, what was changed or rejected, and why.

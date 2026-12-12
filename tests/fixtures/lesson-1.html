@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html><head><meta content="text/html; charset=UTF-8" http-equiv="Content-Type"><meta content="width=device-width" name="viewport"><meta author="Open Up Resources and Illustrative Mathematics"><title>Grade 6 Mathematics, Unit 2.1 - Open Up Resources</title><script async="true" src="https://www.googletagmanager.com/gtag/js?id=G-W2EBGRPQYG"></script><script>window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+
+// cookie name is set by the Gateway App
+function userIdFromCookie() {
+  var cookieName = 'curriculum_uid';
+  var matches = document.cookie.match('(^|[^;]+)\\s*' + cookieName + '\\s*=\\s*([^;]+)');
+  if (!matches) return null;
+  return matches.pop();
+}
+
+var global_ga_params = {"page_audience":"student","curriculum":"ms_math_v2","sequence":"ccss","page_locale":"en"};
+global_ga_params['user_id'] = userIdFromCookie();
+gtag('config', 'G-W2EBGRPQYG', global_ga_params);
+
+function sendAnalyticsEvent(event){
+  var targetData = event.target.dataset;
+  var gaParams = {
+      "category": targetData.eventCategory,
+      "label": targetData.eventLabel,
+      "node": targetData.eventNode,
+  };
+  if (targetData.eventType == "download")
+    gaParams["file_name"] = event.target.href.split("/").pop();
+  gtag("event", targetData.eventType, gaParams);
+}
+
+document.addEventListener('DOMContentLoaded', function(){
+  document.querySelectorAll('[data-event-type]').forEach((element) => {
+    element.addEventListener('click', sendAnalyticsEvent);
+  });
+});</script><!--Adobe Web Fonts Project--><link href="https://use.typekit.net/oul3dyi.css" rel="stylesheet"><!-- Begin Project Styles --><script src="../../../../assets/javascript/scripts-d90bec07.js"></script>
+<script src="../../../../assets/stylesheets/styles-268f3480.js"></script><link rel="stylesheet" media="all" href="../../../../assets/stylesheets/styles-2100d7d7.css"><script src="../../../../assets/stylesheets/theme-unit2-305449df.js"></script><link rel="stylesheet" media="all" href="../../../../assets/stylesheets/theme-unit2-1bebc5a1.css"><!-- /End Project Styles --><script src="https://www.geogebra.org/apps/deployggb.js" type="text/javascript"></script></head><body data-standard-set="CCSS" prefix="ocx:https://github.com/K12OCX/k12ocx-specs/terms/ oer:http://oerschema.org/" vocab="http://schema.org/"><div class="l-layout"><header class="l-layout__header"><header class="c-nav-global"><div class="c-nav-global__wrapper"><a class="c-nav-global__logolink" href="https://access.openupresources.org/curricula" title="Curriculum Access - Open Up Resources"><img alt="Open Up Resources Logo" class="c-nav-global__logoimg" src="../../../../nav-global-logo.svg"></a><a aria-hidden="true" class="c-nav-global__menu" href="#open-up-resources-menu">Menu</a><nav class="c-nav-global__nav" id="open-up-resources-menu"><a aria-hidden="true" class="c-nav-global__menu" href="#">Close</a><ul class="c-nav-global__list" id="menu-header"><li class="c-nav-global__listitem"><a class="c-nav-global__link" href="https://openupresources.org/mathematics-professional-development/">Professional Learning</a></li><li class="c-nav-global__listitem"><a class="c-nav-global__link" href="https://openupresources.org/mathematics-implementation-support/">Implementation Support</a></li><li class="c-nav-global__listitem"><a class="c-nav-global__link" href="https://openupresources.org/about-us/">About Us</a></li><li class="c-nav-global__listitem"><a class="c-nav-global__link" href="https://openupresources.org/contact-us/">Contact</a></li></ul></nav></div></header><nav class="c-nav-curriculum"><ul class="c-nav-curriculum__items"><li class="c-nav-curriculum__branding"><a class="c-nav-curriculum__logo" href="../../../index.html">Open Up Resources 6–8 Math </a><a class="c-nav-curriculum__section-text-suffix" data-title-medium="Grade 6 Math" data-title-short="Grade 6" href="../../index.html"></a></li><li class="c-nav-curriculum__item c-nav-curriculum__course"><button aria-controls="menu" aria-expanded="false" aria-label="Course menu" class="js-nav-toggle c-nav-curriculum__js-toggle" data-title-medium="Grade 6 Math" data-title-short="Grade 6" id="nav-curriculum__course-toggle"><span class="c-nav-curriculum__section-text-swap">Grade 6 Mathematics</span></button><ul aria-hidden="true" aria-labelledby="nav-curriculum__course-toggle" class="js-nav-menu c-nav-curriculum__js-menu"><li class="c-nav-curriculum__js-item"><a class="is-current" data-title-medium="Grade 6 Math" data-title-short="Grade 6" href="../../index.html"><span class="c-nav-curriculum__course-swap">Grade 6 Mathematics</span></a></li><li class="c-nav-curriculum__js-item"><a class="" data-title-medium="Grade 7 Math" data-title-short="Grade 7" href="../../../grade-7/index.html"><span class="c-nav-curriculum__course-swap">Grade 7 Mathematics</span></a></li><li class="c-nav-curriculum__js-item"><a class="" data-title-medium="Grade 8 Math" data-title-short="Grade 8" href="../../../grade-8/index.html"><span class="c-nav-curriculum__course-swap">Grade 8 Mathematics</span></a></li></ul></li><li class="c-nav-curriculum__item c-nav-curriculum__item_units" tabindex="0"><a class="c-nav-curriculum__item-title c-nav-curriculum__item-title_unit" href="../../index.html">Units</a><ul class="c-nav-curriculum__item-menu c-nav-curriculum__item-menu_units"><li><a class="" href="../../unit-1/index.html">1</a></li><li><a class="is-current" href="../index.html">2</a></li><li><a class="" href="../../unit-3/index.html">3</a></li><li><a class="" href="../../unit-4/index.html">4</a></li><li><a class="" href="../../unit-5/index.html">5</a></li><li><a class="" href="../../unit-6/index.html">6</a></li><li><a class="" href="../../unit-7/index.html">7</a></li><li><a class="" href="../../unit-8/index.html">8</a></li><li><a class="" href="../../unit-9/index.html">9</a></li></ul></li></ul></nav></header><div class="l-layout__body"><div class="l-layout__content-wrapper"><input aria-hidden="true" class="l-layout__hideshow-input" id="hideshow" name="hideshow" type="checkbox"><label aria-hidden="true" class="l-layout__hideshow-label" for="hideshow"></label><div class="l-layout__content"><nav class="l-layout__navigation"><div class="c-nav-content"><h2 class="hed-beta"><span class="hed-beta__superhed">Unit 2</span> <span class="hed-beta__hed">Lesson 1</span></h2><p class="c-nav-content__skipnav"><a href="#main-content">↓ Skip to main content</a></p><ul><li><a href="#activity-1">Activity 1.1</a></li><li><a href="#activity-2">Activity 1.2</a></li><li><a href="#activity-3">Activity 1.3</a></li><li><a href="#lesson-363-student_lesson_summary">Lesson 1 Summary</a></li><li><a href="#lesson-363-glossary_terms">Glossary Terms</a></li><li><a href="#lesson-363-practice_problems">Practice Problems</a></li></ul></div></nav><main class="l-layout__main" id="main-content" resource="#lesson-363" typeof="CreativeWork oer:Lesson"><meta content="/ms_math_v2/export/en/digital/website/ccss/grade-6/unit-2/index.html#unit-361" property="isPartOf"><meta content="Lesson" property="learningResourceType"><div rel="audience" typeof="EducationalAudience"><meta content="student" property="educationalRole"></div><div property="educationalAlignment" typeof="AlignmentObject"><meta content="Educational level" property="alignmentType"><meta content="US Grade Levels" property="educationalFramework"><meta content="6" property="targetName"><meta content="http://purl.org/ASN/scheme/ASNEducationLevel/6" property="targetUrl"></div><div property="educationalAlignment" typeof="AlignmentObject"><meta content="requires" property="alignmentType"><meta content="Common Core State Standards for Math" property="educationalFramework"><meta content="3.MD.C.6" property="targetName"><meta content="https://casenetwork.imsglobal.org/uri/6b9fddc7-d7cc-11e8-824f-0242ac160002" property="targetUrl"></div><div property="educationalAlignment" typeof="AlignmentObject"><meta content="teaches" property="alignmentType"><meta content="Common Core State Standards for Math" property="educationalFramework"><meta content="6.RP.A.1" property="targetName"><meta content="https://casenetwork.imsglobal.org/uri/6b9c2b26-d7cc-11e8-824f-0242ac160002" property="targetUrl"></div><div class="l-measure"><h1 class="hed-alpha" id="main-hed"><span class="hed-alpha__superhed">Lesson 1</span><span class="hed-alpha__hed" property="name">Introducing Ratios and Ratio Language</span></h1><div class="hed-tagline" id="lesson-363-student_facing_learning_goals"><p>Let’s describe two quantities at the same time.</p>
+</div><h3 class="hed-gamma">Learning Targets:</h3><meta content="learning_target-5545" property="oer:hasLearningObjective"><meta content="learning_target-5547" property="oer:hasLearningObjective"><ul id="lesson-363-learning_targets"><li resource="#learning_target-5545" typeof="oer:LearningObjective Thing"><meta content="I can write or say a sentence that describes a ratio." property="name">I can write or say a sentence that describes a ratio.</li><li resource="#learning_target-5547" typeof="oer:LearningObjective Thing"><meta content="I know how to say words and numbers in the correct order to accurately describe the ratio." property="name">I know how to say words and numbers in the correct order to accurately describe the ratio.</li></ul><section id="lesson-363-activities"><section id="activity-382" resource="#activity-382" typeof="CreativeWork oer:Activity"><meta content="LearningActivity" property="learningResourceType"><meta content="#lesson-363" property="isPartOf"><meta content="PT5M" property="timeRequired"><div rel="audience" typeof="EducationalAudience"><meta content="student" property="educationalRole"><meta content="teacher" property="educationalRole"></div><div property="educationalAlignment" typeof="AlignmentObject"><meta content="requires" property="alignmentType"><meta content="Common Core State Standards for Math" property="educationalFramework"><meta content="3.MD.C.6" property="targetName"><meta content="https://casenetwork.imsglobal.org/uri/6b9fddc7-d7cc-11e8-824f-0242ac160002" property="targetUrl"></div><h2 class="hed-beta hed-beta_index" id="activity-1"><span class="hed-beta_index__numeral">1.1</span> <span class="hed-beta_index__hed" property="name">What Kind and How Many?</span></h2><div class="c-activity" id="activity-382-student_task_statement"><figure class="c-figure" data-id="8840"><img data-record-id="8840" width="360" alt="Different figures are formed by blocks" src="../../../../embeds/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBcTRoIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--dc329058c76e6b6c996f93987ce644a590bb3027/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBZzZGMjF6WDIxaGRHaGZkakpmWkdsbmFYUmhiQT09IiwiZXhwIjpudWxsLCJwdXIiOiJ2YXJpYXRpb24ifX0=--9c87e6556271e1d3a3a9dc16b03f00c39ee39775/6.1.A1.warmup2.png"></figure>
+
+<ol>
+	<li>If you sorted this set by color, how many groups would you have?</li>
+	<li>If you sorted this set by area, how many groups would you have?</li>
+	<li class="h-writing-area--short">Think of a third way you could sort these figures. What categories would you use? How many groups would you have?</li>
+</ol>
+</div></section><section id="activity-383" resource="#activity-383" typeof="CreativeWork oer:Activity"><meta content="LearningActivity" property="learningResourceType"><meta content="#lesson-363" property="isPartOf"><meta content="PT10M" property="timeRequired"><div rel="audience" typeof="EducationalAudience"><meta content="student" property="educationalRole"><meta content="teacher" property="educationalRole"></div><div property="educationalAlignment" typeof="AlignmentObject"><meta content="teaches" property="alignmentType"><meta content="Common Core State Standards for Math" property="educationalFramework"><meta content="6.RP.A.1" property="targetName"><meta content="https://casenetwork.imsglobal.org/uri/6b9c2b26-d7cc-11e8-824f-0242ac160002" property="targetUrl"></div><h2 class="hed-beta hed-beta_index" id="activity-2"><span class="hed-beta_index__numeral">1.2</span> <span class="hed-beta_index__hed" property="name">The Teacher’s Collection</span></h2><div class="c-activity" id="activity-383-student_task_statement"><ol>
+	<li>
+	<div>Think of a way to sort your teacher’s collection into two or three categories. Record your categories in the top row of the table and the amounts in the second row.</div>
+
+	<table class="show-header-column">
+		<thead>
+			<tr>
+				<th scope="col">category name</th>
+				<th scope="col" style="width:140px;"></th>
+				<th scope="col" style="width:140px;"></th>
+				<th scope="col" style="width:140px;"></th>
+			</tr>
+		</thead>
+		<tbody>
+			<tr>
+				<th scope="col">category amount</th>
+				<td></td>
+				<td></td>
+				<td></td>
+			</tr>
+		</tbody>
+	</table>
+
+	<p>Pause here so your teacher can review your work.</p>
+	</li>
+	<li>
+	<p>Write at least two sentences that describe <strong>ratios</strong> in the collection. Remember, there are many ways to write a ratio:</p>
+
+	<ul class="compressed-list">
+		<li>
+		<p>The ratio of <em>one category</em> to <em>another category</em> is ________ to ________.</p>
+		</li>
+		<li>
+		<p>The ratio of <em>one category</em> to <em>another category</em> is ________ : ________.</p>
+		</li>
+		<li>
+		<p class="h-writing-area--short">There are _______ of <em>one category</em> for every _______ of <em>another category</em>.</p>
+		</li>
+	</ul>
+	</li>
+</ol>
+</div></section><section id="activity-384" resource="#activity-384" typeof="CreativeWork oer:Activity"><meta content="LearningActivity" property="learningResourceType"><meta content="#lesson-363" property="isPartOf"><meta content="PT20M" property="timeRequired"><div rel="audience" typeof="EducationalAudience"><meta content="student" property="educationalRole"><meta content="teacher" property="educationalRole"></div><div property="educationalAlignment" typeof="AlignmentObject"><meta content="teaches" property="alignmentType"><meta content="Common Core State Standards for Math" property="educationalFramework"><meta content="6.RP.A.1" property="targetName"><meta content="https://casenetwork.imsglobal.org/uri/6b9c2b26-d7cc-11e8-824f-0242ac160002" property="targetUrl"></div><h2 class="hed-beta hed-beta_index" id="activity-3"><span class="hed-beta_index__numeral">1.3</span> <span class="hed-beta_index__hed" property="name">The Student’s Collection</span></h2><div class="c-activity" id="activity-384-student_task_statement"><ol>
+	<li>
+	<p>Sort your collection into three categories. You can experiment with different ways of arranging these categories. Then, count the items in each category, and record the information in the table.</p>
+
+	<table class="show-header-column">
+		<thead>
+			<tr>
+				<th scope="row">category name</th>
+				<th scope="col" style="width:140px;"></th>
+				<th scope="col" style="width:140px;"></th>
+				<th scope="col" style="width:140px;"></th>
+			</tr>
+		</thead>
+		<tbody>
+			<tr>
+				<th scope="row">category amount</th>
+				<td></td>
+				<td></td>
+				<td></td>
+			</tr>
+		</tbody>
+	</table>
+	</li>
+	<li>
+	<p>Write at least two sentences that describe <strong>ratios</strong> in the collection. Remember, there are many ways to write a ratio:</p>
+
+	<ul class="compressed-list h-writing-area--short">
+		<li>The ratio of <em>one category</em> to <em>another category</em> is ________ to ________.</li>
+		<li>The ratio of <em>one category</em> to <em>another category</em> is ________ : ________.</li>
+		<li>There are _______ of <em>one category</em> for every _______ of <em>another category</em>.</li>
+	</ul>
+
+	<p>Pause here so your teacher can review your sentences.</p>
+	</li>
+	<li>Make a visual display of your items that clearly shows one of your statements. Be prepared to share your display with the class.</li>
+</ol>
+</div><section id="activity-384-extension"><h3 class="hed-gamma hed-more">Are you ready for more?</h3><div class="our-grid-container">
+<div class="l-grid l-grid-1">
+<div class="l-grid__col l-grid__col_7">
+<div class="content">
+<ol>
+	<li>Use two colors to shade the rectangle so there are 2 square units of one color for every 1 square unit of the other color.</li>
+	<li class="h-writing-area--short">
+	<p>The rectangle you just colored has an area of 24 square units.</p>
+
+	<p>Draw a different shape that does <em>not</em> have an area of 24 square units, but that can also be shaded with two colors in a <span class="mjpage"><svg xmlns:xlink="http://www.w3.org/1999/xlink" width="4.259ex" height="2.176ex" style="vertical-align: -0.338ex;" viewbox="0 -791.3 1833.6 936.9" role="img" focusable="false" xmlns="http://www.w3.org/2000/svg" aria-labelledby="MathJax-SVG-1-Title">
+<title id="MathJax-SVG-1-Title">2:1</title>
+<g stroke="currentColor" fill="currentColor" stroke-width="0" transform="matrix(1 0 0 -1 0 0)" aria-hidden="true">
+ <use xlink:href="#STIXWEBMAIN-32" x="0" y="0"></use>
+ <use xlink:href="#STIXWEBMAIN-3A" x="777" y="0"></use>
+ <use xlink:href="#STIXWEBMAIN-31" x="1333" y="0"></use>
+</g>
+</svg></span> ratio. Shade your new shape using two colors.</p>
+	</li>
+</ol>
+</div>
+</div>
+
+<div class="l-grid__col l-grid__col_5">
+<div class="content">
+<figure class="c-figure" data-id="8844"><img data-record-id="8844" width="225" alt="A 4 by 6 grid of squares." src="../../../../embeds/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBckloIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--bc64b025e305f7300eb8a7c292e533f25e6d87ba/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBZzZGMjF6WDIxaGRHaGZkakpmWkdsbmFYUmhiQT09IiwiZXhwIjpudWxsLCJwdXIiOiJ2YXJpYXRpb24ifX0=--9c87e6556271e1d3a3a9dc16b03f00c39ee39775/6.2.A1_Image_6.1.png"></figure>
+</div>
+</div>
+</div>
+</div>
+</section></section></section><section id="lesson-363-student_lesson_summary"><h2 class="hed-beta hed-beta_summary is-text-color">Lesson 1 Summary</h2><p>A <strong>ratio</strong> is an association between two or more quantities. There are many ways to describe a situation in terms of ratios. For example, look at this collection:</p>
+
+<div class="our-grid-container">
+<div class="l-grid l-grid-1">
+<div class="l-grid__col l-grid__col_5">
+<div class="content">
+<figure class="c-figure" data-id="8004"><img data-record-id="8004" width="275" alt="A discrete diagram of squares and circles such that the top row contains 6 squares and the bottom row contains 3 circles." src="../../../../embeds/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBbW9lIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--15947a4af72a4ea6037007c3a0a95eb959f493e0/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBZzZGMjF6WDIxaGRHaGZkakpmWkdsbmFYUmhiQT09IiwiZXhwIjpudWxsLCJwdXIiOiJ2YXJpYXRpb24ifX0=--9c87e6556271e1d3a3a9dc16b03f00c39ee39775/6.2.A1_Image_9.png"></figure>
+</div>
+</div>
+
+<div class="l-grid__col l-grid__col_7">
+<div class="content">
+<p>Here are some correct ways to describe the collection:</p>
+
+<ul class="compressed-list">
+	<li>The ratio of squares to circles is <span class="mjpage"><svg xmlns:xlink="http://www.w3.org/1999/xlink" width="4.259ex" height="2.176ex" style="vertical-align: -0.338ex;" viewbox="0 -791.3 1833.6 936.9" role="img" focusable="false" xmlns="http://www.w3.org/2000/svg" aria-labelledby="MathJax-SVG-2-Title">
+<title id="MathJax-SVG-2-Title">6:3</title>
+<g stroke="currentColor" fill="currentColor" stroke-width="0" transform="matrix(1 0 0 -1 0 0)" aria-hidden="true">
+ <use xlink:href="#STIXWEBMAIN-36" x="0" y="0"></use>
+ <use xlink:href="#STIXWEBMAIN-3A" x="777" y="0"></use>
+ <use xlink:href="#STIXWEBMAIN-33" x="1333" y="0"></use>
+</g>
+</svg></span>.</li>
+	<li>The ratio of circles to squares is 3 to 6.</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+
+<p>Notice that the shapes can be arranged in equal groups, which allow us to describe the shapes using other numbers.</p>
+
+<div class="our-grid-container">
+<div class="l-grid l-grid-1">
+<div class="l-grid__col l-grid__col_5">
+<div class="content">
+<figure class="c-figure" data-id="8005"><img data-record-id="8005" width="275" alt="A discrete diagram of 6 squares and 3 circles organized into 3 equal groups of 2 squares and 1 circle each." src="../../../../embeds/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBbXNlIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--07fc2b15cd73d93da36798a98be06ac2ea3b28fa/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBZzZGMjF6WDIxaGRHaGZkakpmWkdsbmFYUmhiQT09IiwiZXhwIjpudWxsLCJwdXIiOiJ2YXJpYXRpb24ifX0=--9c87e6556271e1d3a3a9dc16b03f00c39ee39775/6.2.A1_Image_10.png"></figure>
+</div>
+</div>
+
+<div class="l-grid__col l-grid__col_7">
+<div class="content">
+<ul class="compressed-list">
+	<li>There are 2 squares for every 1 circle.</li>
+	<li>There is 1 circle for every 2 squares.</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+
+
+</section><section id="lesson-363-glossary_terms"><h2 class="hed-beta is-text-color">Glossary Terms</h2><div class="c-unit-glossary__group"><dt class="c-unit-glossary__term">ratio</dt><dd class="c-unit-glossary__definition"><p>A ratio is an association between two or more quantities.</p>
+
+<div class="our-grid-container">
+<div class="l-grid l-grid-1">
+<div class="l-grid__col l-grid__col_6">
+<div class="content">
+<p>For example, the ratio <span class="mjpage"><svg xmlns:xlink="http://www.w3.org/1999/xlink" width="4.259ex" height="2.176ex" style="vertical-align: -0.338ex;" viewbox="0 -791.3 1833.6 936.9" role="img" focusable="false" xmlns="http://www.w3.org/2000/svg" aria-labelledby="MathJax-SVG-3-Title">
+<title id="MathJax-SVG-3-Title">3:2</title>
+<g stroke="currentColor" fill="currentColor" stroke-width="0" transform="matrix(1 0 0 -1 0 0)" aria-hidden="true">
+ <use xlink:href="#STIXWEBMAIN-33" x="0" y="0"></use>
+ <use xlink:href="#STIXWEBMAIN-3A" x="777" y="0"></use>
+ <use xlink:href="#STIXWEBMAIN-32" x="1333" y="0"></use>
+</g>
+</svg></span> could describe a recipe that uses 3 cups of flour for every 2 eggs, or a boat that moves 3 meters every 2 seconds. One way to represent the ratio <span class="mjpage"><svg xmlns:xlink="http://www.w3.org/1999/xlink" width="4.259ex" height="2.176ex" style="vertical-align: -0.338ex;" viewbox="0 -791.3 1833.6 936.9" role="img" focusable="false" xmlns="http://www.w3.org/2000/svg" aria-labelledby="MathJax-SVG-4-Title">
+<title id="MathJax-SVG-4-Title">3:2</title>
+<g stroke="currentColor" fill="currentColor" stroke-width="0" transform="matrix(1 0 0 -1 0 0)" aria-hidden="true">
+ <use xlink:href="#STIXWEBMAIN-33" x="0" y="0"></use>
+ <use xlink:href="#STIXWEBMAIN-3A" x="777" y="0"></use>
+ <use xlink:href="#STIXWEBMAIN-32" x="1333" y="0"></use>
+</g>
+</svg></span> is with a diagram that has 3 blue squares for every 2 green squares.</p>
+</div>
+</div>
+
+<div class="l-grid__col l-grid__col_6">
+<div class="content">
+<figure class="c-figure" data-id="11574"><img data-record-id="11574" class="" width="250" alt="A diagram representing ratio" src="../../../../embeds/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBbHNzIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--63ce62e03b230eeb181cb61875c77586f511595f/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBZzZGMjF6WDIxaGRHaGZkakpmWkdsbmFYUmhiQT09IiwiZXhwIjpudWxsLCJwdXIiOiJ2YXJpYXRpb24ifX0=--9c87e6556271e1d3a3a9dc16b03f00c39ee39775/6.glossary-ratio.png"></figure>
+</div>
+</div>
+</div>
+</div>
+
+
+</dd></div></section><section class="page-problems page" data-title="Lesson 1 Practice Problems" id="lesson-363-practice_problems"><h2 class="hed-beta">Lesson 1 Practice Problems</h2><ol><li class="c-problem" data-problem-style="short_answer_response" data-problem-type="Multiple Fill-in-Blank" id="problem_366"><p>In a fruit basket there are 9 bananas, 4 apples, and 3 plums. </p>
+
+<ol>
+	<li class="h-headspace">The ratio of bananas to apples is ________  <strong>: </strong>________.</li>
+	<li class="h-headspace">The ratio of plums to apples is ________ to ________.</li>
+	<li class="h-headspace">For every ________ apples, there are ________ plums.</li>
+	<li class="h-headspace">For every 3 bananas there is one ________.</li>
+</ol>
+</li><li class="c-problem" data-problem-style="short_answer_response" data-problem-type="Multiple Fill-in-Blank" id="problem_367"><p>Complete the sentences to describe this picture.</p>
+
+<div class="our-grid-container">
+<div class="l-grid l-grid-1">
+<div class="l-grid__col l-grid__col_5">
+<div class="content">
+<figure class="c-figure" data-id="11908"><img data-record-id="11908" alt="4 cats and 3 dogs." src="../../../../embeds/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBcVl0IiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--85f109dcce15a573a066dbebcaf1f4cd9855508a/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBZzZGMjF6WDIxaGRHaGZkakpmWkdsbmFYUmhiQT09IiwiZXhwIjpudWxsLCJwdXIiOiJ2YXJpYXRpb24ifX0=--9c87e6556271e1d3a3a9dc16b03f00c39ee39775/6.2.A.PP_Image_1.png"></figure>
+</div>
+</div>
+
+<div class="l-grid__col l-grid__col_7">
+<div class="content">
+<ol>
+	<li class="h-headspace">The ratio of dogs to cats is _______.</li>
+	<li class="h-headspace">For every _____ dogs, there are _____ cats.</li>
+</ol>
+</div>
+</div>
+</div>
+</div>
+
+
+</li><li class="c-problem" data-problem-style="restricted_constructed_response" data-problem-type="Restricted Constructed Response" id="problem_368"><p>Write two different sentences that use ratios to describe the number of eyes and legs in this picture.</p>
+
+<figure class="c-figure" data-id="11909"><img data-record-id="11909" width="233" alt='"A hippopotamus with 2 eyes and 4 legs and a giant turtle with 2 eyes and 4 legs."' src="../../../../embeds/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBcWN0IiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--18c2486ce9f899b4c6ab5be4f8f5c4c332110da3/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBZzZGMjF6WDIxaGRHaGZkakpmWkdsbmFYUmhiQT09IiwiZXhwIjpudWxsLCJwdXIiOiJ2YXJpYXRpb24ifX0=--9c87e6556271e1d3a3a9dc16b03f00c39ee39775/6.2.A.PP_Image_2.png"></figure>
+</li><li class="c-problem" data-problem-style="short_answer_response" data-problem-type="Short Answer" id="problem_312"><p>Choose an appropriate unit of measurement for each quantity.</p>
+
+<div class="">
+<div class="our-grid-container">
+<div class="l-grid l-grid-1">
+<div class="l-grid__col l-grid__col_6">
+<div class="content">
+<ol class="compressed-list">
+	<li>area of a rectangle</li>
+	<li>volume of a prism</li>
+	<li>side of a square</li>
+	<li>area of a square</li>
+	<li>volume of a cube</li>
+</ol>
+</div>
+</div>
+
+<div class="l-grid__col l-grid__col_6">
+<div class="content">
+<ul class="compressed-list">
+	<li>cm</li>
+	<li>cm<sup>3</sup>
+</li>
+	<li>cm<sup>2</sup>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</div>
+</li><li class="c-problem" data-problem-style="extended_constructed_response" data-problem-type="Extended Constructed Response" id="problem_292"><p>Find the volume and surface area of each prism. </p>
+
+<div class="our-grid-container">
+<div class="l-grid l-grid-1">
+<div class="l-grid__col l-grid__col_10">
+<div class="content">
+<ol>
+	<li>Prism A: 3 cm by 3 cm by 3 cm</li>
+</ol>
+</div>
+</div>
+
+<div class="l-grid__col l-grid__col_2">
+<div class="content">
+
+<figure class="c-figure" data-id="11892"><img data-record-id="11892" alt="A cube whose length, width, and height are each 3 centimeters." src="../../../../embeds/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBcFl0IiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--18ac98d71652feecd4ce994e3a914d567553afbd/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBZzZGMjF6WDIxaGRHaGZkakpmWkdsbmFYUmhiQT09IiwiZXhwIjpudWxsLCJwdXIiOiJ2YXJpYXRpb24ifX0=--9c87e6556271e1d3a3a9dc16b03f00c39ee39775/6.1.E.PP_Image_24.png"></figure>​
+</div>
+</div>
+</div>
+</div>
+
+<div class="our-grid-container">
+<div class="l-grid l-grid-1">
+<div class="l-grid__col l-grid__col_9">
+<div class="content">
+<ol start="2">
+	<li>Prism B: 5 cm by 5 cm by 1 cm</li>
+</ol>
+</div>
+</div>
+
+<div class="l-grid__col l-grid__col_3">
+<div class="content">
+<figure class="c-figure" data-id="11893"><img data-record-id="11893" alt="Prism B: 5 cm by 5 cm by 1 cm" src="../../../../embeds/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBcGN0IiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--e344e04111a8230d6f198c180b0ed7c7af85f921/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBZzZGMjF6WDIxaGRHaGZkakpmWkdsbmFYUmhiQT09IiwiZXhwIjpudWxsLCJwdXIiOiJ2YXJpYXRpb24ifX0=--9c87e6556271e1d3a3a9dc16b03f00c39ee39775/6.1.E.PP_Image_25.png"></figure>
+</div>
+</div>
+</div>
+</div>
+
+<ol start="3">
+	<li>
+	<p>Compare the volumes of the prisms and then their surface areas. Does the prism with the greater volume also have the greater surface area?</p>
+	</li>
+</ol>
+</li><li class="c-problem" data-problem-style="short_answer_response" data-problem-type="Multiple Choice (Images)" id="problem_240"><p>Which figure is a triangular prism? Select <strong>all</strong> that apply.</p>
+
+<figure class="c-figure" data-id="11858"><img data-record-id="11858" width="360" alt="5 different prisms are shown with different bases" src="../../../../embeds/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBblF0IiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--92275efa3beff85e807ea44370e26b15fc1b7056/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBZzZGMjF6WDIxaGRHaGZkakpmWkdsbmFYUmhiQT09IiwiZXhwIjpudWxsLCJwdXIiOiJ2YXJpYXRpb24ifX0=--9c87e6556271e1d3a3a9dc16b03f00c39ee39775/6.1.E.PP.New.Image.10.png"></figure>
+</li></ol></section></div></main><div class="l-layout__prevtopnext"><nav class="c-nav-prevtopnext"><ul class="c-nav-prevtopnext__menu"><li class="c-nav-prevtopnext__item"><li class="c-nav-prevtopnext__item"><a class="c-nav-prevtopnext__link is-top" href="#main-hed">Back to top</a></li><li class="c-nav-prevtopnext__item"><a class="c-nav-prevtopnext__link is-next" href="../lesson-2/index.html">Lesson 2</a></li></ul></nav></div></div></div><svg xmlns="http://www.w3.org/2000/svg" style="display: none;"><defs id="MathJax_SVG_glyphs"><path stroke-width="0" id="STIXWEBMAIN-32" d="M474 137l-54 -137h-391v12l178 189c94 99 130 175 130 260c0 91 -54 141 -139 141c-72 0 -107 -32 -147 -130l-21 5c21 117 85 199 208 199c113 0 185 -77 185 -176c0 -79 -39 -154 -128 -248l-165 -176h234c42 0 63 11 96 67Z"></path><path stroke-width="0" id="STIXWEBMAIN-3A" d="M192 403c0 -30 -25 -55 -55 -55s-56 25 -56 55c0 32 24 56 56 56c30 0 55 -26 55 -56zM192 44c0 -30 -25 -55 -55 -55s-56 25 -56 55c0 32 24 56 56 56c30 0 55 -26 55 -56Z"></path><path stroke-width="0" id="STIXWEBMAIN-31" d="M394 0h-276v15c74 4 95 25 95 80v449c0 34 -9 49 -30 49c-10 0 -27 -5 -45 -12l-27 -10v14l179 91l9 -3v-597c0 -43 20 -61 95 -61v-15Z"></path><path stroke-width="0" id="STIXWEBMAIN-36" d="M446 684l2 -16c-157 -26 -269 -134 -296 -285c49 38 83 45 127 45c117 0 189 -80 189 -209c0 -64 -18 -120 -51 -160c-37 -46 -93 -73 -159 -73c-79 0 -142 37 -177 101c-28 51 -47 122 -47 192c0 108 38 203 109 276c86 90 165 114 303 129zM378 188 c0 128 -42 194 -135 194c-57 0 -116 -24 -116 -116c0 -152 48 -252 142 -252c72 0 109 72 109 174Z"></path><path stroke-width="0" id="STIXWEBMAIN-33" d="M61 510l-16 4c29 95 92 162 196 162c93 0 156 -55 156 -137c0 -48 -26 -98 -93 -138c44 -19 62 -31 83 -53c28 -31 44 -77 44 -129c0 -53 -17 -102 -46 -140c-48 -64 -143 -93 -232 -93c-73 0 -112 21 -112 57c0 21 18 36 41 36c17 0 33 -6 61 -26c37 -26 58 -31 86 -31 c74 0 130 68 130 153c0 76 -35 125 -104 145c-22 7 -45 10 -102 10v14c38 13 64 24 84 36c49 28 81 73 81 134c0 68 -42 102 -108 102c-62 0 -108 -32 -149 -106Z"></path></defs></svg></div><footer class="l-layout__footer"><div class="c-footer"><div class="c-footer__copyrights">Open Up Resources 6-8 Math is published as an Open Educational Resource. <a property="http://creativecommons.org/ns#license" target="_blank" href="https://openupresources.org/open-up-resources-6-8-math-license/">Learn more</a> about licensing terms applicable to the content on this page.</div></div></footer></div></body></html>

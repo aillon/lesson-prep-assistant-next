@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html><head><meta content="text/html; charset=UTF-8" http-equiv="Content-Type"><meta content="width=device-width" name="viewport"><meta author="Open Up Resources and Illustrative Mathematics"><title>Grade 6 Mathematics, Unit 2.3 - Open Up Resources</title><script async="true" src="https://www.googletagmanager.com/gtag/js?id=G-W2EBGRPQYG"></script><script>window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+
+// cookie name is set by the Gateway App
+function userIdFromCookie() {
+  var cookieName = 'curriculum_uid';
+  var matches = document.cookie.match('(^|[^;]+)\\s*' + cookieName + '\\s*=\\s*([^;]+)');
+  if (!matches) return null;
+  return matches.pop();
+}
+
+var global_ga_params = {"page_audience":"student","curriculum":"ms_math_v2","sequence":"ccss","page_locale":"en"};
+global_ga_params['user_id'] = userIdFromCookie();
+gtag('config', 'G-W2EBGRPQYG', global_ga_params);
+
+function sendAnalyticsEvent(event){
+  var targetData = event.target.dataset;
+  var gaParams = {
+      "category": targetData.eventCategory,
+      "label": targetData.eventLabel,
+      "node": targetData.eventNode,
+  };
+  if (targetData.eventType == "download")
+    gaParams["file_name"] = event.target.href.split("/").pop();
+  gtag("event", targetData.eventType, gaParams);
+}
+
+document.addEventListener('DOMContentLoaded', function(){
+  document.querySelectorAll('[data-event-type]').forEach((element) => {
+    element.addEventListener('click', sendAnalyticsEvent);
+  });
+});</script><!--Adobe Web Fonts Project--><link href="https://use.typekit.net/oul3dyi.css" rel="stylesheet"><!-- Begin Project Styles --><script src="../../../../assets/javascript/scripts-d90bec07.js"></script>
+<script src="../../../../assets/stylesheets/styles-268f3480.js"></script><link rel="stylesheet" media="all" href="../../../../assets/stylesheets/styles-2100d7d7.css"><script src="../../../../assets/stylesheets/theme-unit2-305449df.js"></script><link rel="stylesheet" media="all" href="../../../../assets/stylesheets/theme-unit2-1bebc5a1.css"><!-- /End Project Styles --><script src="https://www.geogebra.org/apps/deployggb.js" type="text/javascript"></script></head><body data-standard-set="CCSS" prefix="ocx:https://github.com/K12OCX/k12ocx-specs/terms/ oer:http://oerschema.org/" vocab="http://schema.org/"><div class="l-layout"><header class="l-layout__header"><header class="c-nav-global"><div class="c-nav-global__wrapper"><a class="c-nav-global__logolink" href="https://access.openupresources.org/curricula" title="Curriculum Access - Open Up Resources"><img alt="Open Up Resources Logo" class="c-nav-global__logoimg" src="../../../../nav-global-logo.svg"></a><a aria-hidden="true" class="c-nav-global__menu" href="#open-up-resources-menu">Menu</a><nav class="c-nav-global__nav" id="open-up-resources-menu"><a aria-hidden="true" class="c-nav-global__menu" href="#">Close</a><ul class="c-nav-global__list" id="menu-header"><li class="c-nav-global__listitem"><a class="c-nav-global__link" href="https://openupresources.org/mathematics-professional-development/">Professional Learning</a></li><li class="c-nav-global__listitem"><a class="c-nav-global__link" href="https://openupresources.org/mathematics-implementation-support/">Implementation Support</a></li><li class="c-nav-global__listitem"><a class="c-nav-global__link" href="https://openupresources.org/about-us/">About Us</a></li><li class="c-nav-global__listitem"><a class="c-nav-global__link" href="https://openupresources.org/contact-us/">Contact</a></li></ul></nav></div></header><nav class="c-nav-curriculum"><ul class="c-nav-curriculum__items"><li class="c-nav-curriculum__branding"><a class="c-nav-curriculum__logo" href="../../../index.html">Open Up Resources 6–8 Math </a><a class="c-nav-curriculum__section-text-suffix" data-title-medium="Grade 6 Math" data-title-short="Grade 6" href="../../index.html"></a></li><li class="c-nav-curriculum__item c-nav-curriculum__course"><button aria-controls="menu" aria-expanded="false" aria-label="Course menu" class="js-nav-toggle c-nav-curriculum__js-toggle" data-title-medium="Grade 6 Math" data-title-short="Grade 6" id="nav-curriculum__course-toggle"><span class="c-nav-curriculum__section-text-swap">Grade 6 Mathematics</span></button><ul aria-hidden="true" aria-labelledby="nav-curriculum__course-toggle" class="js-nav-menu c-nav-curriculum__js-menu"><li class="c-nav-curriculum__js-item"><a class="is-current" data-title-medium="Grade 6 Math" data-title-short="Grade 6" href="../../index.html"><span class="c-nav-curriculum__course-swap">Grade 6 Mathematics</span></a></li><li class="c-nav-curriculum__js-item"><a class="" data-title-medium="Grade 7 Math" data-title-short="Grade 7" href="../../../grade-7/index.html"><span class="c-nav-curriculum__course-swap">Grade 7 Mathematics</span></a></li><li class="c-nav-curriculum__js-item"><a class="" data-title-medium="Grade 8 Math" data-title-short="Grade 8" href="../../../grade-8/index.html"><span class="c-nav-curriculum__course-swap">Grade 8 Mathematics</span></a></li></ul></li><li class="c-nav-curriculum__item c-nav-curriculum__item_units" tabindex="0"><a class="c-nav-curriculum__item-title c-nav-curriculum__item-title_unit" href="../../index.html">Units</a><ul class="c-nav-curriculum__item-menu c-nav-curriculum__item-menu_units"><li><a class="" href="../../unit-1/index.html">1</a></li><li><a class="is-current" href="../index.html">2</a></li><li><a class="" href="../../unit-3/index.html">3</a></li><li><a class="" href="../../unit-4/index.html">4</a></li><li><a class="" href="../../unit-5/index.html">5</a></li><li><a class="" href="../../unit-6/index.html">6</a></li><li><a class="" href="../../unit-7/index.html">7</a></li><li><a class="" href="../../unit-8/index.html">8</a></li><li><a class="" href="../../unit-9/index.html">9</a></li></ul></li></ul></nav></header><div class="l-layout__body"><div class="l-layout__content-wrapper"><input aria-hidden="true" class="l-layout__hideshow-input" id="hideshow" name="hideshow" type="checkbox"><label aria-hidden="true" class="l-layout__hideshow-label" for="hideshow"></label><div class="l-layout__content"><nav class="l-layout__navigation"><div class="c-nav-content"><h2 class="hed-beta"><span class="hed-beta__superhed">Unit 2</span> <span class="hed-beta__hed">Lesson 3</span></h2><p class="c-nav-content__skipnav"><a href="#main-content">↓ Skip to main content</a></p><ul><li><a href="#activity-1">Activity 3.1</a></li><li><a href="#activity-2">Activity 3.2</a></li><li><a href="#activity-3">Activity 3.3</a></li><li><a href="#lesson-405-student_lesson_summary">Lesson 3 Summary</a></li><li><a href="#lesson-405-practice_problems">Practice Problems</a></li></ul></div></nav><main class="l-layout__main" id="main-content" resource="#lesson-405" typeof="CreativeWork oer:Lesson"><meta content="/ms_math_v2/export/en/digital/website/ccss/grade-6/unit-2/index.html#unit-361" property="isPartOf"><meta content="Lesson" property="learningResourceType"><div rel="audience" typeof="EducationalAudience"><meta content="student" property="educationalRole"></div><div property="educationalAlignment" typeof="AlignmentObject"><meta content="Educational level" property="alignmentType"><meta content="US Grade Levels" property="educationalFramework"><meta content="6" property="targetName"><meta content="http://purl.org/ASN/scheme/ASNEducationLevel/6" property="targetUrl"></div><div property="educationalAlignment" typeof="AlignmentObject"><meta content="teaches" property="alignmentType"><meta content="Common Core State Standards for Math" property="educationalFramework"><meta content="6.RP.A.1" property="targetName"><meta content="https://casenetwork.imsglobal.org/uri/6b9c2b26-d7cc-11e8-824f-0242ac160002" property="targetUrl"></div><div class="l-measure"><h1 class="hed-alpha" id="main-hed"><span class="hed-alpha__superhed">Lesson 3</span><span class="hed-alpha__hed" property="name">Recipes</span></h1><div class="hed-tagline" id="lesson-405-student_facing_learning_goals"><p>Let’s explore how ratios affect the way a recipe tastes.</p>
+</div><h3 class="hed-gamma">Learning Targets:</h3><meta content="learning_target-5540" property="oer:hasLearningObjective"><meta content="learning_target-5549" property="oer:hasLearningObjective"><meta content="learning_target-5550" property="oer:hasLearningObjective"><ul id="lesson-405-learning_targets"><li resource="#learning_target-5540" typeof="oer:LearningObjective Thing"><meta content="I can explain the meaning of equivalent ratios using a recipe as an example." property="name">I can explain the meaning of equivalent ratios using a recipe as an example.</li><li resource="#learning_target-5549" typeof="oer:LearningObjective Thing"><meta content="I can use a diagram to represent a recipe, a double batch, and a triple batch of a recipe." property="name">I can use a diagram to represent a recipe, a double batch, and a triple batch of a recipe.</li><li resource="#learning_target-5550" typeof="oer:LearningObjective Thing"><meta content="I know what it means to double or triple a recipe. " property="name">I know what it means to double or triple a recipe. </li></ul><section id="lesson-405-activities"><section id="activity-422" resource="#activity-422" typeof="CreativeWork oer:Activity"><meta content="LearningActivity" property="learningResourceType"><meta content="#lesson-405" property="isPartOf"><meta content="PT5M" property="timeRequired"><div rel="audience" typeof="EducationalAudience"><meta content="student" property="educationalRole"><meta content="teacher" property="educationalRole"></div><div property="educationalAlignment" typeof="AlignmentObject"><meta content="teaches" property="alignmentType"><meta content="Common Core State Standards for Math" property="educationalFramework"><meta content="6.RP.A.1" property="targetName"><meta content="https://casenetwork.imsglobal.org/uri/6b9c2b26-d7cc-11e8-824f-0242ac160002" property="targetUrl"></div><h2 class="hed-beta hed-beta_index" id="activity-1"><span class="hed-beta_index__numeral">3.1</span> <span class="hed-beta_index__hed" property="name">Flower Pattern</span></h2><div class="c-activity" id="activity-422-student_task_statement"><p>This flower is made up of yellow hexagons, red trapezoids, and green triangles.</p>
+
+<div class="our-grid-container">
+<div class="l-grid l-grid-1">
+<div class="l-grid__col l-grid__col_4">
+<div class="content">
+<figure class="c-figure" data-id="8858"><img data-record-id="8858" width="120" alt='"A figure that contains hexagons, trapezoids, and triangles arranged to represent a flower. The figure contains 6 yellow hexagons, 2 red trapezoids, and 9 green triangles."' src="../../../../embeds/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBc0FoIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--d7ec9a0ffffb2860015ce15628fd148ba8128577/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBZzZGMjF6WDIxaGRHaGZkakpmWkdsbmFYUmhiQT09IiwiZXhwIjpudWxsLCJwdXIiOiJ2YXJpYXRpb24ifX0=--9c87e6556271e1d3a3a9dc16b03f00c39ee39775/6.2.A.PP_Image_5.png"></figure>
+</div>
+</div>
+
+<div class="l-grid__col l-grid__col_8">
+<div class="content">
+<ol>
+	<li class="h-writing-area--short">Write sentences to describe the ratios of the shapes that make up this pattern.</li>
+	<li>How many of each shape would be in two copies of this flower pattern?</li>
+</ol>
+</div>
+</div>
+</div>
+</div>
+</div></section><section id="activity-423" resource="#activity-423" typeof="CreativeWork oer:Activity"><meta content="LearningActivity" property="learningResourceType"><meta content="#lesson-405" property="isPartOf"><meta content="PT15M" property="timeRequired"><div rel="audience" typeof="EducationalAudience"><meta content="student" property="educationalRole"><meta content="teacher" property="educationalRole"></div><div property="educationalAlignment" typeof="AlignmentObject"><meta content="teaches" property="alignmentType"><meta content="Common Core State Standards for Math" property="educationalFramework"><meta content="6.RP.A.1" property="targetName"><meta content="https://casenetwork.imsglobal.org/uri/6b9c2b26-d7cc-11e8-824f-0242ac160002" property="targetUrl"></div><h2 class="hed-beta hed-beta_index" id="activity-2"><span class="hed-beta_index__numeral">3.2</span> <span class="hed-beta_index__hed" property="name">Powdered Drink Mix</span></h2><div class="c-activity" id="activity-423-student_task_statement"><p>Here are diagrams representing three mixtures of powdered drink mix and water:</p>
+
+<figure class="c-figure" data-id="8863"><img data-record-id="8863" width="420" alt='"A figure of three diagrams, labeled "A", "B", and "C", each contain white and blue squares. Diagram A has 4 white squares and 1 blue square. Diagram B has 4 white squares and 1 blue square. Diagram C has 8 white squares and 2 blue squares. There is a legend labeled "key" where 1 white square represents 1 teaspoon salt and 1 blue square represents 1 cup water." ' src="../../../../embeds/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBc1VoIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--7a99f04db0e5ef5d5f48f5e19d4e655ad7a24afd/6.2.B1_Image_3.2_en.svg"></figure>
+
+<ol>
+	<li class="h-writing-area--short">
+	<p>How would the taste of Mixture A compare to the taste of Mixture B?</p>
+	</li>
+	<li>
+	<p>Use the diagrams to complete each statement:</p>
+
+	<ol>
+		<li>
+		<p>Mixture B uses ______ cups of water and ______ teaspoons of drink mix. The ratio of cups of water to teaspoons of drink mix in Mixture B is ________.</p>
+		</li>
+		<li>
+		<p>Mixture C uses ______ cups of water and ______ teaspoons of drink mix. The ratio of cups of water to teaspoons of drink mix in Mixture C is ________.</p>
+		</li>
+	</ol>
+	</li>
+	<li class="h-writing-area--short">How would the taste of Mixture B compare to the taste of Mixture C?</li>
+</ol>
+</div><section id="activity-423-extension"><h3 class="hed-gamma hed-more">Are you ready for more?</h3><p>Sports drinks use sodium (better known as salt) to help people replenish electrolytes. Here are the nutrition labels of two sports drinks.</p>
+
+<figure class="c-figure" data-id="8861"><img data-record-id="8861" width="540" alt="Two differing nutritional facts " src="../../../../embeds/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBc01oIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--8316419a05f0db02eb084d980b6a015d5e818ef1/6.2.B3.Extension.01_en.svg"></figure>
+
+<ol>
+	<li class="h-writing-area--short">Which of these drinks is saltier? Explain how you know.</li>
+	<li>If you wanted to make sure a sports drink was less salty than both of the ones given, what ratio of sodium to water would you use?</li>
+</ol>
+</section></section><section id="activity-424" resource="#activity-424" typeof="CreativeWork oer:Activity"><meta content="LearningActivity" property="learningResourceType"><meta content="#lesson-405" property="isPartOf"><meta content="PT15M" property="timeRequired"><div rel="audience" typeof="EducationalAudience"><meta content="student" property="educationalRole"><meta content="teacher" property="educationalRole"></div><div property="educationalAlignment" typeof="AlignmentObject"><meta content="teaches" property="alignmentType"><meta content="Common Core State Standards for Math" property="educationalFramework"><meta content="6.RP.A.1" property="targetName"><meta content="https://casenetwork.imsglobal.org/uri/6b9c2b26-d7cc-11e8-824f-0242ac160002" property="targetUrl"></div><h2 class="hed-beta hed-beta_index" id="activity-3"><span class="hed-beta_index__numeral">3.3</span> <span class="hed-beta_index__hed" property="name">Batches of Cookies</span></h2><div class="c-activity" id="activity-424-student_task_statement"><p>A recipe for one batch of cookies calls for 5 cups of flour and 2 teaspoons of vanilla.</p>
+
+<ol>
+	<li class="h-writing-area--short">Draw a diagram that shows the amount of flour and vanilla needed for <em>two</em> batches of cookies.</li>
+	<li class="h-writing-area--short">How many batches can you make with 15 cups of flour and 6 teaspoons of vanilla? Indicate the additional batches by adding more ingredients to your diagram.</li>
+	<li class="h-writing-area--short">How much flour and vanilla would you need for 5 batches of cookies?</li>
+	<li>
+	<p>Whether the ratio of cups of flour to teaspoons of vanilla is <span class="mjpage"><svg xmlns:xlink="http://www.w3.org/1999/xlink" width="4.259ex" height="2.176ex" style="vertical-align: -0.338ex;" viewbox="0 -791.3 1833.6 936.9" role="img" focusable="false" xmlns="http://www.w3.org/2000/svg" aria-labelledby="MathJax-SVG-1-Title">
+<title id="MathJax-SVG-1-Title">5:2</title>
+<g stroke="currentColor" fill="currentColor" stroke-width="0" transform="matrix(1 0 0 -1 0 0)" aria-hidden="true">
+ <use xlink:href="#STIXWEBMAIN-35" x="0" y="0"></use>
+ <use xlink:href="#STIXWEBMAIN-3A" x="777" y="0"></use>
+ <use xlink:href="#STIXWEBMAIN-32" x="1333" y="0"></use>
+</g>
+</svg></span>, <span class="mjpage"><svg xmlns:xlink="http://www.w3.org/1999/xlink" width="5.42ex" height="2.176ex" style="vertical-align: -0.338ex;" viewbox="0 -791.3 2333.6 936.9" role="img" focusable="false" xmlns="http://www.w3.org/2000/svg" aria-labelledby="MathJax-SVG-2-Title">
+<title id="MathJax-SVG-2-Title">10:4</title>
+<g stroke="currentColor" fill="currentColor" stroke-width="0" transform="matrix(1 0 0 -1 0 0)" aria-hidden="true">
+ <use xlink:href="#STIXWEBMAIN-31"></use>
+ <use xlink:href="#STIXWEBMAIN-30" x="500" y="0"></use>
+ <use xlink:href="#STIXWEBMAIN-3A" x="1277" y="0"></use>
+ <use xlink:href="#STIXWEBMAIN-34" x="1833" y="0"></use>
+</g>
+</svg></span>, or <span class="mjpage"><svg xmlns:xlink="http://www.w3.org/1999/xlink" width="5.42ex" height="2.176ex" style="vertical-align: -0.338ex;" viewbox="0 -791.3 2333.6 936.9" role="img" focusable="false" xmlns="http://www.w3.org/2000/svg" aria-labelledby="MathJax-SVG-3-Title">
+<title id="MathJax-SVG-3-Title">15:6</title>
+<g stroke="currentColor" fill="currentColor" stroke-width="0" transform="matrix(1 0 0 -1 0 0)" aria-hidden="true">
+ <use xlink:href="#STIXWEBMAIN-31"></use>
+ <use xlink:href="#STIXWEBMAIN-35" x="500" y="0"></use>
+ <use xlink:href="#STIXWEBMAIN-3A" x="1277" y="0"></use>
+ <use xlink:href="#STIXWEBMAIN-36" x="1833" y="0"></use>
+</g>
+</svg></span>, the recipes would make cookies that taste the same. We call these <strong>equivalent ratios</strong>.</p>
+
+	<ol>
+		<li>
+		<div>Find another ratio of cups of flour to teaspoons of vanilla that is equivalent to these ratios.</div>
+		</li>
+		<li class="">
+		<div>How many batches can you make using this new ratio of ingredients?</div>
+		</li>
+	</ol>
+	</li>
+</ol>
+</div></section></section><section id="lesson-405-student_lesson_summary"><h2 class="hed-beta hed-beta_summary is-text-color">Lesson 3 Summary</h2><p>A recipe for fizzy juice says, “Mix 5 cups of cranberry juice with 2 cups of soda water.”</p>
+
+<p>To double this recipe, we would use 10 cups of cranberry juice with 4 cups of soda water. To triple this recipe, we would use 15 cups of cranberry juice with 6 cups of soda water.</p>
+
+<p>This diagram shows a single batch of the recipe, a double batch, and a triple batch:</p>
+
+<figure class="c-figure" data-id="8012"><img data-record-id="8012" width="450" alt="“”" src="../../../../embeds/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBbkllIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--86050a6ecb320fcd951856b25c26cba7cc9121b1/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBZzZGMjF6WDIxaGRHaGZkakpmWkdsbmFYUmhiQT09IiwiZXhwIjpudWxsLCJwdXIiOiJ2YXJpYXRpb24ifX0=--9c87e6556271e1d3a3a9dc16b03f00c39ee39775/6.2.B1_Image_6.1.png"></figure>
+
+
+
+<p>We say that the ratios <span class="mjpage"><svg xmlns:xlink="http://www.w3.org/1999/xlink" width="4.259ex" height="2.176ex" style="vertical-align: -0.338ex;" viewbox="0 -791.3 1833.6 936.9" role="img" focusable="false" xmlns="http://www.w3.org/2000/svg" aria-labelledby="MathJax-SVG-4-Title">
+<title id="MathJax-SVG-4-Title">5 : 2</title>
+<g stroke="currentColor" fill="currentColor" stroke-width="0" transform="matrix(1 0 0 -1 0 0)" aria-hidden="true">
+ <use xlink:href="#STIXWEBMAIN-35" x="0" y="0"></use>
+ <use xlink:href="#STIXWEBMAIN-3A" x="777" y="0"></use>
+ <use xlink:href="#STIXWEBMAIN-32" x="1333" y="0"></use>
+</g>
+</svg></span>, <span class="mjpage"><svg xmlns:xlink="http://www.w3.org/1999/xlink" width="5.42ex" height="2.176ex" style="vertical-align: -0.338ex;" viewbox="0 -791.3 2333.6 936.9" role="img" focusable="false" xmlns="http://www.w3.org/2000/svg" aria-labelledby="MathJax-SVG-5-Title">
+<title id="MathJax-SVG-5-Title">10 : 4</title>
+<g stroke="currentColor" fill="currentColor" stroke-width="0" transform="matrix(1 0 0 -1 0 0)" aria-hidden="true">
+ <use xlink:href="#STIXWEBMAIN-31"></use>
+ <use xlink:href="#STIXWEBMAIN-30" x="500" y="0"></use>
+ <use xlink:href="#STIXWEBMAIN-3A" x="1277" y="0"></use>
+ <use xlink:href="#STIXWEBMAIN-34" x="1833" y="0"></use>
+</g>
+</svg></span>, and <span class="mjpage"><svg xmlns:xlink="http://www.w3.org/1999/xlink" width="5.42ex" height="2.176ex" style="vertical-align: -0.338ex;" viewbox="0 -791.3 2333.6 936.9" role="img" focusable="false" xmlns="http://www.w3.org/2000/svg" aria-labelledby="MathJax-SVG-6-Title">
+<title id="MathJax-SVG-6-Title">15 : 6</title>
+<g stroke="currentColor" fill="currentColor" stroke-width="0" transform="matrix(1 0 0 -1 0 0)" aria-hidden="true">
+ <use xlink:href="#STIXWEBMAIN-31"></use>
+ <use xlink:href="#STIXWEBMAIN-35" x="500" y="0"></use>
+ <use xlink:href="#STIXWEBMAIN-3A" x="1277" y="0"></use>
+ <use xlink:href="#STIXWEBMAIN-36" x="1833" y="0"></use>
+</g>
+</svg></span> are <strong>equivalent</strong>. Even though the amounts of each ingredient within a single, double, or triple batch are not the same, they would make fizzy juice that tastes the same.</p>
+</section><section class="page-problems page" data-title="Lesson 3 Practice Problems" id="lesson-405-practice_problems"><h2 class="hed-beta">Lesson 3 Practice Problems</h2><ol><li class="c-problem" data-problem-style="restricted_constructed_response" data-problem-type="Restricted Constructed Response" id="problem_408"><p>A recipe for 1 batch of spice mix says, “Combine 3 teaspoons of mustard seeds, 5 teaspoons of chili powder, and 1 teaspoon of salt.” How many batches are represented by the diagram? Explain or show your reasoning.</p>
+
+<div class="uploaded image"><figure class="c-figure" data-id="11923"><img data-record-id="11923" width="500" alt='A discrete diagram for three quanties labeled "mustard seeds, in teaspoons", "chili powder, in teaspoons", and "salt, in teaspoons". The data are as follows:  mustard seeds, 9 squares.  chili powder, 15 squares.  salt, 3 squares.' src="../../../../embeds/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBclV0IiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--8651db5d83eb88f4b4eb5113b40089b78c0a5956/6.2.B.PP_Image_2_en.svg"></figure></div>
+
+
+
+
+
+
+</li><li class="c-problem" data-problem-style="restricted_constructed_response" data-problem-type="Restricted Constructed Response" id="problem_409"><p class="h-writing-area--medium">Priya makes chocolate milk by mixing 2 cups of milk and 5 tablespoons of cocoa powder. Draw a diagram that clearly represents two batches of her chocolate milk.</p>
+</li><li class="c-problem" data-problem-style="short_answer_response" data-problem-type="Short Answer" id="problem_410"><p>In a recipe for fizzy grape juice, the ratio of cups of sparkling water to cups of grape juice concentrate is 3 to 1.</p>
+
+<ol>
+	<li>Find two more ratios of cups of sparkling water to cups of juice concentrate that would make a mixture that tastes the same as this recipe.</li>
+	<li>Describe another mixture of sparkling water and grape juice that would taste different than this recipe.</li>
+</ol>
+</li><li class="c-problem" data-problem-style="short_answer_response" data-problem-type="Short Answer" id="problem_369"><p>Write the missing number under each tick mark on the number line.</p>
+
+<figure class="c-figure" data-id="11910"><img data-record-id="11910" width="200" alt="a number line showing the numbers 18, 30, and 42." src="../../../../embeds/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBcWd0IiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--4c9a397015d1a256aa019131b0a74805dd33a391/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBZzZGMjF6WDIxaGRHaGZkakpmWkdsbmFYUmhiQT09IiwiZXhwIjpudWxsLCJwdXIiOiJ2YXJpYXRpb24ifX0=--9c87e6556271e1d3a3a9dc16b03f00c39ee39775/6.2.A1.PP.Image.Rev.0202.png"></figure>
+</li><li class="c-problem" data-problem-style="short_answer_response" data-problem-type="Multiple Fill-in-Blank" id="problem_374"><p>At the kennel, there are 6 dogs for every 5 cats.</p>
+
+<ol>
+	<li>The ratio of dogs to cats is ______ to ______.</li>
+	<li>The ratio of cats to dogs is ______ to ______.</li>
+	<li>For every ______ dogs there are ______ cats.</li>
+	<li>The ratio of cats to dogs is ______ : ______.</li>
+</ol>
+</li><li class="c-problem" data-problem-style="short_answer_response" data-problem-type="Short Answer" id="problem_311"><p class="h-writing-area--short">Elena has 80 unit cubes. What is the volume of the largest cube she can build with them?</p>
+</li><li class="c-problem" data-problem-style="short_answer_response" data-problem-type="Multiple Fill-in-Blank" id="problem_379"><p>Fill in the blanks to make each equation true.</p>
+
+<div class="our-grid-container">
+<div class="l-grid l-grid-1">
+<div class="l-grid__col l-grid__col_6">
+<div class="content">
+<ol>
+	<li><span class="mjpage"><svg xmlns:xlink="http://www.w3.org/1999/xlink" width="20.287ex" height="3.676ex" style="vertical-align: -1.004ex; margin-bottom: -0.334ex;" viewbox="0 -1006.6 8734.7 1582.7" role="img" focusable="false" xmlns="http://www.w3.org/2000/svg" aria-labelledby="MathJax-SVG-7-Title">
+<title id="MathJax-SVG-7-Title">3 \boldcdot \frac13 = \underline{\hspace{2cm}}</title>
+<g stroke="currentColor" fill="currentColor" stroke-width="0" transform="matrix(1 0 0 -1 0 0)" aria-hidden="true">
+ <use xlink:href="#STIXWEBMAIN-33" x="0" y="0"></use>
+<g transform="translate(722,0)">
+<g>
+ <use transform="scale(1.44)" xlink:href="#STIXWEBMAIN-22C5" x="0" y="-70"></use>
+</g>
+</g>
+<g transform="translate(1134,0)">
+<g transform="translate(342,0)">
+<rect stroke="none" width="473" height="60" x="0" y="220"></rect>
+ <use transform="scale(0.707)" xlink:href="#STIXWEBMAIN-31" x="84" y="628"></use>
+ <use transform="scale(0.707)" xlink:href="#STIXWEBMAIN-33" x="84" y="-598"></use>
+</g>
+</g>
+ <use xlink:href="#STIXWEBMAIN-3D" x="2347" y="0"></use>
+<g transform="translate(3310,0)">
+<g transform="translate(0,-466)">
+ <use xlink:href="#STIXWEBSYMBOLS-23AF"></use>
+<g transform="translate(315,0) scale(15.220007499062612,1)">
+ <use xlink:href="#STIXWEBSYMBOLS-23AF"></use>
+</g>
+ <use xlink:href="#STIXWEBSYMBOLS-23AF" x="5109" y="0"></use>
+</g>
+</g>
+</g>
+</svg></span></li>
+	<li><span class="mjpage"><svg xmlns:xlink="http://www.w3.org/1999/xlink" width="22.27ex" height="3.676ex" style="vertical-align: -1.004ex; margin-bottom: -0.334ex;" viewbox="0 -1006.6 9588.2 1582.7" role="img" focusable="false" xmlns="http://www.w3.org/2000/svg" aria-labelledby="MathJax-SVG-8-Title">
+<title id="MathJax-SVG-8-Title">10 \boldcdot \frac{1}{10} = \underline{\hspace{2cm}}</title>
+<g stroke="currentColor" fill="currentColor" stroke-width="0" transform="matrix(1 0 0 -1 0 0)" aria-hidden="true">
+ <use xlink:href="#STIXWEBMAIN-31"></use>
+ <use xlink:href="#STIXWEBMAIN-30" x="500" y="0"></use>
+<g transform="translate(1222,0)">
+<g>
+ <use transform="scale(1.44)" xlink:href="#STIXWEBMAIN-22C5" x="0" y="-70"></use>
+</g>
+</g>
+<g transform="translate(1634,0)">
+<g transform="translate(342,0)">
+<rect stroke="none" width="827" height="60" x="0" y="220"></rect>
+ <use transform="scale(0.707)" xlink:href="#STIXWEBMAIN-31" x="334" y="628"></use>
+<g transform="translate(60,-423)">
+ <use transform="scale(0.707)" xlink:href="#STIXWEBMAIN-31"></use>
+ <use transform="scale(0.707)" xlink:href="#STIXWEBMAIN-30" x="500" y="0"></use>
+</g>
+</g>
+</g>
+ <use xlink:href="#STIXWEBMAIN-3D" x="3201" y="0"></use>
+<g transform="translate(4163,0)">
+<g transform="translate(0,-466)">
+ <use xlink:href="#STIXWEBSYMBOLS-23AF"></use>
+<g transform="translate(315,0) scale(15.220007499062612,1)">
+ <use xlink:href="#STIXWEBSYMBOLS-23AF"></use>
+</g>
+ <use xlink:href="#STIXWEBSYMBOLS-23AF" x="5109" y="0"></use>
+</g>
+</g>
+</g>
+</svg></span></li>
+	<li><span class="mjpage"><svg xmlns:xlink="http://www.w3.org/1999/xlink" width="22.27ex" height="3.676ex" style="vertical-align: -1.018ex; margin-bottom: -0.32ex;" viewbox="0 -1006.6 9588.2 1582.7" role="img" focusable="false" xmlns="http://www.w3.org/2000/svg" aria-labelledby="MathJax-SVG-9-Title">
+<title id="MathJax-SVG-9-Title">19 \boldcdot \frac{1}{19} = \underline{\hspace{2cm}}</title>
+<g stroke="currentColor" fill="currentColor" stroke-width="0" transform="matrix(1 0 0 -1 0 0)" aria-hidden="true">
+ <use xlink:href="#STIXWEBMAIN-31"></use>
+ <use xlink:href="#STIXWEBMAIN-39" x="500" y="0"></use>
+<g transform="translate(1222,0)">
+<g>
+ <use transform="scale(1.44)" xlink:href="#STIXWEBMAIN-22C5" x="0" y="-70"></use>
+</g>
+</g>
+<g transform="translate(1634,0)">
+<g transform="translate(342,0)">
+<rect stroke="none" width="827" height="60" x="0" y="220"></rect>
+ <use transform="scale(0.707)" xlink:href="#STIXWEBMAIN-31" x="334" y="628"></use>
+<g transform="translate(60,-423)">
+ <use transform="scale(0.707)" xlink:href="#STIXWEBMAIN-31"></use>
+ <use transform="scale(0.707)" xlink:href="#STIXWEBMAIN-39" x="500" y="0"></use>
+</g>
+</g>
+</g>
+ <use xlink:href="#STIXWEBMAIN-3D" x="3201" y="0"></use>
+<g transform="translate(4163,0)">
+<g transform="translate(0,-466)">
+ <use xlink:href="#STIXWEBSYMBOLS-23AF"></use>
+<g transform="translate(315,0) scale(15.220007499062612,1)">
+ <use xlink:href="#STIXWEBSYMBOLS-23AF"></use>
+</g>
+ <use xlink:href="#STIXWEBSYMBOLS-23AF" x="5109" y="0"></use>
+</g>
+</g>
+</g>
+</svg></span></li>
+	<li><span class="mjpage"><svg xmlns:xlink="http://www.w3.org/1999/xlink" width="20.295ex" height="3.676ex" style="vertical-align: -0.817ex; margin-bottom: -0.521ex;" viewbox="0 -1006.6 8738.1 1582.7" role="img" focusable="false" xmlns="http://www.w3.org/2000/svg" aria-labelledby="MathJax-SVG-10-Title">
+<title id="MathJax-SVG-10-Title">a \boldcdot \frac{1}{a}= \underline{\hspace{2cm}}</title>
+<g stroke="currentColor" fill="currentColor" stroke-width="0" transform="matrix(1 0 0 -1 0 0)" aria-hidden="true">
+ <use xlink:href="#STIXWEBNORMALI-1D44E" x="0" y="0"></use>
+<g transform="translate(724,0)">
+<g>
+ <use transform="scale(1.44)" xlink:href="#STIXWEBMAIN-22C5" x="0" y="-70"></use>
+</g>
+</g>
+<g transform="translate(1136,0)">
+<g transform="translate(342,0)">
+<rect stroke="none" width="474" height="60" x="0" y="220"></rect>
+ <use transform="scale(0.707)" xlink:href="#STIXWEBMAIN-31" x="85" y="628"></use>
+ <use transform="scale(0.707)" xlink:href="#STIXWEBNORMALI-1D44E" x="84" y="-488"></use>
+</g>
+</g>
+ <use xlink:href="#STIXWEBMAIN-3D" x="2351" y="0"></use>
+<g transform="translate(3313,0)">
+<g transform="translate(0,-466)">
+ <use xlink:href="#STIXWEBSYMBOLS-23AF"></use>
+<g transform="translate(315,0) scale(15.220007499062612,1)">
+ <use xlink:href="#STIXWEBSYMBOLS-23AF"></use>
+</g>
+ <use xlink:href="#STIXWEBSYMBOLS-23AF" x="5109" y="0"></use>
+</g>
+</g>
+</g>
+</svg></span><br>
+	(As long as <span class="mjpage"><svg xmlns:xlink="http://www.w3.org/1999/xlink" width="1.166ex" height="1.676ex" style="vertical-align: -0.338ex;" viewbox="0 -576.1 502 721.6" role="img" focusable="false" xmlns="http://www.w3.org/2000/svg" aria-labelledby="MathJax-SVG-11-Title">
+<title id="MathJax-SVG-11-Title">a</title>
+<g stroke="currentColor" fill="currentColor" stroke-width="0" transform="matrix(1 0 0 -1 0 0)" aria-hidden="true">
+ <use xlink:href="#STIXWEBNORMALI-1D44E" x="0" y="0"></use>
+</g>
+</svg></span> does not equal 0.)</li>
+</ol>
+</div>
+</div>
+
+<div class="l-grid__col l-grid__col_6">
+<div class="content">
+<ol start="5">
+	<li><span class="mjpage"><svg xmlns:xlink="http://www.w3.org/1999/xlink" width="19.791ex" height="3.176ex" style="vertical-align: -0.571ex; margin-bottom: -0.767ex;" viewbox="0 -791.3 8521.1 1367.4" role="img" focusable="false" xmlns="http://www.w3.org/2000/svg" aria-labelledby="MathJax-SVG-12-Title">
+<title id="MathJax-SVG-12-Title">5 \boldcdot \underline{\hspace{2cm}} = 1</title>
+<g stroke="currentColor" fill="currentColor" stroke-width="0" transform="matrix(1 0 0 -1 0 0)" aria-hidden="true">
+ <use xlink:href="#STIXWEBMAIN-35" x="0" y="0"></use>
+<g transform="translate(722,0)">
+<g>
+ <use transform="scale(1.44)" xlink:href="#STIXWEBMAIN-22C5" x="0" y="-70"></use>
+</g>
+</g>
+<g transform="translate(1356,0)">
+<g transform="translate(0,-466)">
+ <use xlink:href="#STIXWEBSYMBOLS-23AF"></use>
+<g transform="translate(315,0) scale(15.220007499062612,1)">
+ <use xlink:href="#STIXWEBSYMBOLS-23AF"></use>
+</g>
+ <use xlink:href="#STIXWEBSYMBOLS-23AF" x="5109" y="0"></use>
+</g>
+</g>
+ <use xlink:href="#STIXWEBMAIN-3D" x="7058" y="0"></use>
+ <use xlink:href="#STIXWEBMAIN-31" x="8021" y="0"></use>
+</g>
+</svg></span></li>
+	<li><span class="mjpage"><svg xmlns:xlink="http://www.w3.org/1999/xlink" width="20.952ex" height="3.176ex" style="vertical-align: -0.571ex; margin-bottom: -0.767ex;" viewbox="0 -791.3 9021.1 1367.4" role="img" focusable="false" xmlns="http://www.w3.org/2000/svg" aria-labelledby="MathJax-SVG-13-Title">
+<title id="MathJax-SVG-13-Title">17 \boldcdot  \underline{\hspace{2cm}} = 1</title>
+<g stroke="currentColor" fill="currentColor" stroke-width="0" transform="matrix(1 0 0 -1 0 0)" aria-hidden="true">
+ <use xlink:href="#STIXWEBMAIN-31"></use>
+ <use xlink:href="#STIXWEBMAIN-37" x="500" y="0"></use>
+<g transform="translate(1222,0)">
+<g>
+ <use transform="scale(1.44)" xlink:href="#STIXWEBMAIN-22C5" x="0" y="-70"></use>
+</g>
+</g>
+<g transform="translate(1856,0)">
+<g transform="translate(0,-466)">
+ <use xlink:href="#STIXWEBSYMBOLS-23AF"></use>
+<g transform="translate(315,0) scale(15.220007499062612,1)">
+ <use xlink:href="#STIXWEBSYMBOLS-23AF"></use>
+</g>
+ <use xlink:href="#STIXWEBSYMBOLS-23AF" x="5109" y="0"></use>
+</g>
+</g>
+ <use xlink:href="#STIXWEBMAIN-3D" x="7558" y="0"></use>
+ <use xlink:href="#STIXWEBMAIN-31" x="8521" y="0"></use>
+</g>
+</svg></span></li>
+	<li><span class="mjpage"><svg xmlns:xlink="http://www.w3.org/1999/xlink" width="19.721ex" height="3.176ex" style="vertical-align: -0.571ex; margin-bottom: -0.767ex;" viewbox="0 -791.3 8491.1 1367.4" role="img" focusable="false" xmlns="http://www.w3.org/2000/svg" aria-labelledby="MathJax-SVG-14-Title">
+<title id="MathJax-SVG-14-Title">b \boldcdot \underline{\hspace{2cm}} = 1</title>
+<g stroke="currentColor" fill="currentColor" stroke-width="0" transform="matrix(1 0 0 -1 0 0)" aria-hidden="true">
+ <use xlink:href="#STIXWEBNORMALI-1D44F" x="0" y="0"></use>
+<g transform="translate(692,0)">
+<g>
+ <use transform="scale(1.44)" xlink:href="#STIXWEBMAIN-22C5" x="0" y="-70"></use>
+</g>
+</g>
+<g transform="translate(1326,0)">
+<g transform="translate(0,-466)">
+ <use xlink:href="#STIXWEBSYMBOLS-23AF"></use>
+<g transform="translate(315,0) scale(15.220007499062612,1)">
+ <use xlink:href="#STIXWEBSYMBOLS-23AF"></use>
+</g>
+ <use xlink:href="#STIXWEBSYMBOLS-23AF" x="5109" y="0"></use>
+</g>
+</g>
+ <use xlink:href="#STIXWEBMAIN-3D" x="7028" y="0"></use>
+ <use xlink:href="#STIXWEBMAIN-31" x="7991" y="0"></use>
+</g>
+</svg></span></li>
+</ol>
+</div>
+</div>
+</div>
+</div>
+</li></ol></section></div></main><div class="l-layout__prevtopnext"><nav class="c-nav-prevtopnext"><ul class="c-nav-prevtopnext__menu"><li class="c-nav-prevtopnext__item"><a class="c-nav-prevtopnext__link is-prev" href="../lesson-2/index.html">Lesson 2</a></li><li class="c-nav-prevtopnext__item"><a class="c-nav-prevtopnext__link is-top" href="#main-hed">Back to top</a></li><li class="c-nav-prevtopnext__item"><a class="c-nav-prevtopnext__link is-next" href="../lesson-4/index.html">Lesson 4</a></li></ul></nav></div></div></div><svg xmlns="http://www.w3.org/2000/svg" style="display: none;"><defs id="MathJax_SVG_glyphs"><path stroke-width="0" id="STIXWEBMAIN-35" d="M438 681l-36 -85c-3 -7 -11 -13 -27 -13h-194l-40 -85c143 -27 193 -49 250 -128c26 -36 35 -74 35 -127c0 -96 -30 -158 -98 -208c-47 -34 -102 -49 -170 -49c-75 0 -127 24 -127 62c0 25 17 38 45 38c23 0 42 -5 74 -31c28 -23 51 -32 71 -32c70 0 135 83 135 169 c0 64 -22 114 -67 150c-47 38 -117 70 -213 70c-9 0 -12 2 -12 8c0 2 1 5 1 5l109 237h207c23 0 32 5 48 26Z"></path><path stroke-width="0" id="STIXWEBMAIN-3A" d="M192 403c0 -30 -25 -55 -55 -55s-56 25 -56 55c0 32 24 56 56 56c30 0 55 -26 55 -56zM192 44c0 -30 -25 -55 -55 -55s-56 25 -56 55c0 32 24 56 56 56c30 0 55 -26 55 -56Z"></path><path stroke-width="0" id="STIXWEBMAIN-32" d="M474 137l-54 -137h-391v12l178 189c94 99 130 175 130 260c0 91 -54 141 -139 141c-72 0 -107 -32 -147 -130l-21 5c21 117 85 199 208 199c113 0 185 -77 185 -176c0 -79 -39 -154 -128 -248l-165 -176h234c42 0 63 11 96 67Z"></path><path stroke-width="0" id="STIXWEBMAIN-31" d="M394 0h-276v15c74 4 95 25 95 80v449c0 34 -9 49 -30 49c-10 0 -27 -5 -45 -12l-27 -10v14l179 91l9 -3v-597c0 -43 20 -61 95 -61v-15Z"></path><path stroke-width="0" id="STIXWEBMAIN-30" d="M476 330c0 -172 -63 -344 -226 -344c-171 0 -226 186 -226 350c0 177 69 340 230 340c131 0 222 -141 222 -346zM380 325c0 208 -44 325 -132 325c-83 0 -128 -118 -128 -321s44 -317 130 -317c85 0 130 115 130 313Z"></path><path stroke-width="0" id="STIXWEBMAIN-34" d="M473 167h-103v-167h-78v167h-280v64l314 445h44v-445h103v-64zM292 231v343l-240 -343h240Z"></path><path stroke-width="0" id="STIXWEBMAIN-36" d="M446 684l2 -16c-157 -26 -269 -134 -296 -285c49 38 83 45 127 45c117 0 189 -80 189 -209c0 -64 -18 -120 -51 -160c-37 -46 -93 -73 -159 -73c-79 0 -142 37 -177 101c-28 51 -47 122 -47 192c0 108 38 203 109 276c86 90 165 114 303 129zM378 188 c0 128 -42 194 -135 194c-57 0 -116 -24 -116 -116c0 -152 48 -252 142 -252c72 0 109 72 109 174Z"></path><path stroke-width="0" id="STIXWEBMAIN-33" d="M61 510l-16 4c29 95 92 162 196 162c93 0 156 -55 156 -137c0 -48 -26 -98 -93 -138c44 -19 62 -31 83 -53c28 -31 44 -77 44 -129c0 -53 -17 -102 -46 -140c-48 -64 -143 -93 -232 -93c-73 0 -112 21 -112 57c0 21 18 36 41 36c17 0 33 -6 61 -26c37 -26 58 -31 86 -31 c74 0 130 68 130 153c0 76 -35 125 -104 145c-22 7 -45 10 -102 10v14c38 13 64 24 84 36c49 28 81 73 81 134c0 68 -42 102 -108 102c-62 0 -108 -32 -149 -106Z"></path><path stroke-width="0" id="STIXWEBMAIN-22C5" d="M203 253c0 -32 -27 -60 -59 -60c-33 0 -61 30 -61 60s28 60 61 60c32 0 59 -28 59 -60Z"></path><path stroke-width="0" id="STIXWEBMAIN-3D" d="M637 320h-589v66h589v-66zM637 120h-589v66h589v-66Z"></path><path stroke-width="0" id="STIXWEBMAIN-5F" d="M500 -125h-500v50h500v-50Z"></path><path stroke-width="0" id="STIXWEBSYMBOLS-23AF" d="M315 220h-315v66h315v-66Z"></path><path stroke-width="0" id="STIXWEBMAIN-39" d="M59 -22l-3 20c152 27 264 132 304 296c-43 -42 -91 -57 -150 -57c-108 0 -180 81 -180 203c0 135 89 236 208 236c64 0 118 -28 157 -76c40 -50 64 -122 64 -206c0 -115 -40 -224 -120 -297c-85 -77 -150 -101 -280 -119zM362 355v39c0 168 -45 254 -132 254 c-30 0 -56 -12 -73 -34c-20 -27 -35 -86 -35 -140c0 -119 48 -194 123 -194c44 0 117 22 117 75Z"></path><path stroke-width="0" id="STIXWEBNORMALI-1D44E" d="M472 428l-91 -345s-1 -2 -1 -11c0 -11 6 -17 14 -17c10 0 25 2 64 54l12 -12c-31 -47 -85 -107 -133 -107c-33 0 -42 23 -42 55c0 13 6 34 11 50h-4c-72 -92 -134 -105 -173 -105c-63 0 -89 55 -89 119c0 132 132 332 276 332c43 0 64 -24 66 -46h1l9 33h80zM367 341 c0 41 -12 71 -50 71c-68 0 -128 -87 -162 -171c-18 -45 -28 -89 -28 -124c0 -53 31 -66 58 -66c69 0 139 95 167 190c8 26 15 66 15 100Z"></path><path stroke-width="0" id="STIXWEBMAIN-37" d="M449 646l-212 -654h-65l198 596h-215c-58 0 -75 -14 -117 -82l-18 9l60 147h369v-16Z"></path><path stroke-width="0" id="STIXWEBNORMALI-1D44F" d="M214 382l4 -4c33 32 72 63 121 63c70 0 111 -69 111 -151c0 -121 -109 -301 -266 -301c-53 0 -94 18 -139 48l144 563c1 4 2 8 2 11c-1 13 -16 21 -29 21c-10 0 -22 -1 -30 -4l-3 16l158 24zM179 252l-55 -215c0 -7 32 -19 55 -19c122 0 188 174 188 276 c0 70 -38 92 -71 92c-72 0 -106 -89 -117 -134Z"></path></defs></svg></div><footer class="l-layout__footer"><div class="c-footer"><div class="c-footer__copyrights">Open Up Resources 6-8 Math is published as an Open Educational Resource. <a property="http://creativecommons.org/ns#license" target="_blank" href="https://openupresources.org/open-up-resources-6-8-math-license/">Learn more</a> about licensing terms applicable to the content on this page.</div></div></footer></div></body></html>

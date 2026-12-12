@@ -1,0 +1,615 @@
+<!DOCTYPE html>
+<html><head><meta content="text/html; charset=UTF-8" http-equiv="Content-Type"><meta content="width=device-width" name="viewport"><meta author="Open Up Resources and Illustrative Mathematics"><title>Grade 6 Mathematics, Unit 2.5 - Open Up Resources</title><script async="true" src="https://www.googletagmanager.com/gtag/js?id=G-W2EBGRPQYG"></script><script>window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+
+// cookie name is set by the Gateway App
+function userIdFromCookie() {
+  var cookieName = 'curriculum_uid';
+  var matches = document.cookie.match('(^|[^;]+)\\s*' + cookieName + '\\s*=\\s*([^;]+)');
+  if (!matches) return null;
+  return matches.pop();
+}
+
+var global_ga_params = {"page_audience":"student","curriculum":"ms_math_v2","sequence":"ccss","page_locale":"en"};
+global_ga_params['user_id'] = userIdFromCookie();
+gtag('config', 'G-W2EBGRPQYG', global_ga_params);
+
+function sendAnalyticsEvent(event){
+  var targetData = event.target.dataset;
+  var gaParams = {
+      "category": targetData.eventCategory,
+      "label": targetData.eventLabel,
+      "node": targetData.eventNode,
+  };
+  if (targetData.eventType == "download")
+    gaParams["file_name"] = event.target.href.split("/").pop();
+  gtag("event", targetData.eventType, gaParams);
+}
+
+document.addEventListener('DOMContentLoaded', function(){
+  document.querySelectorAll('[data-event-type]').forEach((element) => {
+    element.addEventListener('click', sendAnalyticsEvent);
+  });
+});</script><!--Adobe Web Fonts Project--><link href="https://use.typekit.net/oul3dyi.css" rel="stylesheet"><!-- Begin Project Styles --><script src="../../../../assets/javascript/scripts-d90bec07.js"></script>
+<script src="../../../../assets/stylesheets/styles-268f3480.js"></script><link rel="stylesheet" media="all" href="../../../../assets/stylesheets/styles-2100d7d7.css"><script src="../../../../assets/stylesheets/theme-unit2-305449df.js"></script><link rel="stylesheet" media="all" href="../../../../assets/stylesheets/theme-unit2-1bebc5a1.css"><!-- /End Project Styles --><script src="https://www.geogebra.org/apps/deployggb.js" type="text/javascript"></script></head><body data-standard-set="CCSS" prefix="ocx:https://github.com/K12OCX/k12ocx-specs/terms/ oer:http://oerschema.org/" vocab="http://schema.org/"><div class="l-layout"><header class="l-layout__header"><header class="c-nav-global"><div class="c-nav-global__wrapper"><a class="c-nav-global__logolink" href="https://access.openupresources.org/curricula" title="Curriculum Access - Open Up Resources"><img alt="Open Up Resources Logo" class="c-nav-global__logoimg" src="../../../../nav-global-logo.svg"></a><a aria-hidden="true" class="c-nav-global__menu" href="#open-up-resources-menu">Menu</a><nav class="c-nav-global__nav" id="open-up-resources-menu"><a aria-hidden="true" class="c-nav-global__menu" href="#">Close</a><ul class="c-nav-global__list" id="menu-header"><li class="c-nav-global__listitem"><a class="c-nav-global__link" href="https://openupresources.org/mathematics-professional-development/">Professional Learning</a></li><li class="c-nav-global__listitem"><a class="c-nav-global__link" href="https://openupresources.org/mathematics-implementation-support/">Implementation Support</a></li><li class="c-nav-global__listitem"><a class="c-nav-global__link" href="https://openupresources.org/about-us/">About Us</a></li><li class="c-nav-global__listitem"><a class="c-nav-global__link" href="https://openupresources.org/contact-us/">Contact</a></li></ul></nav></div></header><nav class="c-nav-curriculum"><ul class="c-nav-curriculum__items"><li class="c-nav-curriculum__branding"><a class="c-nav-curriculum__logo" href="../../../index.html">Open Up Resources 6–8 Math </a><a class="c-nav-curriculum__section-text-suffix" data-title-medium="Grade 6 Math" data-title-short="Grade 6" href="../../index.html"></a></li><li class="c-nav-curriculum__item c-nav-curriculum__course"><button aria-controls="menu" aria-expanded="false" aria-label="Course menu" class="js-nav-toggle c-nav-curriculum__js-toggle" data-title-medium="Grade 6 Math" data-title-short="Grade 6" id="nav-curriculum__course-toggle"><span class="c-nav-curriculum__section-text-swap">Grade 6 Mathematics</span></button><ul aria-hidden="true" aria-labelledby="nav-curriculum__course-toggle" class="js-nav-menu c-nav-curriculum__js-menu"><li class="c-nav-curriculum__js-item"><a class="is-current" data-title-medium="Grade 6 Math" data-title-short="Grade 6" href="../../index.html"><span class="c-nav-curriculum__course-swap">Grade 6 Mathematics</span></a></li><li class="c-nav-curriculum__js-item"><a class="" data-title-medium="Grade 7 Math" data-title-short="Grade 7" href="../../../grade-7/index.html"><span class="c-nav-curriculum__course-swap">Grade 7 Mathematics</span></a></li><li class="c-nav-curriculum__js-item"><a class="" data-title-medium="Grade 8 Math" data-title-short="Grade 8" href="../../../grade-8/index.html"><span class="c-nav-curriculum__course-swap">Grade 8 Mathematics</span></a></li></ul></li><li class="c-nav-curriculum__item c-nav-curriculum__item_units" tabindex="0"><a class="c-nav-curriculum__item-title c-nav-curriculum__item-title_unit" href="../../index.html">Units</a><ul class="c-nav-curriculum__item-menu c-nav-curriculum__item-menu_units"><li><a class="" href="../../unit-1/index.html">1</a></li><li><a class="is-current" href="../index.html">2</a></li><li><a class="" href="../../unit-3/index.html">3</a></li><li><a class="" href="../../unit-4/index.html">4</a></li><li><a class="" href="../../unit-5/index.html">5</a></li><li><a class="" href="../../unit-6/index.html">6</a></li><li><a class="" href="../../unit-7/index.html">7</a></li><li><a class="" href="../../unit-8/index.html">8</a></li><li><a class="" href="../../unit-9/index.html">9</a></li></ul></li></ul></nav></header><div class="l-layout__body"><div class="l-layout__content-wrapper"><input aria-hidden="true" class="l-layout__hideshow-input" id="hideshow" name="hideshow" type="checkbox"><label aria-hidden="true" class="l-layout__hideshow-label" for="hideshow"></label><div class="l-layout__content"><nav class="l-layout__navigation"><div class="c-nav-content"><h2 class="hed-beta"><span class="hed-beta__superhed">Unit 2</span> <span class="hed-beta__hed">Lesson 5</span></h2><p class="c-nav-content__skipnav"><a href="#main-content">↓ Skip to main content</a></p><ul><li><a href="#activity-1">Activity 5.1</a></li><li><a href="#activity-2">Activity 5.2</a></li><li><a href="#activity-3">Activity 5.3</a></li><li><a href="#lesson-447-student_lesson_summary">Lesson 5 Summary</a></li><li><a href="#lesson-447-glossary_terms">Glossary Terms</a></li><li><a href="#lesson-447-practice_problems">Practice Problems</a></li></ul></div></nav><main class="l-layout__main" id="main-content" resource="#lesson-447" typeof="CreativeWork oer:Lesson"><meta content="/ms_math_v2/export/en/digital/website/ccss/grade-6/unit-2/index.html#unit-361" property="isPartOf"><meta content="Lesson" property="learningResourceType"><div rel="audience" typeof="EducationalAudience"><meta content="student" property="educationalRole"></div><div property="educationalAlignment" typeof="AlignmentObject"><meta content="Educational level" property="alignmentType"><meta content="US Grade Levels" property="educationalFramework"><meta content="6" property="targetName"><meta content="http://purl.org/ASN/scheme/ASNEducationLevel/6" property="targetUrl"></div><div property="educationalAlignment" typeof="AlignmentObject"><meta content="requires" property="alignmentType"><meta content="Common Core State Standards for Math" property="educationalFramework"><meta content="3.OA" property="targetName"><meta content="https://casenetwork.imsglobal.org/uri/6b9b1a1b-d7cc-11e8-824f-0242ac160002" property="targetUrl"></div><div property="educationalAlignment" typeof="AlignmentObject"><meta content="teaches" property="alignmentType"><meta content="Common Core State Standards for Math" property="educationalFramework"><meta content="6.RP.A.1" property="targetName"><meta content="https://casenetwork.imsglobal.org/uri/6b9c2b26-d7cc-11e8-824f-0242ac160002" property="targetUrl"></div><div class="l-measure"><h1 class="hed-alpha" id="main-hed"><span class="hed-alpha__superhed">Lesson 5</span><span class="hed-alpha__hed" property="name">Defining Equivalent Ratios</span></h1><div class="hed-tagline" id="lesson-447-student_facing_learning_goals"><p>Let’s investigate equivalent ratios some more.</p>
+</div><h3 class="hed-gamma">Learning Targets:</h3><meta content="learning_target-5542" property="oer:hasLearningObjective"><meta content="learning_target-5555" property="oer:hasLearningObjective"><ul id="lesson-447-learning_targets"><li resource="#learning_target-5542" typeof="oer:LearningObjective Thing"><meta content="If I have a ratio, I can create a new ratio that is equivalent to it." property="name">If I have a ratio, I can create a new ratio that is equivalent to it.</li><li resource="#learning_target-5555" typeof="oer:LearningObjective Thing"><meta content="If I have two ratios, I can decide whether they are equivalent to each other." property="name">If I have two ratios, I can decide whether they are equivalent to each other.</li></ul><section id="lesson-447-activities"><section id="activity-463" resource="#activity-463" typeof="CreativeWork oer:Activity"><meta content="LearningActivity" property="learningResourceType"><meta content="#lesson-447" property="isPartOf"><meta content="PT10M" property="timeRequired"><div rel="audience" typeof="EducationalAudience"><meta content="student" property="educationalRole"><meta content="teacher" property="educationalRole"></div><div property="educationalAlignment" typeof="AlignmentObject"><meta content="requires" property="alignmentType"><meta content="Common Core State Standards for Math" property="educationalFramework"><meta content="3.OA" property="targetName"><meta content="https://casenetwork.imsglobal.org/uri/6b9b1a1b-d7cc-11e8-824f-0242ac160002" property="targetUrl"></div><h2 class="hed-beta hed-beta_index" id="activity-1"><span class="hed-beta_index__numeral">5.1</span> <span class="hed-beta_index__hed" property="name">Dots and Half Dots</span></h2><div class="c-activity" id="activity-463-student_task_statement"><div class="our-grid-container">
+<div class="l-grid l-grid-1">
+<div class="l-grid__col l-grid__col_6">
+<div class="content">
+<p>Dot Pattern 1:</p>
+
+
+
+<figure class="c-figure" data-id="8874"><img data-record-id="8874" alt="(Tactile is recommended for this image) An image of dots arranged in groups. There are 6 groups of 9 dots arranged in a 3 by 3 square pattern." src="../../../../embeds/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBdEFoIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--d2f47ff2bc47e77c15e1bbac448d14b03e945aef/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBZzZGMjF6WDIxaGRHaGZkakpmWkdsbmFYUmhiQT09IiwiZXhwIjpudWxsLCJwdXIiOiJ2YXJpYXRpb24ifX0=--9c87e6556271e1d3a3a9dc16b03f00c39ee39775/6.2.B3_Image_1.1.png"></figure>
+</div>
+</div>
+
+<div class="l-grid__col l-grid__col_6">
+<div class="content">
+<p>Dot Pattern 2:</p>
+
+<figure class="c-figure" data-id="8875"><img data-record-id="8875" width="124" alt="(A tactile is recommended for this image.) An image of half-dots arranged in columns and rows. There are 6 columns of 7 half-dots." src="../../../../embeds/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBdEVoIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--6f3c7017e6c70d2a0f0ed540ce24fdcd8f80f2fe/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBZzZGMjF6WDIxaGRHaGZkakpmWkdsbmFYUmhiQT09IiwiZXhwIjpudWxsLCJwdXIiOiJ2YXJpYXRpb24ifX0=--9c87e6556271e1d3a3a9dc16b03f00c39ee39775/6.2.B3_Image_2.1.png"></figure>
+</div>
+</div>
+</div>
+</div>
+</div></section><section id="activity-464" resource="#activity-464" typeof="CreativeWork oer:Activity"><meta content="LearningActivity" property="learningResourceType"><meta content="#lesson-447" property="isPartOf"><meta content="PT15M" property="timeRequired"><div rel="audience" typeof="EducationalAudience"><meta content="student" property="educationalRole"><meta content="teacher" property="educationalRole"></div><div property="educationalAlignment" typeof="AlignmentObject"><meta content="teaches" property="alignmentType"><meta content="Common Core State Standards for Math" property="educationalFramework"><meta content="6.RP.A.1" property="targetName"><meta content="https://casenetwork.imsglobal.org/uri/6b9c2b26-d7cc-11e8-824f-0242ac160002" property="targetUrl"></div><h2 class="hed-beta hed-beta_index" id="activity-2"><span class="hed-beta_index__numeral">5.2</span> <span class="hed-beta_index__hed" property="name">Tuna Casserole</span></h2><div class="c-activity" id="activity-464-student_task_statement"><p>Here is a recipe for tuna casserole.</p>
+
+<hr>
+<div class="our-grid-container">
+<div class="l-grid l-grid-1">
+<div class="l-grid__col l-grid__col_7">
+<div class="content">
+<p><strong>Ingredients</strong></p>
+
+<ul class="compressed-list">
+	<li>3 cups cooked elbow-shaped pasta</li>
+	<li>6 ounce can tuna, drained</li>
+	<li>10 ounce can cream of chicken soup</li>
+	<li>1 cup shredded cheddar cheese</li>
+	<li><span class="mjpage"><svg xmlns:xlink="http://www.w3.org/1999/xlink" width="2.819ex" height="3.509ex" style="vertical-align: -1.171ex;" viewbox="0 -1006.6 1213.6 1510.9" role="img" focusable="false" xmlns="http://www.w3.org/2000/svg" aria-labelledby="MathJax-SVG-1-Title">
+<title id="MathJax-SVG-1-Title">1 \frac12</title>
+<g stroke="currentColor" fill="currentColor" stroke-width="0" transform="matrix(1 0 0 -1 0 0)" aria-hidden="true">
+ <use xlink:href="#STIXWEBMAIN-31" x="0" y="0"></use>
+<g transform="translate(500,0)">
+<g transform="translate(120,0)">
+<rect stroke="none" width="473" height="60" x="0" y="220"></rect>
+ <use transform="scale(0.707)" xlink:href="#STIXWEBMAIN-31" x="84" y="628"></use>
+ <use transform="scale(0.707)" xlink:href="#STIXWEBMAIN-32" x="84" y="-598"></use>
+</g>
+</g>
+</g>
+</svg></span> cups French fried onions</li>
+</ul>
+</div>
+</div>
+
+<div class="l-grid__col l-grid__col_5">
+<div class="content">
+<figure class="c-figure c-figure_w-caption" data-id="8880"><img data-record-id="8880" class="" width="160" alt="an image of a Sausage Egg Casserole" src="../../../../embeds/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBdFloIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--1e8f5f35a5ba037828d0a0313f68a17393a6c309/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBZzZGMjF6WDIxaGRHaGZkakpmWkdsbmFYUmhiQT09IiwiZXhwIjpudWxsLCJwdXIiOiJ2YXJpYXRpb24ifX0=--9c87e6556271e1d3a3a9dc16b03f00c39ee39775/6.2.tuna_casserole.png"><figcaption class="c-figure__figcaption"><span class="c-figure__title">“Sausage Egg Casserole”</span> by <span class="c-figure__creator">RBerteig</span> via <a class="c-figure__source" target="_source" href="https://www.flickr.com/photos/rberteig/540255051">Flickr</a>. <span class="c-figure__license">CC BY 2.0</span>.</figcaption></figure>
+</div>
+</div>
+</div>
+</div>
+
+<p><strong>Instructions</strong></p>
+
+<p>Combine the pasta, tuna, soup, and half of the cheese. Transfer into a 9-inch-by-18-inch baking dish. Put the remaining cheese on top. Bake 30 minutes at 350 degrees. During the last 5 minutes, add the French fried onions. Let sit for 10 minutes before serving.</p>
+
+<hr>
+<ol>
+	<li>What is the ratio of the ounces of soup to the cups of shredded cheese to the cups of pasta in one batch of casserole?</li>
+	<li>How much of each of these 3 ingredients would be needed to make:
+	<ol>
+		<li>twice the amount of casserole?</li>
+		<li>half the amount of casserole?</li>
+		<li>five times the amount of casserole?</li>
+		<li>one-fifth the amount of casserole?</li>
+	</ol>
+	</li>
+	<li>What is the ratio of cups of pasta to ounces of tuna in one batch of casserole?</li>
+	<li>
+	<p>How many batches of casserole would you make if you used the following amounts of ingredients?</p>
+
+	<ol>
+		<li>9 cups of pasta and 18 ounces of tuna?</li>
+		<li>36 ounces of tuna and 18 cups of pasta?</li>
+		<li>1 cup of pasta and 2 ounces of tuna?</li>
+	</ol>
+	</li>
+</ol>
+</div><section id="activity-464-extension"><h3 class="hed-gamma hed-more">Are you ready for more?</h3><p>The recipe says to use a 9 inch by 18 inch baking dish. Determine the length and width of a baking dish with the same height that could hold:</p>
+
+<div class="our-grid-container">
+<div class="l-grid l-grid-1">
+<div class="l-grid__col l-grid__col_6">
+<div class="content">
+<ol>
+	<li>Twice the amount of casserole</li>
+	<li>Half the amount of casserole</li>
+</ol>
+</div>
+</div>
+
+<div class="l-grid__col l-grid__col_6">
+<div class="content">
+<ol start="3">
+	<li>Five times the amount of casserole</li>
+	<li>One-fifth the amount of casserole</li>
+</ol>
+</div>
+</div>
+</div>
+</div>
+</section></section><section id="activity-465" resource="#activity-465" typeof="CreativeWork oer:Activity"><meta content="LearningActivity" property="learningResourceType"><meta content="#lesson-447" property="isPartOf"><meta content="PT15M" property="timeRequired"><div rel="audience" typeof="EducationalAudience"><meta content="student" property="educationalRole"><meta content="teacher" property="educationalRole"></div><div property="educationalAlignment" typeof="AlignmentObject"><meta content="teaches" property="alignmentType"><meta content="Common Core State Standards for Math" property="educationalFramework"><meta content="6.RP.A.1" property="targetName"><meta content="https://casenetwork.imsglobal.org/uri/6b9c2b26-d7cc-11e8-824f-0242ac160002" property="targetUrl"></div><h2 class="hed-beta hed-beta_index" id="activity-3"><span class="hed-beta_index__numeral">5.3</span> <span class="hed-beta_index__hed" property="name">What Are Equivalent Ratios?</span></h2><div class="c-activity" id="activity-465-student_task_statement"><p>The ratios <span class="mjpage"><svg xmlns:xlink="http://www.w3.org/1999/xlink" width="4.259ex" height="2.176ex" style="vertical-align: -0.338ex;" viewbox="0 -791.3 1833.6 936.9" role="img" focusable="false" xmlns="http://www.w3.org/2000/svg" aria-labelledby="MathJax-SVG-2-Title">
+<title id="MathJax-SVG-2-Title">5:3</title>
+<g stroke="currentColor" fill="currentColor" stroke-width="0" transform="matrix(1 0 0 -1 0 0)" aria-hidden="true">
+ <use xlink:href="#STIXWEBMAIN-35" x="0" y="0"></use>
+ <use xlink:href="#STIXWEBMAIN-3A" x="777" y="0"></use>
+ <use xlink:href="#STIXWEBMAIN-33" x="1333" y="0"></use>
+</g>
+</svg></span> and <span class="mjpage"><svg xmlns:xlink="http://www.w3.org/1999/xlink" width="5.42ex" height="2.176ex" style="vertical-align: -0.338ex;" viewbox="0 -791.3 2333.6 936.9" role="img" focusable="false" xmlns="http://www.w3.org/2000/svg" aria-labelledby="MathJax-SVG-3-Title">
+<title id="MathJax-SVG-3-Title">10:6</title>
+<g stroke="currentColor" fill="currentColor" stroke-width="0" transform="matrix(1 0 0 -1 0 0)" aria-hidden="true">
+ <use xlink:href="#STIXWEBMAIN-31"></use>
+ <use xlink:href="#STIXWEBMAIN-30" x="500" y="0"></use>
+ <use xlink:href="#STIXWEBMAIN-3A" x="1277" y="0"></use>
+ <use xlink:href="#STIXWEBMAIN-36" x="1833" y="0"></use>
+</g>
+</svg></span> are <strong>equivalent ratios</strong>.</p>
+
+<ol>
+	<li class="h-writing-area--short">Is the ratio <span class="mjpage"><svg xmlns:xlink="http://www.w3.org/1999/xlink" width="6.581ex" height="2.176ex" style="vertical-align: -0.338ex;" viewbox="0 -791.3 2833.6 936.9" role="img" focusable="false" xmlns="http://www.w3.org/2000/svg" aria-labelledby="MathJax-SVG-4-Title">
+<title id="MathJax-SVG-4-Title">15:12</title>
+<g stroke="currentColor" fill="currentColor" stroke-width="0" transform="matrix(1 0 0 -1 0 0)" aria-hidden="true">
+ <use xlink:href="#STIXWEBMAIN-31"></use>
+ <use xlink:href="#STIXWEBMAIN-35" x="500" y="0"></use>
+ <use xlink:href="#STIXWEBMAIN-3A" x="1277" y="0"></use>
+<g transform="translate(1833,0)">
+ <use xlink:href="#STIXWEBMAIN-31"></use>
+ <use xlink:href="#STIXWEBMAIN-32" x="500" y="0"></use>
+</g>
+</g>
+</svg></span> equivalent to these? Explain your reasoning.</li>
+	<li class="h-writing-area--short">Is the ratio <span class="mjpage"><svg xmlns:xlink="http://www.w3.org/1999/xlink" width="6.581ex" height="2.176ex" style="vertical-align: -0.338ex;" viewbox="0 -791.3 2833.6 936.9" role="img" focusable="false" xmlns="http://www.w3.org/2000/svg" aria-labelledby="MathJax-SVG-5-Title">
+<title id="MathJax-SVG-5-Title">30:18</title>
+<g stroke="currentColor" fill="currentColor" stroke-width="0" transform="matrix(1 0 0 -1 0 0)" aria-hidden="true">
+ <use xlink:href="#STIXWEBMAIN-33"></use>
+ <use xlink:href="#STIXWEBMAIN-30" x="500" y="0"></use>
+ <use xlink:href="#STIXWEBMAIN-3A" x="1277" y="0"></use>
+<g transform="translate(1833,0)">
+ <use xlink:href="#STIXWEBMAIN-31"></use>
+ <use xlink:href="#STIXWEBMAIN-38" x="500" y="0"></use>
+</g>
+</g>
+</svg></span> equivalent to these? Explain your reasoning.</li>
+	<li>Give two more examples of ratios that are equivalent to <span class="mjpage"><svg xmlns:xlink="http://www.w3.org/1999/xlink" width="4.259ex" height="2.176ex" style="vertical-align: -0.338ex;" viewbox="0 -791.3 1833.6 936.9" role="img" focusable="false" xmlns="http://www.w3.org/2000/svg" aria-labelledby="MathJax-SVG-6-Title">
+<title id="MathJax-SVG-6-Title">5:3</title>
+<g stroke="currentColor" fill="currentColor" stroke-width="0" transform="matrix(1 0 0 -1 0 0)" aria-hidden="true">
+ <use xlink:href="#STIXWEBMAIN-35" x="0" y="0"></use>
+ <use xlink:href="#STIXWEBMAIN-3A" x="777" y="0"></use>
+ <use xlink:href="#STIXWEBMAIN-33" x="1333" y="0"></use>
+</g>
+</svg></span>.</li>
+	<li class="h-writing-area--short">How do you know when ratios are equivalent and when they are <em>not</em> equivalent?</li>
+	<li>
+	<p class="h-writing-area--short">Write a definition of <em>equivalent ratios</em>.</p>
+
+	<p>Pause here so your teacher can review your work and assign you a ratio to use for your visual display.</p>
+	</li>
+	<li>
+	<p>Create a visual display that includes:</p>
+
+	<ul class="compressed-list">
+		<li>the title “Equivalent Ratios”</li>
+		<li>your best definition of <em>equivalent ratios</em>
+</li>
+		<li>the ratio your teacher assigned to you</li>
+		<li>at least two examples of ratios that are equivalent to your assigned ratio</li>
+		<li>an explanation of how you know these examples are equivalent</li>
+		<li>at least one example of a ratio that is <em>not</em> equivalent to your assigned ratio</li>
+		<li>an explanation of how you know this example is <em>not</em> equivalent</li>
+	</ul>
+
+	<div>Be prepared to share your display with the class.</div>
+	</li>
+</ol>
+</div></section></section><section id="lesson-447-student_lesson_summary"><h2 class="hed-beta hed-beta_summary is-text-color">Lesson 5 Summary</h2><p>All ratios that are <strong>equivalent</strong> to <span class="mjpage"><svg xmlns:xlink="http://www.w3.org/1999/xlink" width="4.194ex" height="2.176ex" style="vertical-align: -0.338ex;" viewbox="0 -791.3 1805.6 936.9" role="img" focusable="false" xmlns="http://www.w3.org/2000/svg" aria-labelledby="MathJax-SVG-7-Title">
+<title id="MathJax-SVG-7-Title">a:b</title>
+<g stroke="currentColor" fill="currentColor" stroke-width="0" transform="matrix(1 0 0 -1 0 0)" aria-hidden="true">
+ <use xlink:href="#STIXWEBNORMALI-1D44E" x="0" y="0"></use>
+ <use xlink:href="#STIXWEBMAIN-3A" x="779" y="0"></use>
+ <use xlink:href="#STIXWEBNORMALI-1D44F" x="1335" y="0"></use>
+</g>
+</svg></span> can be made by multiplying both <span class="mjpage"><svg xmlns:xlink="http://www.w3.org/1999/xlink" width="1.166ex" height="1.676ex" style="vertical-align: -0.338ex;" viewbox="0 -576.1 502 721.6" role="img" focusable="false" xmlns="http://www.w3.org/2000/svg" aria-labelledby="MathJax-SVG-8-Title">
+<title id="MathJax-SVG-8-Title">a</title>
+<g stroke="currentColor" fill="currentColor" stroke-width="0" transform="matrix(1 0 0 -1 0 0)" aria-hidden="true">
+ <use xlink:href="#STIXWEBNORMALI-1D44E" x="0" y="0"></use>
+</g>
+</svg></span> and <span class="mjpage"><svg xmlns:xlink="http://www.w3.org/1999/xlink" width="1.092ex" height="2.176ex" style="vertical-align: -0.338ex;" viewbox="0 -791.3 470 936.9" role="img" focusable="false" xmlns="http://www.w3.org/2000/svg" aria-labelledby="MathJax-SVG-9-Title">
+<title id="MathJax-SVG-9-Title">b</title>
+<g stroke="currentColor" fill="currentColor" stroke-width="0" transform="matrix(1 0 0 -1 0 0)" aria-hidden="true">
+ <use xlink:href="#STIXWEBNORMALI-1D44F" x="0" y="0"></use>
+</g>
+</svg></span> by the same number.</p>
+
+<div class="our-grid-container">
+<div class="l-grid l-grid-1">
+<div class="l-grid__col l-grid__col_6">
+<div class="content">
+<p>For example, the ratio <span class="mjpage"><svg xmlns:xlink="http://www.w3.org/1999/xlink" width="6.581ex" height="2.176ex" style="vertical-align: -0.338ex;" viewbox="0 -791.3 2833.6 936.9" role="img" focusable="false" xmlns="http://www.w3.org/2000/svg" aria-labelledby="MathJax-SVG-10-Title">
+<title id="MathJax-SVG-10-Title">18:12</title>
+<g stroke="currentColor" fill="currentColor" stroke-width="0" transform="matrix(1 0 0 -1 0 0)" aria-hidden="true">
+ <use xlink:href="#STIXWEBMAIN-31"></use>
+ <use xlink:href="#STIXWEBMAIN-38" x="500" y="0"></use>
+ <use xlink:href="#STIXWEBMAIN-3A" x="1277" y="0"></use>
+<g transform="translate(1833,0)">
+ <use xlink:href="#STIXWEBMAIN-31"></use>
+ <use xlink:href="#STIXWEBMAIN-32" x="500" y="0"></use>
+</g>
+</g>
+</svg></span> is equivalent to <span class="mjpage"><svg xmlns:xlink="http://www.w3.org/1999/xlink" width="4.259ex" height="2.176ex" style="vertical-align: -0.338ex;" viewbox="0 -791.3 1833.6 936.9" role="img" focusable="false" xmlns="http://www.w3.org/2000/svg" aria-labelledby="MathJax-SVG-11-Title">
+<title id="MathJax-SVG-11-Title">9:6</title>
+<g stroke="currentColor" fill="currentColor" stroke-width="0" transform="matrix(1 0 0 -1 0 0)" aria-hidden="true">
+ <use xlink:href="#STIXWEBMAIN-39" x="0" y="0"></use>
+ <use xlink:href="#STIXWEBMAIN-3A" x="777" y="0"></use>
+ <use xlink:href="#STIXWEBMAIN-36" x="1333" y="0"></use>
+</g>
+</svg></span> because both 9 and 6 are multiplied by the same number: 2.</p>
+</div>
+</div>
+
+<div class="l-grid__col l-grid__col_6">
+<div class="content">
+<figure class="c-figure" data-id="8015"><img data-record-id="8015" width="85" alt="A diagram for a ratio. At the top, the expression 9:6 is indicated. Directly below it, the expression 18:12 is indicated. Two arrows are drawn, one starting at 9 and pointing to 18 and the other starting at 6 and pointing to 12. On the left of the first arrow, multiplied by 2 is labeled and to the right of the second arrow, multiplied by 2 is labeled." src="../../../../embeds/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBblVlIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--9fef4a57e0825177e4838907635adb45b620f02b/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBZzZGMjF6WDIxaGRHaGZkakpmWkdsbmFYUmhiQT09IiwiZXhwIjpudWxsLCJwdXIiOiJ2YXJpYXRpb24ifX0=--9c87e6556271e1d3a3a9dc16b03f00c39ee39775/6.2.B3_Image_9.1.png"></figure>
+</div>
+</div>
+</div>
+
+<div class="l-grid l-grid-2">
+<div class="l-grid__col l-grid__col_6">
+<div class="content">
+<p><span class="mjpage"><svg xmlns:xlink="http://www.w3.org/1999/xlink" width="4.259ex" height="2.176ex" style="vertical-align: -0.338ex;" viewbox="0 -791.3 1833.6 936.9" role="img" focusable="false" xmlns="http://www.w3.org/2000/svg" aria-labelledby="MathJax-SVG-12-Title">
+<title id="MathJax-SVG-12-Title">3:2</title>
+<g stroke="currentColor" fill="currentColor" stroke-width="0" transform="matrix(1 0 0 -1 0 0)" aria-hidden="true">
+ <use xlink:href="#STIXWEBMAIN-33" x="0" y="0"></use>
+ <use xlink:href="#STIXWEBMAIN-3A" x="777" y="0"></use>
+ <use xlink:href="#STIXWEBMAIN-32" x="1333" y="0"></use>
+</g>
+</svg></span> is also equivalent to <span class="mjpage"><svg xmlns:xlink="http://www.w3.org/1999/xlink" width="4.259ex" height="2.176ex" style="vertical-align: -0.338ex;" viewbox="0 -791.3 1833.6 936.9" role="img" focusable="false" xmlns="http://www.w3.org/2000/svg" aria-labelledby="MathJax-SVG-13-Title">
+<title id="MathJax-SVG-13-Title">9:6</title>
+<g stroke="currentColor" fill="currentColor" stroke-width="0" transform="matrix(1 0 0 -1 0 0)" aria-hidden="true">
+ <use xlink:href="#STIXWEBMAIN-39" x="0" y="0"></use>
+ <use xlink:href="#STIXWEBMAIN-3A" x="777" y="0"></use>
+ <use xlink:href="#STIXWEBMAIN-36" x="1333" y="0"></use>
+</g>
+</svg></span>, because both 9 and 6 are multiplied by the same number: <span class="mjpage"><svg xmlns:xlink="http://www.w3.org/1999/xlink" width="1.657ex" height="3.676ex" style="vertical-align: -1.338ex;" viewbox="0 -1006.6 713.6 1582.7" role="img" focusable="false" xmlns="http://www.w3.org/2000/svg" aria-labelledby="MathJax-SVG-14-Title">
+<title id="MathJax-SVG-14-Title">\frac13</title>
+<g stroke="currentColor" fill="currentColor" stroke-width="0" transform="matrix(1 0 0 -1 0 0)" aria-hidden="true">
+<g transform="translate(120,0)">
+<rect stroke="none" width="473" height="60" x="0" y="220"></rect>
+ <use transform="scale(0.707)" xlink:href="#STIXWEBMAIN-31" x="84" y="628"></use>
+ <use transform="scale(0.707)" xlink:href="#STIXWEBMAIN-33" x="84" y="-598"></use>
+</g>
+</g>
+</svg></span>.</p>
+</div>
+</div>
+
+<div class="l-grid__col l-grid__col_6">
+<div class="content">
+<figure class="c-figure" data-id="8016"><img data-record-id="8016" width="81" alt="“”" src="../../../../embeds/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBblllIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--20e4a1fc108fb28af71902c6c948a030b372fe6b/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBZzZGMjF6WDIxaGRHaGZkakpmWkdsbmFYUmhiQT09IiwiZXhwIjpudWxsLCJwdXIiOiJ2YXJpYXRpb24ifX0=--9c87e6556271e1d3a3a9dc16b03f00c39ee39775/6.2.B3_Image_10.1.png"></figure>
+</div>
+</div>
+</div>
+
+<div class="l-grid l-grid-3">
+<div class="l-grid__col l-grid__col_6">
+<div class="content">
+<p>Is <span class="mjpage"><svg xmlns:xlink="http://www.w3.org/1999/xlink" width="6.581ex" height="2.176ex" style="vertical-align: -0.338ex;" viewbox="0 -791.3 2833.6 936.9" role="img" focusable="false" xmlns="http://www.w3.org/2000/svg" aria-labelledby="MathJax-SVG-15-Title">
+<title id="MathJax-SVG-15-Title">18:15</title>
+<g stroke="currentColor" fill="currentColor" stroke-width="0" transform="matrix(1 0 0 -1 0 0)" aria-hidden="true">
+ <use xlink:href="#STIXWEBMAIN-31"></use>
+ <use xlink:href="#STIXWEBMAIN-38" x="500" y="0"></use>
+ <use xlink:href="#STIXWEBMAIN-3A" x="1277" y="0"></use>
+<g transform="translate(1833,0)">
+ <use xlink:href="#STIXWEBMAIN-31"></use>
+ <use xlink:href="#STIXWEBMAIN-35" x="500" y="0"></use>
+</g>
+</g>
+</svg></span> equivalent to <span class="mjpage"><svg xmlns:xlink="http://www.w3.org/1999/xlink" width="4.259ex" height="2.176ex" style="vertical-align: -0.338ex;" viewbox="0 -791.3 1833.6 936.9" role="img" focusable="false" xmlns="http://www.w3.org/2000/svg" aria-labelledby="MathJax-SVG-16-Title">
+<title id="MathJax-SVG-16-Title">9:6</title>
+<g stroke="currentColor" fill="currentColor" stroke-width="0" transform="matrix(1 0 0 -1 0 0)" aria-hidden="true">
+ <use xlink:href="#STIXWEBMAIN-39" x="0" y="0"></use>
+ <use xlink:href="#STIXWEBMAIN-3A" x="777" y="0"></use>
+ <use xlink:href="#STIXWEBMAIN-36" x="1333" y="0"></use>
+</g>
+</svg></span>?</p>
+
+<p>No, because 18 is <span class="mjpage"><svg xmlns:xlink="http://www.w3.org/1999/xlink" width="4.311ex" height="2.343ex" style="vertical-align: -0.051ex; margin-bottom: -0.454ex;" viewbox="0 -791.3 1856.3 1008.6" role="img" focusable="false" xmlns="http://www.w3.org/2000/svg" aria-labelledby="MathJax-SVG-17-Title">
+<title id="MathJax-SVG-17-Title">9 \boldcdot 2</title>
+<g stroke="currentColor" fill="currentColor" stroke-width="0" transform="matrix(1 0 0 -1 0 0)" aria-hidden="true">
+ <use xlink:href="#STIXWEBMAIN-39" x="0" y="0"></use>
+<g transform="translate(722,0)">
+<g>
+ <use transform="scale(1.44)" xlink:href="#STIXWEBMAIN-22C5" x="0" y="-70"></use>
+</g>
+</g>
+ <use xlink:href="#STIXWEBMAIN-32" x="1356" y="0"></use>
+</g>
+</svg></span>, but 15 is <em>not </em><span class="mjpage"><svg xmlns:xlink="http://www.w3.org/1999/xlink" width="4.311ex" height="2.343ex" style="vertical-align: -0.033ex; margin-bottom: -0.472ex;" viewbox="0 -791.3 1856.3 1008.6" role="img" focusable="false" xmlns="http://www.w3.org/2000/svg" aria-labelledby="MathJax-SVG-18-Title">
+<title id="MathJax-SVG-18-Title">6 \boldcdot 2</title>
+<g stroke="currentColor" fill="currentColor" stroke-width="0" transform="matrix(1 0 0 -1 0 0)" aria-hidden="true">
+ <use xlink:href="#STIXWEBMAIN-36" x="0" y="0"></use>
+<g transform="translate(722,0)">
+<g>
+ <use transform="scale(1.44)" xlink:href="#STIXWEBMAIN-22C5" x="0" y="-70"></use>
+</g>
+</g>
+ <use xlink:href="#STIXWEBMAIN-32" x="1356" y="0"></use>
+</g>
+</svg></span>.</p>
+</div>
+</div>
+
+<div class="l-grid__col l-grid__col_6">
+<div class="content">
+<figure class="c-figure" data-id="8017"><img data-record-id="8017" width="120" alt="“”" src="../../../../embeds/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBbmNlIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--8fe7febaaac9cde7f8576348c24d52c106ff9334/6.2.B3_Image_11.1_en.svg"></figure>
+</div>
+</div>
+</div>
+</div>
+</section><section id="lesson-447-glossary_terms"><h2 class="hed-beta is-text-color">Glossary Terms</h2><div class="c-unit-glossary__group"><dt class="c-unit-glossary__term">equivalent ratios</dt><dd class="c-unit-glossary__definition"><p>Two ratios are equivalent if you can multiply each of the numbers in the first ratio by the same factor to get the numbers in the second ratio. For example, <span class="mjpage"><svg xmlns:xlink="http://www.w3.org/1999/xlink" width="4.259ex" height="2.176ex" style="vertical-align: -0.338ex;" viewbox="0 -791.3 1833.6 936.9" role="img" focusable="false" xmlns="http://www.w3.org/2000/svg" aria-labelledby="MathJax-SVG-19-Title">
+<title id="MathJax-SVG-19-Title">8:6</title>
+<g stroke="currentColor" fill="currentColor" stroke-width="0" transform="matrix(1 0 0 -1 0 0)" aria-hidden="true">
+ <use xlink:href="#STIXWEBMAIN-38" x="0" y="0"></use>
+ <use xlink:href="#STIXWEBMAIN-3A" x="777" y="0"></use>
+ <use xlink:href="#STIXWEBMAIN-36" x="1333" y="0"></use>
+</g>
+</svg></span> is equivalent to <span class="mjpage"><svg xmlns:xlink="http://www.w3.org/1999/xlink" width="4.259ex" height="2.176ex" style="vertical-align: -0.338ex;" viewbox="0 -791.3 1833.6 936.9" role="img" focusable="false" xmlns="http://www.w3.org/2000/svg" aria-labelledby="MathJax-SVG-20-Title">
+<title id="MathJax-SVG-20-Title">4:3</title>
+<g stroke="currentColor" fill="currentColor" stroke-width="0" transform="matrix(1 0 0 -1 0 0)" aria-hidden="true">
+ <use xlink:href="#STIXWEBMAIN-34" x="0" y="0"></use>
+ <use xlink:href="#STIXWEBMAIN-3A" x="777" y="0"></use>
+ <use xlink:href="#STIXWEBMAIN-33" x="1333" y="0"></use>
+</g>
+</svg></span>, because <span class="mjpage"><svg xmlns:xlink="http://www.w3.org/1999/xlink" width="8.85ex" height="3.509ex" style="vertical-align: -1.171ex;" viewbox="0 -1006.6 3810.4 1510.9" role="img" focusable="false" xmlns="http://www.w3.org/2000/svg" aria-labelledby="MathJax-SVG-21-Title">
+<title id="MathJax-SVG-21-Title">8\boldcdot\frac12 = 4</title>
+<g stroke="currentColor" fill="currentColor" stroke-width="0" transform="matrix(1 0 0 -1 0 0)" aria-hidden="true">
+ <use xlink:href="#STIXWEBMAIN-38" x="0" y="0"></use>
+<g transform="translate(722,0)">
+<g>
+ <use transform="scale(1.44)" xlink:href="#STIXWEBMAIN-22C5" x="0" y="-70"></use>
+</g>
+</g>
+<g transform="translate(1134,0)">
+<g transform="translate(342,0)">
+<rect stroke="none" width="473" height="60" x="0" y="220"></rect>
+ <use transform="scale(0.707)" xlink:href="#STIXWEBMAIN-31" x="84" y="628"></use>
+ <use transform="scale(0.707)" xlink:href="#STIXWEBMAIN-32" x="84" y="-598"></use>
+</g>
+</g>
+ <use xlink:href="#STIXWEBMAIN-3D" x="2347" y="0"></use>
+ <use xlink:href="#STIXWEBMAIN-34" x="3310" y="0"></use>
+</g>
+</svg></span> and <span class="mjpage"><svg xmlns:xlink="http://www.w3.org/1999/xlink" width="8.85ex" height="3.509ex" style="vertical-align: -1.171ex;" viewbox="0 -1006.6 3810.4 1510.9" role="img" focusable="false" xmlns="http://www.w3.org/2000/svg" aria-labelledby="MathJax-SVG-22-Title">
+<title id="MathJax-SVG-22-Title">6\boldcdot\frac12 = 3</title>
+<g stroke="currentColor" fill="currentColor" stroke-width="0" transform="matrix(1 0 0 -1 0 0)" aria-hidden="true">
+ <use xlink:href="#STIXWEBMAIN-36" x="0" y="0"></use>
+<g transform="translate(722,0)">
+<g>
+ <use transform="scale(1.44)" xlink:href="#STIXWEBMAIN-22C5" x="0" y="-70"></use>
+</g>
+</g>
+<g transform="translate(1134,0)">
+<g transform="translate(342,0)">
+<rect stroke="none" width="473" height="60" x="0" y="220"></rect>
+ <use transform="scale(0.707)" xlink:href="#STIXWEBMAIN-31" x="84" y="628"></use>
+ <use transform="scale(0.707)" xlink:href="#STIXWEBMAIN-32" x="84" y="-598"></use>
+</g>
+</g>
+ <use xlink:href="#STIXWEBMAIN-3D" x="2347" y="0"></use>
+ <use xlink:href="#STIXWEBMAIN-33" x="3310" y="0"></use>
+</g>
+</svg></span>.</p>
+<div class="our-grid-container">
+<div class="l-grid l-grid-1">
+<div class="l-grid__col l-grid__col_6">
+<div class="content">
+<p>A recipe for lemonade says to use 8 cups of water and 6 lemons. If we use 4 cups of water and 3 lemons, it will make half as much lemonade. Both recipes taste the same, because <span class="mjpage"><svg xmlns:xlink="http://www.w3.org/1999/xlink" width="4.259ex" height="2.176ex" style="vertical-align: -0.338ex;" viewbox="0 -791.3 1833.6 936.9" role="img" focusable="false" xmlns="http://www.w3.org/2000/svg" aria-labelledby="MathJax-SVG-23-Title">
+<title id="MathJax-SVG-23-Title">8:6</title>
+<g stroke="currentColor" fill="currentColor" stroke-width="0" transform="matrix(1 0 0 -1 0 0)" aria-hidden="true">
+ <use xlink:href="#STIXWEBMAIN-38" x="0" y="0"></use>
+ <use xlink:href="#STIXWEBMAIN-3A" x="777" y="0"></use>
+ <use xlink:href="#STIXWEBMAIN-36" x="1333" y="0"></use>
+</g>
+</svg></span> and <span class="mjpage"><svg xmlns:xlink="http://www.w3.org/1999/xlink" width="4.259ex" height="2.176ex" style="vertical-align: -0.338ex;" viewbox="0 -791.3 1833.6 936.9" role="img" focusable="false" xmlns="http://www.w3.org/2000/svg" aria-labelledby="MathJax-SVG-24-Title">
+<title id="MathJax-SVG-24-Title">4:3</title>
+<g stroke="currentColor" fill="currentColor" stroke-width="0" transform="matrix(1 0 0 -1 0 0)" aria-hidden="true">
+ <use xlink:href="#STIXWEBMAIN-34" x="0" y="0"></use>
+ <use xlink:href="#STIXWEBMAIN-3A" x="777" y="0"></use>
+ <use xlink:href="#STIXWEBMAIN-33" x="1333" y="0"></use>
+</g>
+</svg></span> are equivalent ratios.</p>
+</div>
+</div>
+
+<div class="l-grid__col l-grid__col_6">
+<div class="content">
+<table>
+	<thead>
+		<tr>
+			
+			<th scope="col">cups of water</th>
+			<th scope="col">number of lemons</th>
+		</tr>
+	</thead>
+	<tbody>
+		<tr>
+			
+			<td>8</td>
+			<td>6</td>
+		</tr>
+		<tr>
+			
+			<td>4</td>
+			<td>3</td>
+		</tr>
+	</tbody>
+</table>
+</div>
+</div>
+</div>
+</div>
+</dd></div></section><section class="page-problems page" data-title="Lesson 5 Practice Problems" id="lesson-447-practice_problems"><h2 class="hed-beta">Lesson 5 Practice Problems</h2><ol><li class="c-problem" data-problem-style="extended_constructed_response" data-problem-type="Extended Constructed Response" id="problem_450"><p>Each of these is a pair of equivalent ratios. For each pair, explain why they are equivalent ratios or draw a diagram that shows why they are equivalent ratios.</p>
+
+<div class="our-grid-container">
+<div class="l-grid l-grid-1">
+<div class="l-grid__col l-grid__col_6">
+<div class="content">
+<ol>
+	<li class="h-writing-area--short"><span class="mjpage"><svg xmlns:xlink="http://www.w3.org/1999/xlink" width="4.259ex" height="2.176ex" style="vertical-align: -0.338ex;" viewbox="0 -791.3 1833.6 936.9" role="img" focusable="false" xmlns="http://www.w3.org/2000/svg" aria-labelledby="MathJax-SVG-25-Title">
+<title id="MathJax-SVG-25-Title">4:5</title>
+<g stroke="currentColor" fill="currentColor" stroke-width="0" transform="matrix(1 0 0 -1 0 0)" aria-hidden="true">
+ <use xlink:href="#STIXWEBMAIN-34" x="0" y="0"></use>
+ <use xlink:href="#STIXWEBMAIN-3A" x="777" y="0"></use>
+ <use xlink:href="#STIXWEBMAIN-35" x="1333" y="0"></use>
+</g>
+</svg></span> and <span class="mjpage"><svg xmlns:xlink="http://www.w3.org/1999/xlink" width="5.42ex" height="2.176ex" style="vertical-align: -0.338ex;" viewbox="0 -791.3 2333.6 936.9" role="img" focusable="false" xmlns="http://www.w3.org/2000/svg" aria-labelledby="MathJax-SVG-26-Title">
+<title id="MathJax-SVG-26-Title">8:10</title>
+<g stroke="currentColor" fill="currentColor" stroke-width="0" transform="matrix(1 0 0 -1 0 0)" aria-hidden="true">
+ <use xlink:href="#STIXWEBMAIN-38" x="0" y="0"></use>
+ <use xlink:href="#STIXWEBMAIN-3A" x="777" y="0"></use>
+<g transform="translate(1333,0)">
+ <use xlink:href="#STIXWEBMAIN-31"></use>
+ <use xlink:href="#STIXWEBMAIN-30" x="500" y="0"></use>
+</g>
+</g>
+</svg></span></li>
+	<li class="h-writing-area--short"><span class="mjpage"><svg xmlns:xlink="http://www.w3.org/1999/xlink" width="5.42ex" height="2.176ex" style="vertical-align: -0.338ex;" viewbox="0 -791.3 2333.6 936.9" role="img" focusable="false" xmlns="http://www.w3.org/2000/svg" aria-labelledby="MathJax-SVG-27-Title">
+<title id="MathJax-SVG-27-Title">18:3</title>
+<g stroke="currentColor" fill="currentColor" stroke-width="0" transform="matrix(1 0 0 -1 0 0)" aria-hidden="true">
+ <use xlink:href="#STIXWEBMAIN-31"></use>
+ <use xlink:href="#STIXWEBMAIN-38" x="500" y="0"></use>
+ <use xlink:href="#STIXWEBMAIN-3A" x="1277" y="0"></use>
+ <use xlink:href="#STIXWEBMAIN-33" x="1833" y="0"></use>
+</g>
+</svg></span> and <span class="mjpage"><svg xmlns:xlink="http://www.w3.org/1999/xlink" width="4.259ex" height="2.176ex" style="vertical-align: -0.338ex;" viewbox="0 -791.3 1833.6 936.9" role="img" focusable="false" xmlns="http://www.w3.org/2000/svg" aria-labelledby="MathJax-SVG-28-Title">
+<title id="MathJax-SVG-28-Title">6:1</title>
+<g stroke="currentColor" fill="currentColor" stroke-width="0" transform="matrix(1 0 0 -1 0 0)" aria-hidden="true">
+ <use xlink:href="#STIXWEBMAIN-36" x="0" y="0"></use>
+ <use xlink:href="#STIXWEBMAIN-3A" x="777" y="0"></use>
+ <use xlink:href="#STIXWEBMAIN-31" x="1333" y="0"></use>
+</g>
+</svg></span></li>
+</ol>
+</div>
+</div>
+
+<div class="l-grid__col l-grid__col_6">
+<div class="content">
+<ol start="3">
+	<li><span class="mjpage"><svg xmlns:xlink="http://www.w3.org/1999/xlink" width="4.259ex" height="2.176ex" style="vertical-align: -0.338ex;" viewbox="0 -791.3 1833.6 936.9" role="img" focusable="false" xmlns="http://www.w3.org/2000/svg" aria-labelledby="MathJax-SVG-29-Title">
+<title id="MathJax-SVG-29-Title">2:7</title>
+<g stroke="currentColor" fill="currentColor" stroke-width="0" transform="matrix(1 0 0 -1 0 0)" aria-hidden="true">
+ <use xlink:href="#STIXWEBMAIN-32" x="0" y="0"></use>
+ <use xlink:href="#STIXWEBMAIN-3A" x="777" y="0"></use>
+ <use xlink:href="#STIXWEBMAIN-37" x="1333" y="0"></use>
+</g>
+</svg></span> and <span class="mjpage"><svg xmlns:xlink="http://www.w3.org/1999/xlink" width="14.71ex" height="2.343ex" style="vertical-align: -0.505ex;" viewbox="0 -791.3 6333.6 1008.6" role="img" focusable="false" xmlns="http://www.w3.org/2000/svg" aria-labelledby="MathJax-SVG-30-Title">
+<title id="MathJax-SVG-30-Title">10,\!000:35,\!000</title>
+<g stroke="currentColor" fill="currentColor" stroke-width="0" transform="matrix(1 0 0 -1 0 0)" aria-hidden="true">
+ <use xlink:href="#STIXWEBMAIN-31"></use>
+ <use xlink:href="#STIXWEBMAIN-30" x="500" y="0"></use>
+ <use xlink:href="#STIXWEBMAIN-2C" x="1000" y="0"></use>
+<g transform="translate(1250,0)">
+ <use xlink:href="#STIXWEBMAIN-30"></use>
+ <use xlink:href="#STIXWEBMAIN-30" x="500" y="0"></use>
+ <use xlink:href="#STIXWEBMAIN-30" x="1000" y="0"></use>
+</g>
+ <use xlink:href="#STIXWEBMAIN-3A" x="3027" y="0"></use>
+<g transform="translate(3583,0)">
+ <use xlink:href="#STIXWEBMAIN-33"></use>
+ <use xlink:href="#STIXWEBMAIN-35" x="500" y="0"></use>
+</g>
+ <use xlink:href="#STIXWEBMAIN-2C" x="4583" y="0"></use>
+<g transform="translate(4833,0)">
+ <use xlink:href="#STIXWEBMAIN-30"></use>
+ <use xlink:href="#STIXWEBMAIN-30" x="500" y="0"></use>
+ <use xlink:href="#STIXWEBMAIN-30" x="1000" y="0"></use>
+</g>
+</g>
+</svg></span></li>
+</ol>
+</div>
+</div>
+</div>
+</div>
+</li><li class="c-problem" data-problem-style="restricted_constructed_response" data-problem-type="Restricted Constructed Response" id="problem_451"><p>Explain why <span class="mjpage"><svg xmlns:xlink="http://www.w3.org/1999/xlink" width="4.259ex" height="2.176ex" style="vertical-align: -0.338ex;" viewbox="0 -791.3 1833.6 936.9" role="img" focusable="false" xmlns="http://www.w3.org/2000/svg" aria-labelledby="MathJax-SVG-31-Title">
+<title id="MathJax-SVG-31-Title">6:4</title>
+<g stroke="currentColor" fill="currentColor" stroke-width="0" transform="matrix(1 0 0 -1 0 0)" aria-hidden="true">
+ <use xlink:href="#STIXWEBMAIN-36" x="0" y="0"></use>
+ <use xlink:href="#STIXWEBMAIN-3A" x="777" y="0"></use>
+ <use xlink:href="#STIXWEBMAIN-34" x="1333" y="0"></use>
+</g>
+</svg></span> and <span class="mjpage"><svg xmlns:xlink="http://www.w3.org/1999/xlink" width="5.42ex" height="2.176ex" style="vertical-align: -0.338ex;" viewbox="0 -791.3 2333.6 936.9" role="img" focusable="false" xmlns="http://www.w3.org/2000/svg" aria-labelledby="MathJax-SVG-32-Title">
+<title id="MathJax-SVG-32-Title">18:8</title>
+<g stroke="currentColor" fill="currentColor" stroke-width="0" transform="matrix(1 0 0 -1 0 0)" aria-hidden="true">
+ <use xlink:href="#STIXWEBMAIN-31"></use>
+ <use xlink:href="#STIXWEBMAIN-38" x="500" y="0"></use>
+ <use xlink:href="#STIXWEBMAIN-3A" x="1277" y="0"></use>
+ <use xlink:href="#STIXWEBMAIN-38" x="1833" y="0"></use>
+</g>
+</svg></span> are not equivalent ratios.</p>
+
+
+</li><li class="c-problem" data-problem-style="restricted_constructed_response" data-problem-type="Restricted Constructed Response" id="problem_452"><p>Are the ratios <span class="mjpage"><svg xmlns:xlink="http://www.w3.org/1999/xlink" width="4.259ex" height="2.176ex" style="vertical-align: -0.338ex;" viewbox="0 -791.3 1833.6 936.9" role="img" focusable="false" xmlns="http://www.w3.org/2000/svg" aria-labelledby="MathJax-SVG-33-Title">
+<title id="MathJax-SVG-33-Title">3:6</title>
+<g stroke="currentColor" fill="currentColor" stroke-width="0" transform="matrix(1 0 0 -1 0 0)" aria-hidden="true">
+ <use xlink:href="#STIXWEBMAIN-33" x="0" y="0"></use>
+ <use xlink:href="#STIXWEBMAIN-3A" x="777" y="0"></use>
+ <use xlink:href="#STIXWEBMAIN-36" x="1333" y="0"></use>
+</g>
+</svg></span> and <span class="mjpage"><svg xmlns:xlink="http://www.w3.org/1999/xlink" width="4.259ex" height="2.176ex" style="vertical-align: -0.338ex;" viewbox="0 -791.3 1833.6 936.9" role="img" focusable="false" xmlns="http://www.w3.org/2000/svg" aria-labelledby="MathJax-SVG-34-Title">
+<title id="MathJax-SVG-34-Title">6:3</title>
+<g stroke="currentColor" fill="currentColor" stroke-width="0" transform="matrix(1 0 0 -1 0 0)" aria-hidden="true">
+ <use xlink:href="#STIXWEBMAIN-36" x="0" y="0"></use>
+ <use xlink:href="#STIXWEBMAIN-3A" x="777" y="0"></use>
+ <use xlink:href="#STIXWEBMAIN-33" x="1333" y="0"></use>
+</g>
+</svg></span> equivalent? Why or why not?</p>
+</li><li class="c-problem" data-problem-style="restricted_constructed_response" data-problem-type="Restricted Constructed Response" id="problem_437"><p>This diagram represents 3 batches of light yellow paint. Draw a diagram that represents 1 batch of the same shade of light yellow paint.</p>
+
+<figure class="c-figure" data-id="11941"><img data-record-id="11941" width="540" alt='A discrete diagram for two quantities labeled "white paint, in cups" and "yellow paint, in cups". The data are as follows: white paint, 9 squares. yellow paint, 15 squares.' src="../../../../embeds/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBc2N0IiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--11742a4fa8df9431587a205c3181f48fd730a62a/6.2.B.PP_Image_8_en.svg"></figure>
+
+
+</li><li class="c-problem" data-problem-style="short_answer_response" data-problem-type="Multiple Fill-in-Blank" id="problem_372"><p>In the fruit bowl there are 6 bananas, 4 apples, and 3 oranges.</p>
+
+<ol>
+	<li>For every 4 __________________, there are 3 __________________.</li>
+	<li>The ratio of __________________ to __________________ is <span class="mjpage"><svg xmlns:xlink="http://www.w3.org/1999/xlink" width="4.259ex" height="2.176ex" style="vertical-align: -0.338ex;" viewbox="0 -791.3 1833.6 936.9" role="img" focusable="false" xmlns="http://www.w3.org/2000/svg" aria-labelledby="MathJax-SVG-35-Title">
+<title id="MathJax-SVG-35-Title">6:3</title>
+<g stroke="currentColor" fill="currentColor" stroke-width="0" transform="matrix(1 0 0 -1 0 0)" aria-hidden="true">
+ <use xlink:href="#STIXWEBMAIN-36" x="0" y="0"></use>
+ <use xlink:href="#STIXWEBMAIN-3A" x="777" y="0"></use>
+ <use xlink:href="#STIXWEBMAIN-33" x="1333" y="0"></use>
+</g>
+</svg></span>.</li>
+	<li>The ratio of __________________ to __________________ is 4 to 6.</li>
+	<li>For every 1 orange, there are ______ bananas.</li>
+</ol>
+</li><li class="c-problem" data-problem-style="short_answer_response" data-problem-type="Short Answer" id="problem_376"><p>Write fractions for points <span class="mjpage"><svg xmlns:xlink="http://www.w3.org/1999/xlink" width="1.665ex" height="2.009ex" style="vertical-align: -0.171ex;" viewbox="0 -791.3 717 865.1" role="img" focusable="false" xmlns="http://www.w3.org/2000/svg" aria-labelledby="MathJax-SVG-36-Title">
+<title id="MathJax-SVG-36-Title">A</title>
+<g stroke="currentColor" fill="currentColor" stroke-width="0" transform="matrix(1 0 0 -1 0 0)" aria-hidden="true">
+ <use xlink:href="#STIXWEBNORMALI-1D434" x="0" y="0"></use>
+</g>
+</svg></span> and <span class="mjpage"><svg xmlns:xlink="http://www.w3.org/1999/xlink" width="1.617ex" height="2.009ex" style="vertical-align: -0.171ex;" viewbox="0 -791.3 696 865.1" role="img" focusable="false" xmlns="http://www.w3.org/2000/svg" aria-labelledby="MathJax-SVG-37-Title">
+<title id="MathJax-SVG-37-Title">B</title>
+<g stroke="currentColor" fill="currentColor" stroke-width="0" transform="matrix(1 0 0 -1 0 0)" aria-hidden="true">
+ <use xlink:href="#STIXWEBNORMALI-1D435" x="0" y="0"></use>
+</g>
+</svg></span> on the number line.</p>
+
+<figure class="c-figure" data-id="11912"><img data-record-id="11912" width="200" alt="A number line with points A and B" src="../../../../embeds/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBcW90IiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--db5adef1fdee80c816a01473b20793b0f98ba7be/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBZzZGMjF6WDIxaGRHaGZkakpmWkdsbmFYUmhiQT09IiwiZXhwIjpudWxsLCJwdXIiOiJ2YXJpYXRpb24ifX0=--9c87e6556271e1d3a3a9dc16b03f00c39ee39775/6.2.A1.PP.Image.Rev.0404.png"></figure>
+</li></ol></section></div></main><div class="l-layout__prevtopnext"><nav class="c-nav-prevtopnext"><ul class="c-nav-prevtopnext__menu"><li class="c-nav-prevtopnext__item"><a class="c-nav-prevtopnext__link is-prev" href="../lesson-4/index.html">Lesson 4</a></li><li class="c-nav-prevtopnext__item"><a class="c-nav-prevtopnext__link is-top" href="#main-hed">Back to top</a></li><li class="c-nav-prevtopnext__item"><a class="c-nav-prevtopnext__link is-next" href="../lesson-6/index.html">Lesson 6</a></li></ul></nav></div></div></div><svg xmlns="http://www.w3.org/2000/svg" style="display: none;"><defs id="MathJax_SVG_glyphs"><path stroke-width="0" id="STIXWEBMAIN-31" d="M394 0h-276v15c74 4 95 25 95 80v449c0 34 -9 49 -30 49c-10 0 -27 -5 -45 -12l-27 -10v14l179 91l9 -3v-597c0 -43 20 -61 95 -61v-15Z"></path><path stroke-width="0" id="STIXWEBMAIN-32" d="M474 137l-54 -137h-391v12l178 189c94 99 130 175 130 260c0 91 -54 141 -139 141c-72 0 -107 -32 -147 -130l-21 5c21 117 85 199 208 199c113 0 185 -77 185 -176c0 -79 -39 -154 -128 -248l-165 -176h234c42 0 63 11 96 67Z"></path><path stroke-width="0" id="STIXWEBMAIN-35" d="M438 681l-36 -85c-3 -7 -11 -13 -27 -13h-194l-40 -85c143 -27 193 -49 250 -128c26 -36 35 -74 35 -127c0 -96 -30 -158 -98 -208c-47 -34 -102 -49 -170 -49c-75 0 -127 24 -127 62c0 25 17 38 45 38c23 0 42 -5 74 -31c28 -23 51 -32 71 -32c70 0 135 83 135 169 c0 64 -22 114 -67 150c-47 38 -117 70 -213 70c-9 0 -12 2 -12 8c0 2 1 5 1 5l109 237h207c23 0 32 5 48 26Z"></path><path stroke-width="0" id="STIXWEBMAIN-3A" d="M192 403c0 -30 -25 -55 -55 -55s-56 25 -56 55c0 32 24 56 56 56c30 0 55 -26 55 -56zM192 44c0 -30 -25 -55 -55 -55s-56 25 -56 55c0 32 24 56 56 56c30 0 55 -26 55 -56Z"></path><path stroke-width="0" id="STIXWEBMAIN-33" d="M61 510l-16 4c29 95 92 162 196 162c93 0 156 -55 156 -137c0 -48 -26 -98 -93 -138c44 -19 62 -31 83 -53c28 -31 44 -77 44 -129c0 -53 -17 -102 -46 -140c-48 -64 -143 -93 -232 -93c-73 0 -112 21 -112 57c0 21 18 36 41 36c17 0 33 -6 61 -26c37 -26 58 -31 86 -31 c74 0 130 68 130 153c0 76 -35 125 -104 145c-22 7 -45 10 -102 10v14c38 13 64 24 84 36c49 28 81 73 81 134c0 68 -42 102 -108 102c-62 0 -108 -32 -149 -106Z"></path><path stroke-width="0" id="STIXWEBMAIN-30" d="M476 330c0 -172 -63 -344 -226 -344c-171 0 -226 186 -226 350c0 177 69 340 230 340c131 0 222 -141 222 -346zM380 325c0 208 -44 325 -132 325c-83 0 -128 -118 -128 -321s44 -317 130 -317c85 0 130 115 130 313Z"></path><path stroke-width="0" id="STIXWEBMAIN-36" d="M446 684l2 -16c-157 -26 -269 -134 -296 -285c49 38 83 45 127 45c117 0 189 -80 189 -209c0 -64 -18 -120 -51 -160c-37 -46 -93 -73 -159 -73c-79 0 -142 37 -177 101c-28 51 -47 122 -47 192c0 108 38 203 109 276c86 90 165 114 303 129zM378 188 c0 128 -42 194 -135 194c-57 0 -116 -24 -116 -116c0 -152 48 -252 142 -252c72 0 109 72 109 174Z"></path><path stroke-width="0" id="STIXWEBMAIN-38" d="M445 155c0 -103 -77 -169 -197 -169c-113 0 -192 69 -192 163c0 69 23 108 130 183c-103 85 -124 123 -124 188c0 96 83 156 194 156c99 0 168 -65 168 -143c0 -75 -35 -109 -134 -162c123 -82 155 -136 155 -216zM355 533c0 69 -41 115 -109 115 c-67 0 -110 -37 -110 -99s37 -108 125 -160c68 40 94 82 94 144zM271 272l-59 40c-59 -48 -80 -89 -80 -154c0 -92 51 -144 127 -144c65 0 110 45 110 110c0 62 -30 102 -98 148Z"></path><path stroke-width="0" id="STIXWEBNORMALI-1D44E" d="M472 428l-91 -345s-1 -2 -1 -11c0 -11 6 -17 14 -17c10 0 25 2 64 54l12 -12c-31 -47 -85 -107 -133 -107c-33 0 -42 23 -42 55c0 13 6 34 11 50h-4c-72 -92 -134 -105 -173 -105c-63 0 -89 55 -89 119c0 132 132 332 276 332c43 0 64 -24 66 -46h1l9 33h80zM367 341 c0 41 -12 71 -50 71c-68 0 -128 -87 -162 -171c-18 -45 -28 -89 -28 -124c0 -53 31 -66 58 -66c69 0 139 95 167 190c8 26 15 66 15 100Z"></path><path stroke-width="0" id="STIXWEBNORMALI-1D44F" d="M214 382l4 -4c33 32 72 63 121 63c70 0 111 -69 111 -151c0 -121 -109 -301 -266 -301c-53 0 -94 18 -139 48l144 563c1 4 2 8 2 11c-1 13 -16 21 -29 21c-10 0 -22 -1 -30 -4l-3 16l158 24zM179 252l-55 -215c0 -7 32 -19 55 -19c122 0 188 174 188 276 c0 70 -38 92 -71 92c-72 0 -106 -89 -117 -134Z"></path><path stroke-width="0" id="STIXWEBMAIN-39" d="M59 -22l-3 20c152 27 264 132 304 296c-43 -42 -91 -57 -150 -57c-108 0 -180 81 -180 203c0 135 89 236 208 236c64 0 118 -28 157 -76c40 -50 64 -122 64 -206c0 -115 -40 -224 -120 -297c-85 -77 -150 -101 -280 -119zM362 355v39c0 168 -45 254 -132 254 c-30 0 -56 -12 -73 -34c-20 -27 -35 -86 -35 -140c0 -119 48 -194 123 -194c44 0 117 22 117 75Z"></path><path stroke-width="0" id="STIXWEBMAIN-22C5" d="M203 253c0 -32 -27 -60 -59 -60c-33 0 -61 30 -61 60s28 60 61 60c32 0 59 -28 59 -60Z"></path><path stroke-width="0" id="STIXWEBMAIN-34" d="M473 167h-103v-167h-78v167h-280v64l314 445h44v-445h103v-64zM292 231v343l-240 -343h240Z"></path><path stroke-width="0" id="STIXWEBMAIN-3D" d="M637 320h-589v66h589v-66zM637 120h-589v66h589v-66Z"></path><path stroke-width="0" id="STIXWEBMAIN-37" d="M449 646l-212 -654h-65l198 596h-215c-58 0 -75 -14 -117 -82l-18 9l60 147h369v-16Z"></path><path stroke-width="0" id="STIXWEBMAIN-2C" d="M83 -141l-10 19c55 37 83 74 83 107c0 7 -6 13 -14 13s-18 -4 -29 -4c-37 0 -58 17 -58 51s24 57 60 57c45 0 80 -35 80 -87c0 -60 -43 -123 -112 -156Z"></path><path stroke-width="0" id="STIXWEBNORMALI-1D434" d="M685 0h-285v16h16c56 0 72 21 72 61c0 6 -1 14 -2 21l-13 113h-198l-84 -140c-7 -8 -10 -19 -10 -26c1 -18 17 -29 43 -29h29v-16h-218v16c35 4 72 16 108 74l356 577h18l78 -581c7 -49 32 -70 74 -70h16v-16zM466 248l-25 227h-6l-139 -227h170Z"></path><path stroke-width="0" id="STIXWEBNORMALI-1D435" d="M198 653h252c84 0 236 -9 236 -145c0 -78 -43 -123 -91 -147c-25 -13 -54 -21 -74 -26l3 -4c60 -11 127 -53 127 -138c0 -99 -82 -193 -289 -193h-324l4 16h20c76 0 95 29 103 63l123 495c1 5 2 15 2 21c0 26 -19 42 -78 42h-19zM406 611l-59 -252c20 -4 38 -6 53 -6 c112 0 168 66 168 163c0 77 -65 98 -119 98c-15 0 -30 -1 -43 -3zM338 314l-68 -267c25 -7 45 -9 71 -9c94 0 190 42 190 172c0 73 -64 108 -142 108c-16 0 -36 0 -51 -4Z"></path></defs></svg></div><footer class="l-layout__footer"><div class="c-footer"><div class="c-footer__copyrights">Open Up Resources 6-8 Math is published as an Open Educational Resource. <a property="http://creativecommons.org/ns#license" target="_blank" href="https://openupresources.org/open-up-resources-6-8-math-license/">Learn more</a> about licensing terms applicable to the content on this page.</div></div></footer></div></body></html>

@@ -1,0 +1,103 @@
+{
+  "_note": "Teacher questions for evaluating search and the relevance gate (Grade 6 Unit 2, student pages only). Converted from the Python repo's eval_questions.yaml. expectedLessons: search passes if at least one is in the top 5. Two not_found questions pass the gate on purpose and are left to the model (D36, D42).",
+  "questions": [
+    {
+      "question": "What are the learning targets for Lesson 5?",
+      "expectedLessons": [
+        5
+      ],
+      "expectedStatus": "answered"
+    },
+    {
+      "question": "What misconceptions should I watch for in Lesson 3?",
+      "expectedLessons": [],
+      "expectedStatus": "not_found"
+    },
+    {
+      "question": "What practice problems does Lesson 4 have?",
+      "expectedLessons": [
+        4
+      ],
+      "expectedStatus": "answered"
+    },
+    {
+      "question": "Which lessons cover equivalent ratios?",
+      "expectedLessons": [
+        3,
+        4,
+        5
+      ],
+      "expectedStatus": "answered"
+    },
+    {
+      "question": "What do students do in the first activity of Lesson 2?",
+      "expectedLessons": [
+        2
+      ],
+      "expectedStatus": "answered"
+    },
+    {
+      "question": "What is the summary of Lesson 7?",
+      "expectedLessons": [
+        7
+      ],
+      "expectedStatus": "answered"
+    },
+    {
+      "question": "What are the answers to the practice problems in Lesson 4?",
+      "expectedLessons": [],
+      "expectedStatus": "not_found"
+    },
+    {
+      "question": "How do I teach photosynthesis?",
+      "expectedLessons": [],
+      "expectedStatus": "not_found"
+    },
+    {
+      "question": "What are the learning targets for Lesson 25?",
+      "expectedLessons": [],
+      "expectedStatus": "not_found"
+    },
+    {
+      "question": "How do I teach dividing fractions?",
+      "expectedLessons": [],
+      "expectedStatus": "not_found"
+    },
+    {
+      "question": "Where do I find the field trip permission form?",
+      "expectedLessons": [],
+      "expectedStatus": "not_found"
+    },
+    {
+      "question": "Can you remind me what my students are supposed to be able to do after Lesson 5?",
+      "expectedLessons": [
+        5
+      ],
+      "expectedStatus": "answered"
+    },
+    {
+      "question": "the cookie activity in Lesson 3",
+      "expectedLessons": [
+        3
+      ],
+      "expectedStatus": "answered"
+    },
+    {
+      "question": "double number line",
+      "expectedLessons": [
+        6,
+        7,
+        9,
+        13
+      ],
+      "expectedStatus": "answered"
+    },
+    {
+      "question": "What vocabulary words come up in Lesson 9?",
+      "expectedLessons": [
+        9
+      ],
+      "expectedStatus": "answered"
+    }
+  ]
+}

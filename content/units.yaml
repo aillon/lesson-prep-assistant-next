@@ -1,0 +1,6 @@
+# Which units to load. Source: Open Up Resources 6-8 Math, 2nd Edition (CC BY 4.0),
+# public student pages only. See DECISIONS.md D24 to D27.
+base_url: https://access.openupresources.org/curricula/our6-8math/en
+units:
+  - grade: 6
+    unit: 2 # Introducing Ratios

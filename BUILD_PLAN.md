@@ -1,13 +1,11 @@
 # Build plan (TypeScript and Next.js rebuild)
 
-Interviews: Rich Tuesday 10:00 AM ET, Amro Tuesday 1:00 PM ET (confirm with Chelsea).
-
 **Scope:** the build ends at slice 4 (real model) plus the README. Slice 5 (a small page) is optional and only if Sunday has time. Slice 6 (loader in TypeScript) is out of scope; describe it instead (D45).
 
 **Schedule:**
 - Saturday: slices 0, 1, 2, 3 (about 6 hours)
 - Sunday: slice 4, README, then walk through every file. Slice 5 only if all of that is done.
-- Monday: rehearse the walkthrough and the failure demo; prepare for Amro.
+- Monday: rehearse the walkthrough and the failure demo.
 
 **Rule for every slice:** if you cannot explain a file in two sentences, ask Claude Code to explain or simplify it before you commit.
 

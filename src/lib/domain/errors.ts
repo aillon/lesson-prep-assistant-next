@@ -7,3 +7,8 @@ export class LlmTimeoutError extends Error {
 export class LlmUnavailableError extends Error {
   override name = "LlmUnavailableError";
 }
+
+/** The model was not called, because it failed repeatedly just before. */
+export class CircuitOpenError extends LlmUnavailableError {
+  override name = "CircuitOpenError";
+}

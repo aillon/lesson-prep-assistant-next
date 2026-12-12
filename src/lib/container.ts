@@ -5,6 +5,7 @@ import { loadConfig, type Config } from "@/lib/config";
 import { loadChunks } from "@/lib/domain/load-chunks";
 import type { Chunk } from "@/lib/domain/types";
 import type { LLMClient } from "@/lib/ports/llm-client";
+import { CircuitBreaker } from "@/lib/service/circuit-breaker";
 import { QaService } from "@/lib/service/qa-service";
 
 interface Container {
@@ -34,6 +35,9 @@ function build(config: Config, chunks: Chunk[]): Container {
     },
     contentVersion: config.CONTENT_VERSION,
     loadedScope: describeScope(chunks),
+    breaker: new CircuitBreaker(),
+    timeoutMs: config.LLM_TIMEOUT_MS,
+    log: (entry) => console.log(JSON.stringify(entry)),
   });
   return { config, chunkCount: chunks.length, qaService };
 }
@@ -42,7 +46,7 @@ function createLlm(config: Config): LLMClient {
   if (config.LLM_PROVIDER === "claude") {
     throw new Error("LLM_PROVIDER=claude is built in slice 4. Use mock.");
   }
-  return new MockLlm();
+  return new MockLlm(config.MOCK_LLM_MODE);
 }
 
 function describeScope(chunks: Chunk[]): string {

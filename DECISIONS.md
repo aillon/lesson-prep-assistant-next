@@ -176,6 +176,15 @@ Traded: page order is not a ranking, and only the first 5 sections reach the mod
 - The service is tested directly and the route has only a few tests, so no module mocking is needed.
 Traded: the in-memory cache has no size limit; entries leave only when read after expiry.
 
+**D57. Choices made while adding failure handling (slice 3).**
+- An open breaker is never retried or recorded as a failure. Why: otherwise skipped calls would keep it open for good.
+- A `degraded` answer is the teacher-facing message from ARCHITECTURE.md, never an error name. The log line says why in `degradedReason` (`llm_timeout`, `llm_unavailable`, `circuit_open`, `invalid_citations`).
+- Source scores are rounded to 2 decimals in the response, and the log's `topScore` follows. Why: more digits mean nothing to a reader.
+- The breaker counts one failure per question (after the retry), not per attempt.
+- Each attempt gets its own 10 second `AbortSignal.timeout`.
+- Only `[n]` citations are recognized. `[1, 2]` is revisited in slice 4 if the real model writes it.
+- Requests rejected with 400 or 503 get no request log line; the route still prints 503 errors.
+
 ## How AI tools were used
 
 Keep notes during the build: what Claude Code generated, what was changed or rejected, and why.
@@ -191,4 +200,6 @@ From the Python prototype:
 TypeScript rebuild:
 - Slice 0: Claude Code read the Next.js docs bundled in node_modules and caught that Vitest 5 needs @types/node 22+, before the install failed. It flagged the change instead of making it silently (D53). I also had it list its own judgment calls (config key names, empty variables, default model) and record them in D53 rather than leave them in chat.
 - Slice 1: Claude Code ported search and the gate from the Python repo (read only) and found that the ported rule would reject "What is Lesson 5 about?" as `not_found`. I changed the plan to return the lesson's chunks instead (D54). I had it show the score table before choosing the floor; the table showed that term share, not the score floor, does the separating (D35).
+- Slice 2: Claude Code used a replacer function so "$" in the LaTeX math would not corrupt the prompt, and I required the cache key to include the filters, with a test that two lesson filters call the model twice (D56).
+- Slice 3: Claude Code checked that Vitest's fake timers cannot advance `AbortSignal.timeout` before writing the timeout test, and stood in a `setTimeout` version in that one test instead of changing the production code. I added three rules to its plan: skipped calls never count against the breaker, teacher-facing degraded text, and rounded scores (D57).
 - (add notes per slice)

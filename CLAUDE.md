@@ -73,7 +73,7 @@ src/
     domain/                # Chunk, Passage, Filters, AskResult, typed errors
     ports/                 # Retriever, LLMClient, Cache
     adapters/              # text-normalizer, bm25-retriever, mock-llm, claude-llm, memory-cache
-    service/               # qa-service, query-parser, relevance-gate, circuit-breaker
+    service/               # qa-service, query-parser, relevance-gate, call-model, circuit-breaker
     prompts/               # answer-prompt.ts
 data/chunks.json           # 129 chunks, Grade 6 Unit 2 (produced by the Python loader)
 content/units.yaml         # which units to load (used by slice 6)

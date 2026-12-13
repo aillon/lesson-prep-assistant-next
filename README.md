@@ -109,6 +109,7 @@ Two weak answers from the real-model run:
 
 In general:
 
+- **The prototype's data source can't be used in production.** The content is CC BY 4.0, but the source site's Terms of Use prohibit scraping and AI use. A pre-interview blind-spot review found this; the design is unaffected, and the source gets replaced. See [D60](DECISIONS.md).
 - Student pages only. Teacher guide content, such as misconceptions and answer keys, is not loaded.
 - Keyword search misses synonyms ("vocabulary" does not match "glossary").
 - Math is kept as LaTeX text.
@@ -118,6 +119,7 @@ In general:
 
 ## Next steps
 
+- Source the content through a sanctioned channel: a licensing agreement, another free source that passes all three checks (license, robots.txt, Terms of Use), or paid content (D60).
 - Run the pipeline on a schedule and deliver versioned content to S3.
 - Add licensed teacher content.
 - Hybrid search.

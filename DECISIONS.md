@@ -201,6 +201,17 @@ Traded: the in-memory cache has no size limit; entries leave only when read afte
 
 **D59. The page is one client component that calls the public API (slice 5),** not a Server Action calling the service. Why: the page uses the same contract as curl, and route files stay the only entry point.
 
+**D60. Blind-spot review: the data source's Terms of Use rule it out for production. The design stands; the source gets replaced.**
+Found: after the build, I asked for a review of blind spots before the interview. It checked the one permission the plan had not covered. Data use has three separate permissions: the content license (CC BY 4.0, checked, D4 and D25), robots.txt (checked, slice 1) and the site's Terms of Use (not checked). Open Up Resources' Terms & Conditions (openupresources.org/terms-conditions, last modified March 27, 2024; reviewed 2026-12-13) prohibit robots, scrapers and other automated data gathering, accessing content by means other than those the site provides, and using site content for AI or machine learning development. They cover openupresources.org and related services, which very likely includes access.openupresources.org. The content license and the site terms appear to pull in different directions; that is a legal question, and the safe reading is that this collection method and use are not permitted.
+Decision: treat `data/chunks.json` as a prototype dataset only. Do not publish it, ship it or extend it from this source. Both repos stay private. No code or data was changed by this decision.
+Why this is a good outcome for R&D: the prototype did its job. It proved the design (grounded answers, citations, the two-layer gate, graceful failure, the AWS shape) on real curriculum text, and the review found the problem before anything shipped, which is the cheapest time to find it. Nothing in the design depends on this source: content enters through one offline pipeline (D18) and one file contract (D45), so a new source means a new pipeline adapter, and the service is unchanged.
+Options, in order of preference:
+1. A sanctioned channel for the same curriculum: a licensed feed or an agreement with the publisher. Imagine Learning already works with IM as a Certified Partner, so this may be the natural route.
+2. Another free source whose license and terms both allow automated collection and AI use (to be verified against all three permissions before the first request).
+3. Paying for licensed content, if the value justifies it.
+Rule going forward: a data pipeline checks the license, robots.txt and the Terms of Use, and records all three, before the first request.
+Traded: the current dataset cannot leave the prototype.
+
 ## How AI tools were used
 
 Keep notes during the build: what Claude Code generated, what was changed or rejected, and why.
@@ -219,4 +230,5 @@ TypeScript rebuild:
 - Slice 2: Claude Code used a replacer function so "$" in the LaTeX math would not corrupt the prompt, and I required the cache key to include the filters, with a test that two lesson filters call the model twice (D56).
 - Slice 3: Claude Code checked that Vitest's fake timers cannot advance `AbortSignal.timeout` before writing the timeout test, and stood in a `setTimeout` version in that one test instead of changing the production code. I added three rules to its plan: skipped calls never count against the breaker, teacher-facing degraded text, and rounded scores (D57).
 - Slice 4: I approved the plan with two additions: a unit-tested function for the SDK error mapping, and a separate `llm_refusal` log reason (D58). Claude Code noticed that the existing retry would also repeat a bad-key call, against D12, and added a `retryable` flag.
+- Blind-spot review: I asked for blind spots before the interview. Claude checked the site's Terms of Use, which the plan had missed, and found they prohibit scraping and AI use (D60). I recorded it rather than hide it, and added the three-permission rule for future pipelines.
 - (add notes per slice)

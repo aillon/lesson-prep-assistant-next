@@ -50,9 +50,9 @@ Traded: a website/product assistant (not open data, a buy-not-build problem).
 
 **D18. Content loading is an offline tool, not an API endpoint.** Carried over.
 
-**D19. TypeScript and Next.js route handlers.** Changed (was Python and FastAPI).
-Why: the Python prototype reached search and the relevance gate (slices 1 and 2), but I was producing code I could not yet defend line by line in Python. The interview is about explaining decisions, so I rebuilt it in a stack I know: React and Next.js are in my background and in the job description. The design, data and decisions carry over unchanged. The Python repo stays as the record of that work and of my Python learning.
-Traded: Python is the role's main language; that gap is real and I address it directly rather than through this project.
+**D19. Two languages: the data pipeline in Python, the question-answering service in TypeScript and Next.js.** Changed (the service was Python and FastAPI).
+Why: the ingestion pipeline (fetch, validate, transform, enrich, deliver) is the kind of Python data work the role describes, and Python's libraries suit it, so it stays in Python. I started the service in Python too and reached search and the relevance gate (slices 1 and 2), but I was producing code I could not yet defend line by line. React and Next.js are in my background and in the job description, so I rebuilt the service there. The chunk file is the contract between the two (D45). The design, data and decisions carry over; the Python repo holds the pipeline and the record of the first service attempt.
+Traded: two languages to maintain. Python is the role's main language and I am still early in it for service code; I address that gap directly rather than through this project.
 
 **D20. Serverless (Lambda).** Carried over. Spiky usage, near zero at night and in summer.
 
@@ -123,9 +123,9 @@ Measured in slice 1. The floor applies only to rows with no lesson filter.
 
 ## New in the TypeScript rebuild
 
-**D45. Reuse the Python loader's output instead of porting the loader first.**
-Why: the 129 chunks in `data/chunks.json` are plain JSON and were checked against the live pages in the Python build. Porting the loader would spend the first day recreating data we already have. Content loading is an offline job (D18), so a different language for it is a normal setup.
-Traded: until slice 6, refreshing content needs the Python repo.
+**D45. The Python pipeline's output, `data/chunks.json`, is the contract between pipeline and service.**
+Why: the 129 chunks were checked against the live pages. Content loading is an offline job (D18), so the service needs the pipeline's output, not its code; either side can change as long as the file format holds. At scale the pipeline runs on a schedule and writes versioned content to S3 (D15). A TypeScript port (slice 6) is optional, worth doing only if one language matters more than library fit.
+Traded: refreshing content needs the Python repo. The contract is checked on the service side (the Zod schema in `load-chunks.ts`), not shared between the two repos.
 
 **D46. Build the search index in memory when the server instance starts; no IndexStore port.**
 Why: 129 chunks index in milliseconds, and importing the JSON bundles it with the app, so there is no file I/O and nothing to keep in sync. Removes a port and an adapter.

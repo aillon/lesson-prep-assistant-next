@@ -10,10 +10,10 @@ A question-answering service for math teachers. A teacher asks about a lesson an
 
 An interview task of about 60 minutes, with shortcuts expected: a question-answering service over an open dataset, with AWS integration in theory only.
 
-This is a TypeScript and Next.js rebuild of a Python prototype. The design and data carry over.
+This repo is the question-answering service, in TypeScript and Next.js. The data pipeline that built its content is in Python, in a separate repo. Its output, `data/chunks.json`, is the contract between the two ([D45](DECISIONS.md)).
 
 - This repo: [github.com/aillon/lesson-prep-assistant-next](https://github.com/aillon/lesson-prep-assistant-next)
-- Python prototype: [github.com/aillon/lesson-prep-assistant](https://github.com/aillon/lesson-prep-assistant)
+- Data pipeline, and the first Python version of the service: [github.com/aillon/lesson-prep-assistant](https://github.com/aillon/lesson-prep-assistant)
 
 ## Run it
 
@@ -114,11 +114,11 @@ In general:
 - Math is kept as LaTeX text.
 - The evaluation set is small: 16 questions.
 - The circuit breaker and the cache are per server instance.
-- The content loader is still the Python one, so refreshing content needs that repo.
+- Refreshing content means running the Python pipeline and copying its output here. The file format is checked on this side only, not shared as a schema.
 
 ## Next steps
 
-- Port the content loader to TypeScript.
+- Run the pipeline on a schedule and deliver versioned content to S3.
 - Add licensed teacher content.
 - Hybrid search.
 - Semantic cache.
@@ -127,7 +127,7 @@ In general:
 
 ## How I built it
 
-The task asked for about 60 minutes. I spent more. I wanted to learn, so I started in Python. I reached search and the relevance gate, but I had code I could not yet defend line by line. I rebuilt it in TypeScript and Next.js, a stack I know, so I can explain every file.
+The task asked for about 60 minutes. I spent more. I wanted to learn Python, so I started there. The data pipeline stayed in Python. I started the service in Python too and reached search and the relevance gate, but I had code I could not yet defend line by line, so I rebuilt the service in TypeScript and Next.js, a stack I know, so I can explain every file.
 
 I used Claude Code in small slices, each planned and approved before any edit, with a separate Claude chat as design reviewer. I made the final calls. What was generated, changed and rejected is in the [AI notes](DECISIONS.md#how-ai-tools-were-used).
 

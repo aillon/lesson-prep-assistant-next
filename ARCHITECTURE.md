@@ -1,6 +1,6 @@
 # Architecture: Lesson Prep Assistant (Grade 6 math)
 
-TypeScript and Next.js rebuild of the Python prototype in `aillon/lesson-prep-assistant`. The design is the same; the stack and a few simplifications are recorded in `DECISIONS.md` (D19, D45 to D52).
+The question-answering service, in TypeScript and Next.js. The Python data pipeline that produced its content is in `aillon/lesson-prep-assistant`, along with the first, Python version of the service. Stack choices and simplifications are recorded in `DECISIONS.md` (D19, D45 to D52).
 
 ## 1. Users and requirements
 
@@ -54,7 +54,7 @@ These are stated assumptions, not measured data.
 
 ### Flow A: content loading (offline)
 
-Done once by the Python prototype's loader, which produced `data/chunks.json` (D45). A TypeScript port with cheerio is slice 6, optional.
+Done by the Python data pipeline in `aillon/lesson-prep-assistant`. Its output, `data/chunks.json`, is the contract between pipeline and service (D45). A TypeScript port with cheerio (slice 6) is optional.
 
 1. Fetch the lesson pages listed in `content/units.yaml` (polite: 1 request per second, no redirects followed).
 2. Clean each page into curriculum sections (learning targets, activities, summary, glossary, practice problems). Student pages only (D24); assessments skipped (D27).

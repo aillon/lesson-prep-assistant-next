@@ -51,7 +51,7 @@ Traded: a website/product assistant (not open data, a buy-not-build problem).
 **D18. Content loading is an offline tool, not an API endpoint.** Carried over.
 
 **D19. Two languages: the data pipeline in Python, the question-answering service in TypeScript and Next.js.** Changed (the service was Python and FastAPI).
-Why: the ingestion pipeline (fetch, validate, transform, enrich, deliver) is the kind of Python data work the role describes, and Python's libraries suit it, so it stays in Python. I started the service in Python too and reached search and the relevance gate (slices 1 and 2), but I was producing code I could not yet defend line by line. React and Next.js are in my background and in the job description, so I rebuilt the service there. The chunk file is the contract between the two (D45). The design, data and decisions carry over; the Python repo holds the pipeline and the record of the first service attempt.
+Why: the ingestion pipeline (fetch, validate, transform, enrich, deliver) is the kind of Python data work the role describes, and Python's libraries suit it, so it stays in Python. I started the service in Python too and reached search and the relevance gate (slices 1 and 2), then moved it to TypeScript and Next.js: it was faster for me to build in, and it puts the user interface and the backend services in one application, with shared request and response types and one deployment (D47). React and Next.js are also in my background and in the job description. The split follows where each language is strongest: Python for data and machine-learning pipelines, Next.js for the business application around them. The chunk file is the contract between the two (D45). The design, data and decisions carry over; the Python repo holds the pipeline and the record of the first service attempt.
 Traded: two languages to maintain. Python is the role's main language and I am still early in it for service code; I address that gap directly rather than through this project.
 
 **D20. Serverless (Lambda).** Carried over. Spiky usage, near zero at night and in summer.
@@ -222,7 +222,7 @@ From the Python prototype:
 - Slice 1: the adapter was named after IM though it fetched from Open Up Resources; renamed. The loader retried 404s, contradicting D12; fixed (D33). I compared Lesson 3's chunks with the live page; nested lists were flattened, fixed (D34).
 - Slice 2: I required testing both error types (off-topic passing, good questions rejected) before accepting a gate rule, and replaced Claude's proposed tuning with the structural lesson-scope rule (D42).
 - Scope: I cut the build at the real model and asked for leaner tests so the code stays explainable.
-- Language: after slice 2 I switched to TypeScript (D19) because I could not yet explain the Python line by line.
+- Language: after slice 2 I moved the service to TypeScript and Next.js (D19), because it was faster to build in and puts the UI and backend in one deployable application. The pipeline stayed in Python.
 
 TypeScript rebuild:
 - Slice 0: Claude Code read the Next.js docs bundled in node_modules and caught that Vitest 5 needs @types/node 22+, before the install failed. It flagged the change instead of making it silently (D53). I also had it list its own judgment calls (config key names, empty variables, default model) and record them in D53 rather than leave them in chat.

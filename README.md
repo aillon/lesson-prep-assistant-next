@@ -129,7 +129,7 @@ In general:
 
 ## How I built it
 
-The task asked for about 60 minutes. I spent more. I wanted to learn Python, so I started there. The data pipeline stayed in Python. I started the service in Python too and reached search and the relevance gate, but I had code I could not yet defend line by line, so I rebuilt the service in TypeScript and Next.js, a stack I know, so I can explain every file.
+The task asked for about 60 minutes. I spent more. I wanted to learn Python, so I started there. The data pipeline stayed in Python. I started the service in Python too and reached search and the relevance gate, then moved it to TypeScript and Next.js. Next.js was faster for me to build in, and it puts the user interface and the backend in one application with shared types and one deployment. Python stays where data libraries matter; Next.js runs the business application.
 
 I used Claude Code in small slices, each planned and approved before any edit, with a separate Claude chat as design reviewer. I made the final calls. What was generated, changed and rejected is in the [AI notes](DECISIONS.md#how-ai-tools-were-used).
 

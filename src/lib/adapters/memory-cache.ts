@@ -1,3 +1,8 @@
+/**
+ * Cache adapter: an in-memory Map with a time to live. The key and the fail-open rule live in
+ * qa-service.ts. Explained in CONCEPTS.md, section 4. Decisions: D14, D21, D56.
+ */
+
 import type { AskResult } from "@/lib/domain/types";
 import type { Cache } from "@/lib/ports/cache";
 

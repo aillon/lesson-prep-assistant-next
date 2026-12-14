@@ -1,3 +1,8 @@
+/**
+ * LLMClient adapter for the Claude API, with SDK errors mapped to the two domain errors
+ * (toLlmError). Explained in CONCEPTS.md, sections 10 and 15. Decisions: D12, D22, D58.
+ */
+
 import Anthropic from "@anthropic-ai/sdk";
 import { LlmRefusalError, LlmTimeoutError, LlmUnavailableError } from "@/lib/domain/errors";
 import type { LLMClient } from "@/lib/ports/llm-client";

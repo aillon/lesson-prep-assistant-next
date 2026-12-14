@@ -1,3 +1,9 @@
+/**
+ * Query parsing: "Lesson N" becomes a filter, "activity N.M" sets the lesson but stays in the
+ * text, and "warm-up" or "first activity" becomes activity N.1.
+ * Explained in CONCEPTS.md, section 3. Decisions: D39, D55, D56.
+ */
+
 import type { Filters } from "@/lib/domain/types";
 
 const LESSON = /\blesson\s+(\d+)\b/gi;

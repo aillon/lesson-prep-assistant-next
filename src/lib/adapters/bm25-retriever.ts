@@ -1,3 +1,8 @@
+/**
+ * BM25 keyword ranking: rare words count more, repeats saturate, long chunks are penalized.
+ * Explained in CONCEPTS.md, section 7. Decisions: D7, D46, D48, D54, D55.
+ */
+
 import type { Chunk, Filters, Passage } from "@/lib/domain/types";
 import type { Retriever, SearchResult } from "@/lib/ports/retriever";
 import { normalize } from "./text-normalizer";

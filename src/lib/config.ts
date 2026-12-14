@@ -1,3 +1,8 @@
+/**
+ * Config validation: every setting checked once, with defaults; an empty variable counts as unset.
+ * Explained in CONCEPTS.md, section 2. Decisions: D50, D53, D58.
+ */
+
 import { z } from "zod";
 
 const configSchema = z

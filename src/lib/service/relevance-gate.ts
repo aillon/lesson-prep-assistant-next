@@ -1,3 +1,8 @@
+/**
+ * The relevance gate, layer one of two: decides whether search found enough to call the model.
+ * Explained in CONCEPTS.md, section 8. Decisions: D8, D35, D40, D41, D42, D43.
+ */
+
 import type { Filters } from "@/lib/domain/types";
 import type { SearchResult } from "@/lib/ports/retriever";
 

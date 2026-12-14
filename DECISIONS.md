@@ -127,7 +127,7 @@ Measured in slice 1. The floor applies only to rows with no lesson filter.
 Why: the 129 chunks were checked against the live pages. Content loading is an offline job (D18), so the service needs the pipeline's output, not its code; either side can change as long as the file format holds. At scale the pipeline runs on a schedule and writes versioned content to S3 (D15). A TypeScript port (slice 6) is optional, worth doing only if one language matters more than library fit.
 Traded: refreshing content needs the Python repo. The contract is checked on the service side (the Zod schema in `load-chunks.ts`), not shared between the two repos.
 
-**D46. Build the search index in memory when the server instance starts; no IndexStore port.**
+**D46. Build the search index in memory on a server instance's first request; no IndexStore port.** (The container builds on first use, D56.)
 Why: 129 chunks index in milliseconds, and importing the JSON bundles it with the app, so there is no file I/O and nothing to keep in sync. Removes a port and an adapter.
 Traded: no versioned index on disk. At K-12 scale, build the index offline and load it from S3 (D15).
 

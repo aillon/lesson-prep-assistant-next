@@ -1,3 +1,9 @@
+/**
+ * One model call with its safety net: circuit breaker, a timeout per attempt, and one jittered
+ * retry for fast, retryable failures. Explained in CONCEPTS.md, sections 10 and 11.
+ * Decisions: D12, D57, D58.
+ */
+
 import { CircuitOpenError, LlmRefusalError, LlmUnavailableError } from "@/lib/domain/errors";
 import type { LLMClient } from "@/lib/ports/llm-client";
 import type { CircuitBreaker } from "./circuit-breaker";

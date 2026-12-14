@@ -1,3 +1,8 @@
+/**
+ * Text normalization: strips LaTeX and blanks, lowercases, drops stopwords and stems, for both
+ * chunks and questions. Explained in CONCEPTS.md, section 6. Decisions: D44, D49.
+ */
+
 import { stemmer } from "stemmer";
 
 // Small and written by hand. "lesson" is here because nearly every question says it,

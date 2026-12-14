@@ -1,3 +1,8 @@
+/**
+ * Circuit breaker: 5 failures in 60 seconds skip the model for 30 seconds.
+ * Explained in CONCEPTS.md, section 11. Decisions: D13, D57, D58.
+ */
+
 const MAX_FAILURES = 5;
 const WINDOW_MS = 60_000;
 const OPEN_MS = 30_000;

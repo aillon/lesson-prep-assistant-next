@@ -1,3 +1,9 @@
+/**
+ * POST /api/ask: the entry point. Validates the request with Zod (400 with a teacher-facing
+ * message), then calls the service; anything unexpected becomes a 503.
+ * Explained in CONCEPTS.md, sections 1 and 2. Decisions: D50, D51, D57.
+ */
+
 import { z } from "zod";
 import { getConfig, getQaService } from "@/lib/container";
 

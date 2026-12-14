@@ -1,3 +1,8 @@
+/**
+ * Ports and adapters: the only place that picks concrete adapters, built once per server
+ * instance on the first request. Explained in CONCEPTS.md, section 15. Decisions: D13, D17, D56.
+ */
+
 import { Bm25Retriever } from "@/lib/adapters/bm25-retriever";
 import { ClaudeLlm } from "@/lib/adapters/claude-llm";
 import { MemoryCache } from "@/lib/adapters/memory-cache";

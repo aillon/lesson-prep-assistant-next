@@ -1,3 +1,9 @@
+/**
+ * The question flow, end to end: retrieval-augmented generation with caching, the gate,
+ * citation verification, degraded mode and one log line per request.
+ * Explained in CONCEPTS.md, sections 1, 4, 8, 9, 12, 13 and 14. Decisions: D8 to D10, D14, D56 to D58.
+ */
+
 import {
   CircuitOpenError,
   LlmRefusalError,

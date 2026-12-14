@@ -65,8 +65,8 @@ The search index is built in memory from the chunks when the server instance sta
 ### Flow B: answering a question (`POST /api/ask`)
 
 1. Validate input with Zod (empty, over 500 characters, bad JSON) -> 400 with a helpful message
-2. Check cache (key: normalized question + filters + content version) -> hit returns stored answer
-3. Parse and search: pull "Lesson N" or "Activity N.M" out of the question as a filter, map "warm-up" and "first activity" to Activity N.1 (D39), then take the top 5 passages
+2. Parse: pull "Lesson N" or "Activity N.M" out of the question as a filter, map "warm-up" and "first activity" to Activity N.1 (D39); filters sent in the request override it (D56)
+3. Check cache (key: normalized question + merged filters + content version) -> hit returns stored answer; on a miss, search and take the top 5 passages
 4. Relevance gate (D42), no model call when it fails:
    - Names a lesson that exists: pass, and let the model decide. With no search terms left after stopwords, the passages are the lesson's first 5 chunks (D54); with terms that match nothing, `not_found`
    - Names a lesson that does not exist: `not_found`
@@ -126,16 +126,17 @@ HTTP codes: 200 for `answered`, `not_found` and `degraded`; 400 for invalid inpu
 | 3 | Off-topic question | Relevance gate | `not_found`, no model call | "I couldn't find that..." + closest passages, or the loaded grade and unit when nothing matches |
 | 4 | Passages don't answer it | Model returns the INSUFFICIENT marker | `not_found` | Same as above |
 | 5 | Model timeout | 10s `AbortSignal` timeout | No retry, `degraded` | Passages + "summary isn't available right now" |
-| 6 | Model 5xx / 429 / connection error | Typed error | One jittered retry, then `degraded` | Same as above |
+| 6 | Model 5xx / 429 / connection error, or another API error (400, 401, 404) | Typed error, with a `retryable` flag | 5xx, 429 and connection errors: one jittered retry, then `degraded`. 400, 401 and 404: no retry, `degraded` (D58) | Same as above |
 | 7 | Repeated model failures | Circuit breaker (5 in 60s) | Skip model for 30s | Same, instantly |
 | 8 | Invalid citation | Citation check | Drop it; none left -> `degraded` | Only verified citations |
 | 9 | Cache unavailable | Exception | Fail open | Nothing; slightly slower |
-| 10 | Bad or missing chunk data | Load check at startup | Health check 503; ask returns 503 | "Temporarily unavailable" |
+| 10 | Bad or missing chunk data | Load check on the first request (the container builds on first use, D56) | Health check 503; ask returns 503 | "Temporarily unavailable" |
 | 11 | Missing key / bad config | Zod config check | Refuse to start | Caught before deployment |
+| 12 | Model refuses the request | Stop reason `refusal` | `degraded` (`llm_refusal`), no retry, not counted by the circuit breaker (D58) | Same as 5 |
 
 MockLLM modes `normal`, `slow`, `down`, `garbage` (set by `MOCK_LLM_MODE`) drive tests and the live failure demo.
 
-**Observability:** one JSON log line per request (requestId, status, per-step timings, topScore, cacheHit, model). Alarms on the `degraded` rate (model trouble) and the `not_found` rate (content gaps); `not_found` questions feed a content-gap report for the curriculum team.
+**Observability:** one JSON log line per request (requestId, status, per-step timings, topScore, cacheHit, model, and when they happen degradedReason and cacheError). Never the question text. Alarms on the `degraded` rate (model trouble) and the `not_found` rate (content gaps); `not_found` questions feed a content-gap report for the curriculum team.
 
 ## 5. AWS design
 

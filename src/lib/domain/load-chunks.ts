@@ -1,3 +1,8 @@
+/**
+ * Section chunks: loads data/chunks.json, the contract with the Python pipeline, and validates
+ * every row. Explained in CONCEPTS.md, section 5. Decisions: D6, D28, D45.
+ */
+
 import { z } from "zod";
 import chunksJson from "../../../data/chunks.json";
 import type { Chunk } from "./types";
